@@ -1,0 +1,65 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Good afternoon, friends"
+  },
+  {
+   "startTime": 110.3,
+   "title": "Rimsky-Korsakov: Russian Easter Festival Overture"
+  },
+  {
+   "startTime": 1122.9,
+   "title": "Tchaikovsky: 'Pathétique' Symphony · I. Adagio - Allegro non troppo"
+  },
+  {
+   "startTime": 2269.0,
+   "title": "Tchaikovsky: 'Pathétique' Symphony · II. Allegro con grazia"
+  },
+  {
+   "startTime": 2767.6,
+   "title": "Tchaikovsky: 'Pathétique' Symphony · III. Allegro molto vivace"
+  },
+  {
+   "startTime": 3364.4,
+   "title": "Tchaikovsky: 'Pathétique' Symphony · IV. Finale: Adagio lamentoso"
+  },
+  {
+   "startTime": 3983.6,
+   "title": "A fond good afternoon"
+  },
+  {
+   "startTime": 4016.6,
+   "title": "Hour two · Good afternoon from me"
+  },
+  {
+   "startTime": 4084.4,
+   "title": "Borodin: String Quartet No. 2 · I. Allegro moderato"
+  },
+  {
+   "startTime": 4625.6,
+   "title": "Chopin: Mazurka in A minor, Op. 17 No. 4"
+  },
+  {
+   "startTime": 4995.0,
+   "title": "Dvořák: String Quartet No. 10, 'Slavonic' · II. Dumka"
+  },
+  {
+   "startTime": 5529.0,
+   "title": "Borodin: String Quartet No. 1 · II. Andante con moto"
+  },
+  {
+   "startTime": 6121.0,
+   "title": "Dvořák: String Quartet No. 10, 'Slavonic' · IV. Finale"
+  },
+  {
+   "startTime": 6621.0,
+   "title": "Chopin: Waltz in B minor, Op. 69 No. 2"
+  },
+  {
+   "startTime": 6904.9,
+   "title": "Farewell"
+  }
+ ]
+}

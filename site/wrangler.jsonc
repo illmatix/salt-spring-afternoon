@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "salt-spring-afternoon",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  "r2_buckets": [{ "binding": "AUDIO", "bucket_name": "salt-spring-afternoon" }],
+  "routes": [{ "pattern": "saltspring.chadpayne.ca", "custom_domain": true }],
+  "workers_dev": false,
+  "observability": { "enabled": true }
+}

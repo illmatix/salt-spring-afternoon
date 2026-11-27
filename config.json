@@ -1,0 +1,35 @@
+{
+  "show": "A Salt Spring Afternoon",
+  "hosts": {
+    "A": {
+      "voice": "preston",
+      "speed": 0.84,
+      "style": "first hour, in the spirit of Off the Record (Bob Kerr, CBC Stereo, Vancouver): warm, erudite, a little dry; opens 'Good afternoon, friends.' and closes 'A fond good afternoon.'"
+    },
+    "B": {
+      "voice": "hugh",
+      "speed": 0.88,
+      "style": "second hour, in the spirit of DiscDrive (Jurgen Gothe): witty, eclectic, food, drink and cats; closes with a warm 'Good afternoon.'"
+    }
+  },
+  "editions": {
+    "home": {
+      "theme": {
+        "file": "00-respighi-suite2-dorati.mp3",
+        "start": 818.4,
+        "end": 1152.4,
+        "fade_out": 0,
+        "credit": "Respighi: Bergamasca, from Ancient Airs and Dances, Suite No. 2. Philharmonia Hungarica, Antal Dorati (Mercury, 1958). Public domain in Canada; for home listening only."
+      }
+    },
+    "public": {
+      "theme": {
+        "file": "08-haydn-lark-i.mp3",
+        "start": 0,
+        "end": 125,
+        "fade_out": 8,
+        "credit": "Haydn: String Quartet in D, Op. 64 No. 5, 'The Lark', opening of the first movement. Musopen String Quartet (Public Domain Mark)."
+      }
+    }
+  }
+}

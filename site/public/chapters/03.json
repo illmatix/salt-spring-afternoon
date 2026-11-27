@@ -1,0 +1,69 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Good afternoon, friends"
+  },
+  {
+   "startTime": 92.0,
+   "title": "Beethoven: Egmont Overture"
+  },
+  {
+   "startTime": 703.3,
+   "title": "Beethoven: 'Eroica' Symphony · I. Allegro con brio"
+  },
+  {
+   "startTime": 1705.2,
+   "title": "Beethoven: 'Eroica' Symphony · II. Marcia funebre: Adagio assai"
+  },
+  {
+   "startTime": 2634.8,
+   "title": "Beethoven: 'Eroica' Symphony · III. Scherzo: Allegro vivace"
+  },
+  {
+   "startTime": 2988.0,
+   "title": "Beethoven: 'Eroica' Symphony · IV. Finale: Allegro molto"
+  },
+  {
+   "startTime": 3692.8,
+   "title": "Bach: Goldberg Variations, Variation 13"
+  },
+  {
+   "startTime": 4105.5,
+   "title": "A fond good afternoon"
+  },
+  {
+   "startTime": 4141.5,
+   "title": "Hour two · Good afternoon from me"
+  },
+  {
+   "startTime": 4210.1,
+   "title": "Mozart: The Magic Flute, Overture"
+  },
+  {
+   "startTime": 4611.7,
+   "title": "Grieg: In the Hall of the Mountain King"
+  },
+  {
+   "startTime": 4830.3,
+   "title": "Beethoven: Coriolan Overture"
+  },
+  {
+   "startTime": 5400.2,
+   "title": "Chopin: Polonaise in A-flat, Op. 53, 'Heroic'"
+  },
+  {
+   "startTime": 5908.2,
+   "title": "Brahms: Tragic Overture"
+  },
+  {
+   "startTime": 6810.6,
+   "title": "Chopin: Nocturne in D-flat, Op. 27 No. 2"
+  },
+  {
+   "startTime": 7251.6,
+   "title": "Farewell"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Good afternoon, friends"
+  },
+  {
+   "startTime": 97.9,
+   "title": "Mendelssohn: The Hebrides"
+  },
+  {
+   "startTime": 844.2,
+   "title": "Dvořák: 'American' Quartet, Lento"
+  },
+  {
+   "startTime": 1388.5,
+   "title": "Brahms: Symphony No. 2 · I. Allegro non troppo"
+  },
+  {
+   "startTime": 2467.5,
+   "title": "Brahms: Symphony No. 2 · II. Adagio non troppo"
+  },
+  {
+   "startTime": 3024.3,
+   "title": "Brahms: Symphony No. 2 · III. Allegretto grazioso"
+  },
+  {
+   "startTime": 3330.6,
+   "title": "Brahms: Symphony No. 2 · IV. Allegro con spirito"
+  },
+  {
+   "startTime": 3916.9,
+   "title": "Bach: Goldberg Variations, Aria"
+  },
+  {
+   "startTime": 4271.4,
+   "title": "A fond good afternoon"
+  },
+  {
+   "startTime": 4300.1,
+   "title": "Hour two · Good afternoon from me"
+  },
+  {
+   "startTime": 4358.6,
+   "title": "Grieg: Morning, from Peer Gynt"
+  },
+  {
+   "startTime": 4588.6,
+   "title": "Schubert: Sonata in A, D. 664 · I"
+  },
+  {
+   "startTime": 5098.3,
+   "title": "Borodin: String Quartet No. 2, Notturno"
+  },
+  {
+   "startTime": 5706.6,
+   "title": "Haydn: 'Lark' Quartet · I"
+  },
+  {
+   "startTime": 6120.4,
+   "title": "Smetana: Vltava"
+  },
+  {
+   "startTime": 6963.3,
+   "title": "Suk: Meditation on the St Wenceslas chorale"
+  },
+  {
+   "startTime": 7414.8,
+   "title": "Farewell"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Salt Spring Afternoon · classical radio, weekdays at 1 p.m. Pacific</title>
+  <meta name="description" content="Two hours of classical music and stories, every weekday at 1 p.m. Pacific: a tribute to afternoon radio on Canada's west coast.">
+  <meta property="og:title" content="A Salt Spring Afternoon">
+  <meta property="og:description" content="Two hours of classical music and stories, every weekday at 1 p.m. Pacific.">
+  <meta property="og:image" content="https://saltspring.chadpayne.ca/cover.jpg">
+  <link rel="alternate" type="application/rss+xml" title="A Salt Spring Afternoon (podcast)" href="/feed.xml">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="masthead">
+    <img class="cover" src="/cover.jpg" alt="" width="132" height="132">
+    <div>
+      <p class="kicker">Weekdays at 1 p.m. Pacific</p>
+      <h1>A Salt Spring Afternoon</h1>
+      <p class="lede">Two hours of classical music, two hosts with a story about every piece, and the kettle on. A tribute to the afternoon radio that drifted over the Gulf Islands from Vancouver.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="onair" aria-labelledby="onair-title">
+      <div class="onair-head">
+        <span class="lamp" id="lamp" aria-hidden="true"></span>
+        <h2 id="onair-title">Tuning in…</h2>
+      </div>
+      <p id="onair-detail" class="detail" aria-live="polite"></p>
+      <div class="onair-actions">
+        <button id="tune" class="primary" type="button" hidden>Tune in</button>
+        <button id="from-start" class="secondary" type="button" hidden>Listen from the beginning</button>
+      </div>
+      <audio id="player" controls preload="none"></audio>
+      <p id="now-playing" class="now-playing" aria-live="polite"></p>
+    </section>
+
+    <section aria-labelledby="guide-title">
+      <h2 id="guide-title">The afternoons</h2>
+      <p class="note">A different afternoon airs each weekday, in rotation. Any of them can be heard from the beginning, any time.</p>
+      <ol id="guide" class="guide"></ol>
+    </section>
+
+    <section class="podcast" aria-labelledby="podcast-title">
+      <h2 id="podcast-title">In your podcast app</h2>
+      <p>Subscribe with this address. Every afternoon arrives as one episode, with chapters.</p>
+      <p class="feed"><code id="feed-url">https://saltspring.chadpayne.ca/feed.xml</code> <button id="copy-feed" class="secondary small" type="button">Copy</button></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>The music is free: public-domain recordings from <a href="https://musopen.org">Musopen</a>. The hosts are speech-synthesis voices reading scripts checked against published sources.</p>
+    <p>Made in memory of Bob Kerr's <i>Off the Record</i> and Jurgen Gothe's <i>DiscDrive</i>. An independent tribute, not affiliated with CBC/Radio-Canada.</p>
+    <p><a href="/credits.html">Credits and licences</a> · <a href="https://github.com/illmatix/salt-spring-afternoon">Source on GitHub</a></p>
+  </footer>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+#!/usr/bin/env python3
+"""salt-spring-radio: play today's "A Salt Spring Afternoon" in Rhythmbox.
+
+    salt-spring-radio play [--dry-run] [--episode N] [--wait-for-call MINUTES]
+    salt-spring-radio status
+
+A systemd user timer runs `play` on weekdays at 1 p.m. Today's afternoon comes from a fixed
+rotation shared with the public site, so home and site always air the same one.
+
+Manners:
+- If an app is using the microphone when it's time (a call), wait for the call to end, up to
+  --wait-for-call minutes, then start from the top. Otherwise skip, with a notification.
+- If another player is already playing, don't interrupt it; notify instead.
+- While the afternoon plays, pause when a call starts and resume when it ends. A pause you
+  make yourself is never undone.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+SHOW = Path(os.environ.get("SALT_SPRING_DIR", Path.home() / "Music" / "Salt Spring Afternoon"))
+CATALOG = SHOW / "program" / "home" / "catalog.json"
+# Rotation epoch: day 1 aired on this date; each following weekday airs the next afternoon.
+EPOCH = dt.date(2026, 11, 27)
+RHYTHMBOX = "org.mpris.MediaPlayer2.rhythmbox"
+POLL = 5.0
+
+
+def log(message: str) -> None:
+    print(message, flush=True)
+
+
+def notify(summary: str, body: str = "") -> None:
+    subprocess.run(["notify-send", "--app-name=A Salt Spring Afternoon", "--icon=audio-x-generic", summary, body], check=False)
+
+
+def weekdays_between(start: dt.date, end: dt.date) -> int:
+    """Weekdays d with start <= d < end."""
+    days = (end - start).days
+    whole, rest = divmod(days, 7)
+    count = whole * 5
+    for i in range(rest):
+        if (start + dt.timedelta(days=whole * 7 + i)).weekday() < 5:
+            count += 1
+    return count
+
+
+def todays_episode(catalog: list[dict], today: dt.date) -> dict:
+    return catalog[weekdays_between(EPOCH, today) % len(catalog)]
+
+
+def gdbus(dest: str, path: str, method: str, *args: str) -> str:
+    result = subprocess.run(["gdbus", "call", "--session", "--dest", dest, "--object-path", path, "--method", method, *args],
+                            capture_output=True, text=True, timeout=10)
+    return result.stdout if result.returncode == 0 else ""
+
+
+def mpris_players() -> list[str]:
+    names = gdbus("org.freedesktop.DBus", "/org/freedesktop/DBus", "org.freedesktop.DBus.ListNames")
+    return re.findall(r"'(org\.mpris\.MediaPlayer2\.[^']+)'", names)
+
+
+def player_status(name: str) -> str:
+    out = gdbus(name, "/org/mpris/MediaPlayer2", "org.freedesktop.DBus.Properties.Get", "org.mpris.MediaPlayer2.Player", "PlaybackStatus")
+    found = re.search(r"'(\w+)'", out)
+    return found.group(1) if found else "Unknown"
+
+
+def player_url(name: str) -> str:
+    out = gdbus(name, "/org/mpris/MediaPlayer2", "org.freedesktop.DBus.Properties.Get", "org.mpris.MediaPlayer2.Player", "Metadata")
+    found = re.search(r"'xesam:url': <'([^']*)'>", out)
+    return found.group(1) if found else ""
+
+
+def player_command(name: str, method: str) -> None:
+    gdbus(name, "/org/mpris/MediaPlayer2", f"org.mpris.MediaPlayer2.Player.{method}")
+
+
+def microphone_users() -> list[str]:
+    """Apps capturing audio right now (calls), ignoring system filters and level meters."""
+    try:
+        objects = json.loads(subprocess.run(["pw-dump"], capture_output=True, text=True, timeout=10).stdout or "[]")
+    except (subprocess.TimeoutExpired, json.JSONDecodeError):
+        return []
+    users = []
+    for obj in objects:
+        if obj.get("type") != "PipeWire:Interface:Node":
+            continue
+        info = obj.get("info") or {}
+        props = info.get("props") or {}
+        if props.get("media.class") != "Stream/Input/Audio" or info.get("state") != "running":
+            continue
+        app = props.get("application.name")
+        label = f"{props.get('node.name', '')} {props.get('media.name', '')}".lower()
+        if not app or "echo-cancel" in label or "peak detect" in label or str(props.get("stream.monitor")).lower() == "true":
+            continue
+        users.append(app)
+    return sorted(set(users))
+
+
+def others_playing() -> list[str]:
+    return [p for p in mpris_players() if player_status(p) == "Playing"]
+
+
+def play(args: argparse.Namespace) -> int:
+    catalog = json.loads(CATALOG.read_text())
+    episode = next(e for e in catalog if e["number"] == args.episode) if args.episode else todays_episode(catalog, dt.date.today())
+    path = CATALOG.parent / episode["file"]
+    uri = path.as_uri()
+    title = f"Day {episode['number']}: {episode['title']}"
+    log(f"today: {title} ({episode['duration'] / 60:.0f} min) -> {path}")
+
+    deadline = time.monotonic() + args.wait_for_call * 60
+    while users := microphone_users():
+        if args.dry_run:
+            log(f"dry run: a call is on ({', '.join(users)}); would wait up to {args.wait_for_call} min")
+            break
+        if time.monotonic() > deadline:
+            notify("A Salt Spring Afternoon is waiting for you", f"You were on a call, so {title} didn't start. It's in ~/Music.")
+            log(f"skipped: still on a call after {args.wait_for_call} min ({', '.join(users)})")
+            return 0
+        log(f"waiting: a call is on ({', '.join(users)})")
+        time.sleep(20)
+
+    busy = others_playing()
+    if busy:
+        if args.dry_run:
+            log(f"dry run: something is already playing ({', '.join(busy)}); would leave it alone and notify")
+            return 0
+        notify("A Salt Spring Afternoon is waiting for you", f"Something else was playing, so {title} didn't start.")
+        log(f"skipped: already playing: {', '.join(busy)}")
+        return 0
+    if args.dry_run:
+        log(f"dry run: would play {uri} in Rhythmbox and pause for calls")
+        return 0
+
+    subprocess.run(["rhythmbox-client", f"--play-uri={uri}"], check=False, timeout=60)
+    for _ in range(30):
+        if player_url(RHYTHMBOX) == uri and player_status(RHYTHMBOX) == "Playing":
+            break
+        time.sleep(1)
+    else:
+        log("Rhythmbox did not start playing the afternoon")
+        return 1
+    end = dt.datetime.now() + dt.timedelta(seconds=episode["duration"])
+    notify(f"On the air: {title}", f"Two hours of music until about {end:%-I:%M %p}. It pauses for calls.")
+    log("playing")
+
+    paused_for_call, quiet_checks = False, 0
+    finish_by = time.monotonic() + episode["duration"] + 3600
+    while time.monotonic() < finish_by:
+        time.sleep(POLL)
+        if RHYTHMBOX not in mpris_players() or player_url(RHYTHMBOX) != uri:
+            log("the afternoon is no longer loaded in Rhythmbox; done")
+            return 0
+        status = player_status(RHYTHMBOX)
+        users = microphone_users()
+        if users and status == "Playing":
+            player_command(RHYTHMBOX, "Pause")
+            paused_for_call, quiet_checks = True, 0
+            notify("Paused for your call", "The afternoon will pick up where it left off.")
+            log(f"paused for a call ({', '.join(users)})")
+        elif paused_for_call and not users:
+            quiet_checks += 1
+            if quiet_checks >= 3 and status == "Paused":
+                player_command(RHYTHMBOX, "Play")
+                paused_for_call = False
+                log("call over; resumed")
+            elif status != "Paused":
+                paused_for_call = False
+        if status == "Stopped":
+            log("finished")
+            return 0
+    return 0
+
+
+def status(_: argparse.Namespace) -> int:
+    catalog = json.loads(CATALOG.read_text())
+    today = dt.date.today()
+    log(f"catalog: {len(catalog)} afternoons in {CATALOG.parent}")
+    for i in range(6):
+        day = today + dt.timedelta(days=i)
+        if day.weekday() < 5:
+            ep = todays_episode(catalog, day)
+            log(f"  {day:%a %b %d}: day {ep['number']}, {ep['title']} ({ep['duration'] / 60:.0f} min)")
+    log(f"microphone in use by: {', '.join(microphone_users()) or 'nothing'}")
+    log(f"players playing now: {', '.join(others_playing()) or 'none'}")
+    return 0
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    sub = parser.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("play")
+    p.add_argument("--dry-run", action="store_true")
+    p.add_argument("--episode", type=int)
+    p.add_argument("--wait-for-call", type=float, default=45.0, metavar="MINUTES")
+    sub.add_parser("status")
+    args = parser.parse_args()
+    return play(args) if args.cmd == "play" else status(args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

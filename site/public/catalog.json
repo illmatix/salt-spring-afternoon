@@ -1,0 +1,486 @@
+{
+ "show": "A Salt Spring Afternoon",
+ "timezone": "America/Vancouver",
+ "offsets": [
+  {
+   "from": "2026-11-27T19:00:00Z",
+   "minutes": -420
+  }
+ ],
+ "start": "13:00",
+ "epoch": "2026-11-27",
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Music Written on Holiday",
+   "description": "Composers who got away for a summer and came home with something wonderful: Mendelssohn in the Hebrides, Dvorak in Iowa, Brahms by an Austrian lake, then Grieg, Schubert, Borodin, Haydn, Smetana and Suk.",
+   "duration": 7481,
+   "bytes": 179548043,
+   "audio": "/audio/salt-spring-afternoon-01-24edaf90.mp3",
+   "chapters": [
+    {
+     "start": 0.0,
+     "title": "Good afternoon, friends"
+    },
+    {
+     "start": 97.9,
+     "title": "Mendelssohn: The Hebrides"
+    },
+    {
+     "start": 844.2,
+     "title": "Dvořák: 'American' Quartet, Lento"
+    },
+    {
+     "start": 1388.5,
+     "title": "Brahms: Symphony No. 2 · I. Allegro non troppo"
+    },
+    {
+     "start": 2467.5,
+     "title": "Brahms: Symphony No. 2 · II. Adagio non troppo"
+    },
+    {
+     "start": 3024.3,
+     "title": "Brahms: Symphony No. 2 · III. Allegretto grazioso"
+    },
+    {
+     "start": 3330.6,
+     "title": "Brahms: Symphony No. 2 · IV. Allegro con spirito"
+    },
+    {
+     "start": 3916.9,
+     "title": "Bach: Goldberg Variations, Aria"
+    },
+    {
+     "start": 4271.4,
+     "title": "A fond good afternoon"
+    },
+    {
+     "start": 4300.1,
+     "title": "Hour two · Good afternoon from me"
+    },
+    {
+     "start": 4358.6,
+     "title": "Grieg: Morning, from Peer Gynt"
+    },
+    {
+     "start": 4588.6,
+     "title": "Schubert: Sonata in A, D. 664 · I"
+    },
+    {
+     "start": 5098.3,
+     "title": "Borodin: String Quartet No. 2, Notturno"
+    },
+    {
+     "start": 5706.6,
+     "title": "Haydn: 'Lark' Quartet · I"
+    },
+    {
+     "start": 6120.4,
+     "title": "Smetana: Vltava"
+    },
+    {
+     "start": 6963.3,
+     "title": "Suk: Meditation on the St Wenceslas chorale"
+    },
+    {
+     "start": 7414.8,
+     "title": "Farewell"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Grand Tours",
+   "description": "An afternoon of musical journeys, from Borodin's imagined caravan to Mendelssohn's Scottish and Italian symphonies, with Grieg's theatrical traveller, Dvorak's American quartet and Chopin's piano music offering different ways to hear the world away from home.",
+   "duration": 7054,
+   "bytes": 169291896,
+   "audio": "/audio/salt-spring-afternoon-02-545ac87f.mp3",
+   "chapters": [
+    {
+     "start": 0.0,
+     "title": "Good afternoon, friends"
+    },
+    {
+     "start": 106.7,
+     "title": "Borodin: In the Steppes of Central Asia"
+    },
+    {
+     "start": 644.0,
+     "title": "Mendelssohn: 'Scottish' Symphony · I. Andante con moto - Allegro un poco agitato"
+    },
+    {
+     "start": 1585.4,
+     "title": "Mendelssohn: 'Scottish' Symphony · II. Vivace non troppo"
+    },
+    {
+     "start": 1851.1,
+     "title": "Mendelssohn: 'Scottish' Symphony · III. Adagio"
+    },
+    {
+     "start": 2420.5,
+     "title": "Mendelssohn: 'Scottish' Symphony · IV. Allegro vivacissimo - Allegro maestoso assai"
+    },
+    {
+     "start": 3101.4,
+     "title": "Chopin: Nocturne in F, Op. 15 No. 1"
+    },
+    {
+     "start": 3473.8,
+     "title": "A fond good afternoon"
+    },
+    {
+     "start": 3507.3,
+     "title": "Hour two · Good afternoon from me"
+    },
+    {
+     "start": 3572.4,
+     "title": "Grieg: Anitra's Dance, from Peer Gynt"
+    },
+    {
+     "start": 3812.1,
+     "title": "Mendelssohn: 'Italian' Symphony · I. Allegro vivace"
+    },
+    {
+     "start": 4353.7,
+     "title": "Mendelssohn: 'Italian' Symphony · II. Andante con moto"
+    },
+    {
+     "start": 4704.9,
+     "title": "Mendelssohn: 'Italian' Symphony · III. Con moto moderato"
+    },
+    {
+     "start": 5133.4,
+     "title": "Mendelssohn: 'Italian' Symphony · IV. Saltarello: Presto"
+    },
+    {
+     "start": 5502.0,
+     "title": "Dvořák: 'American' Quartet · IV. Finale"
+    },
+    {
+     "start": 5924.9,
+     "title": "Chopin: Ballade No. 1 in G minor, Op. 23"
+    },
+    {
+     "start": 6612.9,
+     "title": "Chopin: Waltz in A minor, Op. 34 No. 2"
+    },
+    {
+     "start": 6985.1,
+     "title": "Farewell"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Heroes",
+   "description": "Heroes real and imagined take the stage, from Beethoven's Egmont and the great Eroica Symphony to Mozart's fairy tale, Grieg's threatening trolls and Chopin's Heroic Polonaise, with quieter music offering a little shelter after the adventures.",
+   "duration": 7327,
+   "bytes": 175841514,
+   "audio": "/audio/salt-spring-afternoon-03-deec7dbb.mp3",
+   "chapters": [
+    {
+     "start": 0.0,
+     "title": "Good afternoon, friends"
+    },
+    {
+     "start": 92.0,
+     "title": "Beethoven: Egmont Overture"
+    },
+    {
+     "start": 703.3,
+     "title": "Beethoven: 'Eroica' Symphony · I. Allegro con brio"
+    },
+    {
+     "start": 1705.2,
+     "title": "Beethoven: 'Eroica' Symphony · II. Marcia funebre: Adagio assai"
+    },
+    {
+     "start": 2634.8,
+     "title": "Beethoven: 'Eroica' Symphony · III. Scherzo: Allegro vivace"
+    },
+    {
+     "start": 2988.0,
+     "title": "Beethoven: 'Eroica' Symphony · IV. Finale: Allegro molto"
+    },
+    {
+     "start": 3692.8,
+     "title": "Bach: Goldberg Variations, Variation 13"
+    },
+    {
+     "start": 4105.5,
+     "title": "A fond good afternoon"
+    },
+    {
+     "start": 4141.5,
+     "title": "Hour two · Good afternoon from me"
+    },
+    {
+     "start": 4210.1,
+     "title": "Mozart: The Magic Flute, Overture"
+    },
+    {
+     "start": 4611.7,
+     "title": "Grieg: In the Hall of the Mountain King"
+    },
+    {
+     "start": 4830.3,
+     "title": "Beethoven: Coriolan Overture"
+    },
+    {
+     "start": 5400.2,
+     "title": "Chopin: Polonaise in A-flat, Op. 53, 'Heroic'"
+    },
+    {
+     "start": 5908.2,
+     "title": "Brahms: Tragic Overture"
+    },
+    {
+     "start": 6810.6,
+     "title": "Chopin: Nocturne in D-flat, Op. 27 No. 2"
+    },
+    {
+     "start": 7251.6,
+     "title": "Farewell"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Autumn Light",
+   "description": "Late works and backward glances catch the warmth of an autumn afternoon, with Brahms's Fourth Symphony at the centre, quiet company from Mendelssohn and Bach, and a second hour that finds its way through Schubert to Chopin.",
+   "duration": 6751,
+   "bytes": 162027755,
+   "audio": "/audio/salt-spring-afternoon-04-c065958f.mp3",
+   "chapters": [
+    {
+     "start": 0.0,
+     "title": "Good afternoon, friends"
+    },
+    {
+     "start": 99.4,
+     "title": "Mendelssohn: String Quartet No. 6, Op. 80 · III. Adagio"
+    },
+    {
+     "start": 659.2,
+     "title": "Brahms: Symphony No. 4 · I. Allegro non troppo"
+    },
+    {
+     "start": 1512.5,
+     "title": "Brahms: Symphony No. 4 · II. Andante moderato"
+    },
+    {
+     "start": 2189.9,
+     "title": "Brahms: Symphony No. 4 · III. Allegro giocoso"
+    },
+    {
+     "start": 2573.0,
+     "title": "Brahms: Symphony No. 4 · IV. Allegro energico e passionato"
+    },
+    {
+     "start": 3242.5,
+     "title": "Bach: Goldberg Variations, Variation 25"
+    },
+    {
+     "start": 3724.9,
+     "title": "A fond good afternoon"
+    },
+    {
+     "start": 3761.4,
+     "title": "Hour two · Good afternoon from me"
+    },
+    {
+     "start": 3828.2,
+     "title": "Schubert: Sonata in A, D. 959 · II. Andantino"
+    },
+    {
+     "start": 4374.5,
+     "title": "Mozart: String Quartet in D minor, K. 421 · II. Andante"
+    },
+    {
+     "start": 4762.0,
+     "title": "Haydn: 'Lark' Quartet · II. Adagio cantabile"
+    },
+    {
+     "start": 5116.4,
+     "title": "Grieg: Aase's Death, from Peer Gynt"
+    },
+    {
+     "start": 5451.8,
+     "title": "Chopin: Ballade No. 4 in F minor, Op. 52"
+    },
+    {
+     "start": 6280.9,
+     "title": "Chopin: Nocturne in E, Op. 62 No. 2"
+    },
+    {
+     "start": 6682.6,
+     "title": "Farewell"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Slavic Winter",
+   "description": "Bells against the dark, a great symphony fading into silence, and dances for a room with the curtains drawn: Rimsky-Korsakov and Tchaikovsky lead a winter afternoon that warms into chamber music by Borodin, Dvorak and Chopin.",
+   "duration": 6973,
+   "bytes": 167348658,
+   "audio": "/audio/salt-spring-afternoon-05-caa90782.mp3",
+   "chapters": [
+    {
+     "start": 0.0,
+     "title": "Good afternoon, friends"
+    },
+    {
+     "start": 110.3,
+     "title": "Rimsky-Korsakov: Russian Easter Festival Overture"
+    },
+    {
+     "start": 1122.9,
+     "title": "Tchaikovsky: 'Pathétique' Symphony · I. Adagio - Allegro non troppo"
+    },
+    {
+     "start": 2269.0,
+     "title": "Tchaikovsky: 'Pathétique' Symphony · II. Allegro con grazia"
+    },
+    {
+     "start": 2767.6,
+     "title": "Tchaikovsky: 'Pathétique' Symphony · III. Allegro molto vivace"
+    },
+    {
+     "start": 3364.4,
+     "title": "Tchaikovsky: 'Pathétique' Symphony · IV. Finale: Adagio lamentoso"
+    },
+    {
+     "start": 3983.6,
+     "title": "A fond good afternoon"
+    },
+    {
+     "start": 4016.6,
+     "title": "Hour two · Good afternoon from me"
+    },
+    {
+     "start": 4084.4,
+     "title": "Borodin: String Quartet No. 2 · I. Allegro moderato"
+    },
+    {
+     "start": 4625.6,
+     "title": "Chopin: Mazurka in A minor, Op. 17 No. 4"
+    },
+    {
+     "start": 4995.0,
+     "title": "Dvořák: String Quartet No. 10, 'Slavonic' · II. Dumka"
+    },
+    {
+     "start": 5529.0,
+     "title": "Borodin: String Quartet No. 1 · II. Andante con moto"
+    },
+    {
+     "start": 6121.0,
+     "title": "Dvořák: String Quartet No. 10, 'Slavonic' · IV. Finale"
+    },
+    {
+     "start": 6621.0,
+     "title": "Chopin: Waltz in B minor, Op. 69 No. 2"
+    },
+    {
+     "start": 6904.9,
+     "title": "Farewell"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Friends and Letters",
+   "description": "An afternoon of musical friendship, from Mozart's affectionate dedication to Haydn and Clara Schumann's response to Brahms, through Schubert's circle and Mozart's letters, to Chopin's piano pieces and the women named on their title pages.",
+   "duration": 6623,
+   "bytes": 158950088,
+   "audio": "/audio/salt-spring-afternoon-06-f0e503c7.mp3",
+   "chapters": [
+    {
+     "start": 0.0,
+     "title": "Good afternoon, friends"
+    },
+    {
+     "start": 95.7,
+     "title": "Mozart: 'Dissonance' Quartet, K. 465 · I. Adagio - Allegro"
+    },
+    {
+     "start": 683.8,
+     "title": "Brahms: Symphony No. 3 · I. Allegro con brio"
+    },
+    {
+     "start": 1383.4,
+     "title": "Brahms: Symphony No. 3 · II. Andante"
+    },
+    {
+     "start": 1915.1,
+     "title": "Brahms: Symphony No. 3 · III. Poco allegretto"
+    },
+    {
+     "start": 2287.5,
+     "title": "Brahms: Symphony No. 3 · IV. Allegro"
+    },
+    {
+     "start": 2875.2,
+     "title": "Schubert: Sonata in A, D. 664 · II. Andante"
+    },
+    {
+     "start": 3245.1,
+     "title": "A fond good afternoon"
+    },
+    {
+     "start": 3277.5,
+     "title": "Hour two · Good afternoon from me"
+    },
+    {
+     "start": 3341.8,
+     "title": "Mozart: The Marriage of Figaro, Overture"
+    },
+    {
+     "start": 3583.7,
+     "title": "Haydn: 'Lark' Quartet · III. Menuetto: Allegretto"
+    },
+    {
+     "start": 3886.0,
+     "title": "Haydn: 'Lark' Quartet · IV. Finale: Vivace"
+    },
+    {
+     "start": 3979.3,
+     "title": "Mozart: Symphony No. 40 · I. Molto allegro"
+    },
+    {
+     "start": 4416.7,
+     "title": "Mozart: Symphony No. 40 · II. Andante"
+    },
+    {
+     "start": 4875.7,
+     "title": "Mozart: Symphony No. 40 · III. Menuetto: Allegretto"
+    },
+    {
+     "start": 5150.0,
+     "title": "Mozart: Symphony No. 40 · IV. Allegro assai"
+    },
+    {
+     "start": 5436.5,
+     "title": "Chopin: Nocturne in E-flat, Op. 9 No. 2"
+    },
+    {
+     "start": 5782.8,
+     "title": "Chopin: Waltz in D-flat, Op. 64 No. 1, 'Minute'"
+    },
+    {
+     "start": 5962.9,
+     "title": "Chopin: Waltz in C-sharp minor, Op. 64 No. 2"
+    },
+    {
+     "start": 6193.0,
+     "title": "Chopin: Nocturne in B, Op. 32 No. 1"
+    },
+    {
+     "start": 6550.1,
+     "title": "Farewell"
+    }
+   ]
+  }
+ ]
+}

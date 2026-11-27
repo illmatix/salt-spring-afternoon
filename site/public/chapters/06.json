@@ -1,0 +1,89 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Good afternoon, friends"
+  },
+  {
+   "startTime": 95.7,
+   "title": "Mozart: 'Dissonance' Quartet, K. 465 · I. Adagio - Allegro"
+  },
+  {
+   "startTime": 683.8,
+   "title": "Brahms: Symphony No. 3 · I. Allegro con brio"
+  },
+  {
+   "startTime": 1383.4,
+   "title": "Brahms: Symphony No. 3 · II. Andante"
+  },
+  {
+   "startTime": 1915.1,
+   "title": "Brahms: Symphony No. 3 · III. Poco allegretto"
+  },
+  {
+   "startTime": 2287.5,
+   "title": "Brahms: Symphony No. 3 · IV. Allegro"
+  },
+  {
+   "startTime": 2875.2,
+   "title": "Schubert: Sonata in A, D. 664 · II. Andante"
+  },
+  {
+   "startTime": 3245.1,
+   "title": "A fond good afternoon"
+  },
+  {
+   "startTime": 3277.5,
+   "title": "Hour two · Good afternoon from me"
+  },
+  {
+   "startTime": 3341.8,
+   "title": "Mozart: The Marriage of Figaro, Overture"
+  },
+  {
+   "startTime": 3583.7,
+   "title": "Haydn: 'Lark' Quartet · III. Menuetto: Allegretto"
+  },
+  {
+   "startTime": 3886.0,
+   "title": "Haydn: 'Lark' Quartet · IV. Finale: Vivace"
+  },
+  {
+   "startTime": 3979.3,
+   "title": "Mozart: Symphony No. 40 · I. Molto allegro"
+  },
+  {
+   "startTime": 4416.7,
+   "title": "Mozart: Symphony No. 40 · II. Andante"
+  },
+  {
+   "startTime": 4875.7,
+   "title": "Mozart: Symphony No. 40 · III. Menuetto: Allegretto"
+  },
+  {
+   "startTime": 5150.0,
+   "title": "Mozart: Symphony No. 40 · IV. Allegro assai"
+  },
+  {
+   "startTime": 5436.5,
+   "title": "Chopin: Nocturne in E-flat, Op. 9 No. 2"
+  },
+  {
+   "startTime": 5782.8,
+   "title": "Chopin: Waltz in D-flat, Op. 64 No. 1, 'Minute'"
+  },
+  {
+   "startTime": 5962.9,
+   "title": "Chopin: Waltz in C-sharp minor, Op. 64 No. 2"
+  },
+  {
+   "startTime": 6193.0,
+   "title": "Chopin: Nocturne in B, Op. 32 No. 1"
+  },
+  {
+   "startTime": 6550.1,
+   "title": "Farewell"
+  }
+ ]
+}

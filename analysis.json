@@ -1,0 +1,1068 @@
+{
+ "00-respighi-suite2-dorati.mp3": {
+  "secs": 1159.0,
+  "I": -16.5,
+  "LRA": 23.0,
+  "TP": -0.4,
+  "tags": {
+   "artist": "Philharmonia Hungarica",
+   "album_artist": "Antal Doráti",
+   "composer": "RESPIGHI, Ottorino",
+   "album": "Respighi - Antal Dorati, Philharmonia Hungarica ‎– Ancient Airs & Dance"
+  }
+ },
+ "01-mendelssohn-hebrides.mp3": {
+  "secs": 682.6,
+  "I": -20.3,
+  "LRA": 18.4,
+  "TP": -1.0,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Felix Mendelssohn",
+   "title": "Felix Mendelssohn - Hebrides Overture Fingal's Cave",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "02-dvorak-american-lento.mp3": {
+  "secs": 471.5,
+  "I": -23.9,
+  "LRA": 13.0,
+  "TP": -3.7,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "AntonÃ­n DvoÅÃ¡k",
+   "title": "AntonÃ­n DvoÅÃ¡k - String Quartet No. 12 in F Major, Op. 96, American - 02 - Lento",
+   "artist": "Musopen String Quartet",
+   "album_artist": "Musopen String Quartet"
+  }
+ },
+ "03a-brahms2-i.mp3": {
+  "secs": 1000.3,
+  "I": -15.8,
+  "LRA": 18.4,
+  "TP": -0.7,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Johannes Brahms",
+   "title": "Johannes Brahms - Symphon No. 2 in D Major, Op. 73 - 01 - Allegro non troppo",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "03b-brahms2-ii.mp3": {
+  "secs": 556.3,
+  "I": -17.8,
+  "LRA": 16.8,
+  "TP": -0.8,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Johannes Brahms",
+   "title": "Johannes Brahms - Symphon No. 2 in D Major, Op. 73 - 02 - Adagio non toppo",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "03c-brahms2-iii.mp3": {
+  "secs": 302.9,
+  "I": -22.2,
+  "LRA": 16.4,
+  "TP": -1.6,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Johannes Brahms",
+   "title": "Johannes Brahms - Symphon No. 2 in D Major, Op. 73 - 03 - Allegretto Grazioso (take 1)",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "03d-brahms2-iv.mp3": {
+  "secs": 585.4,
+  "I": -14.8,
+  "LRA": 18.1,
+  "TP": -0.4,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Johannes Brahms",
+   "title": "Johannes Brahms - Symphon No. 2 in D Major, Op. 73 - 04 - Allegro Con Spirito",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "04-bach-goldberg-aria.mp3": {
+  "secs": 292.5,
+  "I": -26.7,
+  "LRA": 12.7,
+  "TP": -10.9,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Johann Sebastian Bach",
+   "title": "Johann Sebastian Bach - 01 - Goldberg Variations, BWV. 988 - Aria",
+   "artist": "Shelley Katz",
+   "album_artist": "Shelley Katz"
+  }
+ },
+ "05-grieg-morning.mp3": {
+  "secs": 229.2,
+  "I": -19.1,
+  "LRA": 16.3,
+  "TP": -1.0,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Edvard Grieg",
+   "title": "Edvard Grieg - Peer Gynt Suite No. 1, Op. 46 - 01 - Morning",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "06-schubert-d664-i.mp3": {
+  "secs": 466.2,
+  "I": -18.0,
+  "LRA": 11.5,
+  "TP": 0.1,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Franz Schubert",
+   "title": "Franz Schubert - Sonata in A Major, D. 664 - 01 - Allegro moderato",
+   "artist": "Paul Pitman",
+   "album_artist": "Paul Pitman"
+  }
+ },
+ "07-borodin-q2-notturno.mp3": {
+  "secs": 547.4,
+  "I": -20.4,
+  "LRA": 10.1,
+  "TP": -0.6,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Alexander Borodin",
+   "title": "Alexander Borodin - String Quartet No. 2 in D Major - 03 - Nocturne Andante",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "08-haydn-lark-i.mp3": {
+  "secs": 371.7,
+  "I": -22.2,
+  "LRA": 10.1,
+  "TP": -3.1,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Joseph Haydn",
+   "title": "Joseph Haydn - String Quartet in D, Op. 645, H 363, Lark - 01 - Allegro Moderato",
+   "artist": "Musopen String Quartet",
+   "album_artist": "Musopen String Quartet"
+  }
+ },
+ "09-smetana-vltava.mp3": {
+  "secs": 770.9,
+  "I": -12.3,
+  "LRA": 20.6,
+  "TP": 0.6,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "BedÅich Smetana",
+   "title": "BedÅich Smetana - MÃ¡ vlast - Vltava",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "10-suk-meditation.mp3": {
+  "secs": 405.5,
+  "I": -17.9,
+  "LRA": 15.8,
+  "TP": -0.8,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Josef Suk",
+   "title": "Josef Suk - Meditation",
+   "artist": "Musopen String Quartet",
+   "album_artist": "Musopen String Quartet"
+  }
+ },
+ "e2-borodin-steppes.mp3": {
+  "secs": 458.3,
+  "I": -20.9,
+  "LRA": 22.7,
+  "TP": -1.0,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Alexander Borodin",
+   "title": "Alexander Borodin - In the Steppes of Central Asia",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e2-chopin-ballade-1.mp3": {
+  "secs": 613.6,
+  "I": -16.0,
+  "LRA": 19.6,
+  "TP": -0.0,
+  "tags": {
+   "title": "tmp",
+   "comment": "https://archive.org/details/"
+  }
+ },
+ "e2-chopin-nocturne-op15-1.mp3": {
+  "secs": 305.5,
+  "I": -22.0,
+  "LRA": 18.4,
+  "TP": -3.0,
+  "tags": {
+   "title": "Nocturne, Op. 15 no. 1 in F ma",
+   "comment": "https://archive.org/details/"
+  }
+ },
+ "e2-chopin-waltz-op34-2.mp3": {
+  "secs": 303.1,
+  "I": -21.1,
+  "LRA": 14.2,
+  "TP": -2.5,
+  "tags": {
+   "title": "Waltz Op. 34 no. 2 in A minor",
+   "comment": "https://archive.org/details/"
+  }
+ },
+ "e2-dvorak-american-finale.mp3": {
+  "secs": 351.6,
+  "I": -21.0,
+  "LRA": 12.9,
+  "TP": -0.9,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "AntonÃ­n DvoÅÃ¡k",
+   "title": "AntonÃ­n DvoÅÃ¡k - String Quartet No. 12 in F Major, Op. 96, American - 04 - Finale - Vivace ma non troppo",
+   "artist": "Musopen String Quartet",
+   "album_artist": "Musopen String Quartet"
+  }
+ },
+ "e2-grieg-anitra.mp3": {
+  "secs": 239.7,
+  "I": -31.8,
+  "LRA": 15.7,
+  "TP": -11.2,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Edvard Grieg",
+   "title": "Edvard Grieg - Peer Gynt Suite No. 1, Op. 46 - 03 - Anitra's Dream",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e2-mendelssohn-italian-1.mp3": {
+  "secs": 463.1,
+  "I": -17.5,
+  "LRA": 18.0,
+  "TP": -1.0,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Felix Mendelssohn",
+   "title": "Felix Mendelssohn - Symphony No. 4 in A Major, Op. 90 'Italian' - 01 - Allegro vivace",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e2-mendelssohn-italian-2.mp3": {
+  "secs": 347.9,
+  "I": -22.5,
+  "LRA": 15.1,
+  "TP": -1.9,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Felix Mendelssohn",
+   "title": "Felix Mendelssohn - Symphony No. 4 in A Major, Op. 90 'Italian' - 02 - Andante con moto",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e2-mendelssohn-italian-3.mp3": {
+  "secs": 425.7,
+  "I": -20.5,
+  "LRA": 13.0,
+  "TP": -1.9,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Felix Mendelssohn",
+   "title": "Felix Mendelssohn - Symphony No. 4 in A Major, Op. 90 'Italian' - 03 - Con moto moderato",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e2-mendelssohn-italian-4.mp3": {
+  "secs": 367.6,
+  "I": -17.2,
+  "LRA": 18.9,
+  "TP": -1.0,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Felix Mendelssohn",
+   "title": "Felix Mendelssohn - Symphony No. 4 in A Major, Op. 90 'Italian' - 04 - Saltarello (Presto)",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e2-mendelssohn-scottish-1.mp3": {
+  "secs": 845.9,
+  "I": -20.9,
+  "LRA": 16.8,
+  "TP": -2.9,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Felix Mendelssohn",
+   "title": "Felix Mendelssohn - Symphony No. 3 in A Minor 'Scottish', Op. 56 - 01 - Andante con moto",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e2-mendelssohn-scottish-2.mp3": {
+  "secs": 264.1,
+  "I": -23.8,
+  "LRA": 16.9,
+  "TP": -6.2,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Felix Mendelssohn",
+   "title": "Felix Mendelssohn - Symphony No. 3 in A Minor 'Scottish', Op. 56 - 02 - Vivace non troppo",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e2-mendelssohn-scottish-3.mp3": {
+  "secs": 572.0,
+  "I": -21.6,
+  "LRA": 20.0,
+  "TP": -1.2,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Felix Mendelssohn",
+   "title": "Felix Mendelssohn - Symphony No. 3 in A Minor 'Scottish', Op. 56 - 03 - Adagio",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e2-mendelssohn-scottish-4.mp3": {
+  "secs": 682.2,
+  "I": -17.2,
+  "LRA": 18.6,
+  "TP": -1.4,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Felix Mendelssohn",
+   "title": "Felix Mendelssohn - Symphony No. 3 in A Minor 'Scottish', Op. 56 - 04 - Allegro vivacissimo",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e3-bach-goldberg-var13.mp3": {
+  "secs": 338.9,
+  "I": -30.5,
+  "LRA": 11.4,
+  "TP": -11.5,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Johann Sebastian Bach",
+   "title": "Johann Sebastian Bach - 14 - Goldberg Variations, BWV. 988 - Variation 13",
+   "artist": "Shelley Katz",
+   "album_artist": "Shelley Katz"
+  }
+ },
+ "e3-beethoven-coriolan.mp3": {
+  "secs": 498.7,
+  "I": -14.9,
+  "LRA": 19.7,
+  "TP": -0.8,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Ludwig van Beethoven",
+   "title": "Ludwig van Beethoven - Coriolan Overture",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e3-beethoven-egmont.mp3": {
+  "secs": 540.9,
+  "I": -15.0,
+  "LRA": 18.6,
+  "TP": -0.7,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Ludwig van Beethoven",
+   "title": "Ludwig van Beethoven - Egmont Overture, Op. 84",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e3-beethoven-eroica-1.mp3": {
+  "secs": 911.6,
+  "I": -18.2,
+  "LRA": 17.0,
+  "TP": -0.9,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Ludwig van Beethoven",
+   "title": "Ludwig van Beethoven - Symphony No. 3 in E Flat Major Eroica, Op. 55 - 01 - Allegro con brio",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e3-beethoven-eroica-2.mp3": {
+  "secs": 928.5,
+  "I": -20.8,
+  "LRA": 19.5,
+  "TP": -1.4,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Ludwig van Beethoven",
+   "title": "Ludwig van Beethoven - Symphony No. 3 in E Flat Major Eroica, Op. 55 - 02 - Marcia funebre Adagio assai",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e3-beethoven-eroica-3.mp3": {
+  "secs": 349.4,
+  "I": -19.3,
+  "LRA": 20.7,
+  "TP": -0.9,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Ludwig van Beethoven",
+   "title": "Ludwig van Beethoven - Symphony No. 3 in E Flat Major Eroica, Op. 55 - 03 - Scherzo Allegro vivace",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e3-beethoven-eroica-4.mp3": {
+  "secs": 704.7,
+  "I": -18.6,
+  "LRA": 18.7,
+  "TP": -0.8,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Ludwig van Beethoven",
+   "title": "Ludwig van Beethoven - Symphony No. 3 in E Flat Major Eroica, Op. 55 - 04 - Finale Allegro molto",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e3-brahms-tragic.mp3": {
+  "secs": 829.8,
+  "I": -17.2,
+  "LRA": 16.9,
+  "TP": -0.9,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Johannes Brahms",
+   "title": "Johannes Brahms - Tragic Overture",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e3-chopin-nocturne-op27-2.mp3": {
+  "secs": 377.8,
+  "I": -18.4,
+  "LRA": 16.6,
+  "TP": -0.7,
+  "tags": {
+   "title": "tmp",
+   "comment": "https://archive.org/details/"
+  }
+ },
+ "e3-chopin-polonaise-op53.mp3": {
+  "secs": 438.7,
+  "I": -19.1,
+  "LRA": 8.8,
+  "TP": -3.2,
+  "tags": {
+   "title": "Polonaise, Op. 53 in A flat ma",
+   "comment": "https://archive.org/details/"
+  }
+ },
+ "e3-grieg-mountain-king.mp3": {
+  "secs": 154.1,
+  "I": -12.4,
+  "LRA": 24.7,
+  "TP": -0.0,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Edvard Grieg",
+   "title": "Edvard Grieg - Peer Gynt Suite No. 1, Op. 46 - 04 - In the Hall of the Mountain King",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e3-mozart-magic-flute.mp3": {
+  "secs": 400.8,
+  "I": -14.1,
+  "LRA": 18.4,
+  "TP": -0.7,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Wolfgang Amadeus Mozart",
+   "title": "Wolfgang Amadeus Mozart - Magic Flute Overture",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e4-bach-goldberg-var25.mp3": {
+  "secs": 410.5,
+  "I": -26.4,
+  "LRA": 19.8,
+  "TP": -5.5,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Johann Sebastian Bach",
+   "title": "Johann Sebastian Bach - 26 - Goldberg Variations, BWV. 988 - Variation 25",
+   "artist": "Shelley Katz",
+   "album_artist": "Shelley Katz"
+  }
+ },
+ "e4-brahms-4-1.mp3": {
+  "secs": 760.7,
+  "I": -16.2,
+  "LRA": 13.4,
+  "TP": -0.9,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Johannes Brahms",
+   "title": "Johannes Brahms - Symphony No. 4 in E Minor, Op. 98 - 01 - Allegro Non Troppo",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e4-brahms-4-2.mp3": {
+  "secs": 674.2,
+  "I": -19.1,
+  "LRA": 16.9,
+  "TP": -1.5,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Johannes Brahms",
+   "title": "Johannes Brahms - Symphony No. 4 in E Minor, Op. 98 - 02 - Andante Moderato",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e4-brahms-4-3.mp3": {
+  "secs": 379.2,
+  "I": -15.0,
+  "LRA": 15.9,
+  "TP": -0.8,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Johannes Brahms",
+   "title": "Johannes Brahms - Symphony No. 4 in E Minor, Op. 98 - 03 - Allegro Giocoso",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e4-brahms-4-4.mp3": {
+  "secs": 667.7,
+  "I": -14.8,
+  "LRA": 19.2,
+  "TP": -0.8,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Johannes Brahms",
+   "title": "Johannes Brahms - Symphony No. 4 in E Minor, Op. 98 - 04 - Allegro Energico e Passionato",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e4-chopin-ballade-4.mp3": {
+  "secs": 762.0,
+  "I": -16.5,
+  "LRA": 19.2,
+  "TP": 0.1,
+  "tags": {
+   "title": "tmp",
+   "comment": "https://archive.org/details/"
+  }
+ },
+ "e4-chopin-nocturne-op62-2.mp3": {
+  "secs": 339.6,
+  "I": -20.8,
+  "LRA": 14.2,
+  "TP": -3.1,
+  "tags": {
+   "title": "Nocturne, Op. 62 no. 2 in E",
+   "comment": "https://archive.org/details/"
+  }
+ },
+ "e4-grieg-aase.mp3": {
+  "secs": 273.8,
+  "I": -25.4,
+  "LRA": 21.3,
+  "TP": -8.4,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Edvard Grieg",
+   "title": "Edvard Grieg - Peer Gynt Suite No. 1, Op. 46 - 02 - Aase's Death",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e4-haydn-lark-adagio.mp3": {
+  "secs": 291.8,
+  "I": -24.6,
+  "LRA": 9.1,
+  "TP": -7.1,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Joseph Haydn",
+   "title": "Joseph Haydn - String Quartet in D, Op. 645, H 363, Lark - 02 - Adagio, Cantabile",
+   "artist": "Musopen String Quartet",
+   "album_artist": "Musopen String Quartet"
+  }
+ },
+ "e4-mendelssohn-op80-adagio.mp3": {
+  "secs": 486.5,
+  "I": -20.0,
+  "LRA": 11.8,
+  "TP": -3.0,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Felix Mendelssohn",
+   "title": "Felix Mendelssohn - String Quartet No. 6 in F Minor, Op. 80 - 03 - Adagio",
+   "artist": "Musopen String Quartet",
+   "album_artist": "Musopen String Quartet"
+  }
+ },
+ "e4-mozart-k421-andante.mp3": {
+  "secs": 315.2,
+  "I": -23.6,
+  "LRA": 13.6,
+  "TP": -4.2,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Wolfgang Amadeus Mozart",
+   "title": "Wolfgang Amadeus Mozart - String Quartet No. 15 in D Minor, K 421 - 02 - Andante",
+   "artist": "Musopen String Quartet",
+   "album_artist": "Musopen String Quartet"
+  }
+ },
+ "e4-schubert-d959-andantino.mp3": {
+  "secs": 546.0,
+  "I": -17.1,
+  "LRA": 16.9,
+  "TP": 0.4,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Franz Schubert",
+   "title": "Franz Schubert - Sonata in A Minor, D. 959 - 02 - Andantino",
+   "artist": "Paul Pitman",
+   "album_artist": "Paul Pitman"
+  }
+ },
+ "e5-borodin-q1-andante.mp3": {
+  "secs": 517.9,
+  "I": -19.9,
+  "LRA": 11.3,
+  "TP": -1.8,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Alexander Borodin",
+   "title": "Alexander Borodin - String Quartet No. 1 in A Major - 02 - Andante con moto",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e5-borodin-q2-allegro.mp3": {
+  "secs": 541.5,
+  "I": -19.0,
+  "LRA": 7.6,
+  "TP": -0.8,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Alexander Borodin",
+   "title": "Alexander Borodin - String Quartet No. 2 in D Major - 01 - Allegro moderato",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e5-chopin-mazurka-op17-4.mp3": {
+  "secs": 299.5,
+  "I": -26.0,
+  "LRA": 16.6,
+  "TP": -4.1,
+  "tags": {
+   "title": "Mazurka, Op. 17 no. 4 in A min",
+   "comment": "https://archive.org/details/"
+  }
+ },
+ "e5-chopin-waltz-op69-2.mp3": {
+  "secs": 215.9,
+  "I": -21.6,
+  "LRA": 8.1,
+  "TP": -3.5,
+  "tags": {
+   "title": "Waltz Op. 69 no. 2 in B minor,",
+   "comment": "https://archive.org/details/"
+  }
+ },
+ "e5-dvorak-op51-dumka.mp3": {
+  "secs": 465.8,
+  "I": -20.7,
+  "LRA": 11.0,
+  "TP": -1.7,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "AntonÃ­n DvoÅÃ¡k",
+   "title": "AntonÃ­n DvoÅÃ¡k - String Quartet No. 10 in E Flat, Op. 51 - 02 - Dumka",
+   "artist": "Musopen String Quartet",
+   "album_artist": "Musopen String Quartet"
+  }
+ },
+ "e5-dvorak-op51-finale.mp3": {
+  "secs": 434.3,
+  "I": -20.2,
+  "LRA": 11.7,
+  "TP": -1.7,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "AntonÃ­n DvoÅÃ¡k",
+   "title": "AntonÃ­n DvoÅÃ¡k - String Quartet No. 10 in E Flat, Op. 51 - 04 - Finale Allegro Assai",
+   "artist": "Musopen String Quartet",
+   "album_artist": "Musopen String Quartet"
+  }
+ },
+ "e5-rimsky-russian-easter.mp3": {
+  "secs": 936.0,
+  "I": -16.4,
+  "LRA": 22.9,
+  "TP": -0.8,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Nikolai Rimsky-Korsakov",
+   "title": "Nikolai Rimsky-Korsakov - Russian Easter Festival Overture, Op. 36",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e5-tchaikovsky-6-1.mp3": {
+  "secs": 1051.2,
+  "I": -21.2,
+  "LRA": 23.6,
+  "TP": -1.2,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Pyotr Ilyich Tchaikovsky",
+   "title": "Pyotr Ilyich Tchaikovsky - Symphony No. 6 in B Minor, Op. 74, 'PathÃ©tique' - 01 - Adagio, Allegro Non Troppo",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e5-tchaikovsky-6-2.mp3": {
+  "secs": 496.1,
+  "I": -26.0,
+  "LRA": 14.0,
+  "TP": -7.1,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Pyotr Ilyich Tchaikovsky",
+   "title": "Pyotr Ilyich Tchaikovsky - Symphony No. 6 in B Minor, Op. 74, 'PathÃ©tique' - 02 - Allegro con gracia",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e5-tchaikovsky-6-3.mp3": {
+  "secs": 593.1,
+  "I": -19.3,
+  "LRA": 20.9,
+  "TP": -0.8,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Pyotr Ilyich Tchaikovsky",
+   "title": "Pyotr Ilyich Tchaikovsky - Symphony No. 6 in B Minor, Op. 74, 'PathÃ©tique' - 03 - Allegro molto vivace",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e5-tchaikovsky-6-4.mp3": {
+  "secs": 619.0,
+  "I": -24.1,
+  "LRA": 21.7,
+  "TP": -4.5,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Pyotr Ilyich Tchaikovsky",
+   "title": "Pyotr Ilyich Tchaikovsky - Symphony No. 6 in B Minor, Op. 74, 'PathÃ©tique' - 04 - Finale Adagio lamentoso",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e6-brahms-3-1.mp3": {
+  "secs": 605.2,
+  "I": -18.9,
+  "LRA": 17.6,
+  "TP": -1.1,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Johannes Brahms",
+   "title": "Johannes Brahms - Symphony No. 3 in F Major, Op. 90 - 01 - Allegro con brio",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e6-brahms-3-2.mp3": {
+  "secs": 529.3,
+  "I": -25.1,
+  "LRA": 16.1,
+  "TP": -6.2,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Johannes Brahms",
+   "title": "Johannes Brahms - Symphony No. 3 in F Major, Op. 90 - 02 - Andante",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e6-brahms-3-3.mp3": {
+  "secs": 370.1,
+  "I": -26.7,
+  "LRA": 10.8,
+  "TP": -4.6,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Johannes Brahms",
+   "title": "Johannes Brahms - Symphony No. 3 in F Major, Op. 90 - 03 - Poco allegretto",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e6-brahms-3-4.mp3": {
+  "secs": 586.4,
+  "I": -18.6,
+  "LRA": 16.5,
+  "TP": -1.0,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Johannes Brahms",
+   "title": "Johannes Brahms - Symphony No. 3 in F Major, Op. 90 - 04 - Allegro",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e6-chopin-nocturne-op32-1.mp3": {
+  "secs": 301.1,
+  "I": -20.2,
+  "LRA": 13.8,
+  "TP": -2.2,
+  "tags": {
+   "title": "tmp",
+   "comment": "https://archive.org/details/"
+  }
+ },
+ "e6-chopin-nocturne-op9-2.mp3": {
+  "secs": 276.6,
+  "I": -20.4,
+  "LRA": 13.9,
+  "TP": -0.2,
+  "tags": {
+   "title": "tmp",
+   "comment": "https://archive.org/details/"
+  }
+ },
+ "e6-chopin-waltz-op64-1.mp3": {
+  "secs": 107.5,
+  "I": -18.1,
+  "LRA": 9.4,
+  "TP": -2.2,
+  "tags": {
+   "title": "Waltz Op. 64 no. 1 in D flat m",
+   "comment": "https://archive.org/details/"
+  }
+ },
+ "e6-chopin-waltz-op64-2.mp3": {
+  "secs": 230.1,
+  "I": -19.8,
+  "LRA": 12.1,
+  "TP": -2.4,
+  "tags": {
+   "title": "Waltz Op. 64 no. 2 in C sharp",
+   "comment": "https://archive.org/details/"
+  }
+ },
+ "e6-haydn-lark-finale.mp3": {
+  "secs": 91.5,
+  "I": -21.8,
+  "LRA": 9.4,
+  "TP": -3.3,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Joseph Haydn",
+   "title": "Joseph Haydn - String Quartet in D, Op. 645, H 363, Lark - 04 - Finale Vivace",
+   "artist": "Musopen String Quartet",
+   "album_artist": "Musopen String Quartet"
+  }
+ },
+ "e6-haydn-lark-menuetto.mp3": {
+  "secs": 226.7,
+  "I": -24.4,
+  "LRA": 8.6,
+  "TP": -6.4,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Joseph Haydn",
+   "title": "Joseph Haydn - String Quartet in D, Op. 645, H 363, Lark - 03 - Menuetto Allegretto",
+   "artist": "Musopen String Quartet",
+   "album_artist": "Musopen String Quartet"
+  }
+ },
+ "e6-mozart-40-1.mp3": {
+  "secs": 358.9,
+  "I": -16.9,
+  "LRA": 14.6,
+  "TP": -0.9,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Wolfgang Amadeus Mozart",
+   "title": "Wolfgang Amadeus Mozart - Symphony No. 40 in G Minor, K. 550 - 01 - Molto Allegro",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e6-mozart-40-2.mp3": {
+  "secs": 456.2,
+  "I": -19.8,
+  "LRA": 18.5,
+  "TP": -1.0,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Wolfgang Amadeus Mozart",
+   "title": "Wolfgang Amadeus Mozart - Symphony No. 40 in G Minor, K. 550 - 02 - Andante",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e6-mozart-40-3.mp3": {
+  "secs": 272.8,
+  "I": -19.2,
+  "LRA": 14.3,
+  "TP": -3.5,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Wolfgang Amadeus Mozart",
+   "title": "Wolfgang Amadeus Mozart - Symphony No. 40 in G Minor, K. 550 - 03 - Menuetto Allegretto",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e6-mozart-40-4.mp3": {
+  "secs": 284.8,
+  "I": -17.0,
+  "LRA": 13.8,
+  "TP": -1.5,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Wolfgang Amadeus Mozart",
+   "title": "Wolfgang Amadeus Mozart - Symphony No. 40 in G Minor, K. 550 - 04 - Allegro assai",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e6-mozart-figaro.mp3": {
+  "secs": 241.0,
+  "I": -16.0,
+  "LRA": 14.4,
+  "TP": -0.9,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Wolfgang Amadeus Mozart",
+   "title": "Wolfgang Amadeus Mozart - Marriage of Figaro",
+   "artist": "Czech National Symphony Orchestra",
+   "album_artist": "Czech National Symphony Orchestra"
+  }
+ },
+ "e6-mozart-k465-i.mp3": {
+  "secs": 513.2,
+  "I": -19.9,
+  "LRA": 9.9,
+  "TP": -1.0,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Wolfgang Amadeus Mozart",
+   "title": "Wolfgang Amadeus Mozart - String Quartet No. 19 in C, K 465, Dissonance - 01 - Adagio Allegro",
+   "artist": "Musopen String Quartet",
+   "album_artist": "Musopen String Quartet"
+  }
+ },
+ "e6-schubert-d664-andante.mp3": {
+  "secs": 290.9,
+  "I": -21.2,
+  "LRA": 9.7,
+  "TP": 0.0,
+  "tags": {
+   "comment": "http://archive.org/details/MusopenCollectionAsFlac",
+   "album": "Musopen Kickstarter Project",
+   "composer": "Franz Schubert",
+   "title": "Franz Schubert - Sonata in A Major, D. 664 - 02 - Andante",
+   "artist": "Paul Pitman",
+   "album_artist": "Paul Pitman"
+  }
+ }
+}

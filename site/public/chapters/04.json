@@ -1,0 +1,69 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Good afternoon, friends"
+  },
+  {
+   "startTime": 99.4,
+   "title": "Mendelssohn: String Quartet No. 6, Op. 80 · III. Adagio"
+  },
+  {
+   "startTime": 659.2,
+   "title": "Brahms: Symphony No. 4 · I. Allegro non troppo"
+  },
+  {
+   "startTime": 1512.5,
+   "title": "Brahms: Symphony No. 4 · II. Andante moderato"
+  },
+  {
+   "startTime": 2189.9,
+   "title": "Brahms: Symphony No. 4 · III. Allegro giocoso"
+  },
+  {
+   "startTime": 2573.0,
+   "title": "Brahms: Symphony No. 4 · IV. Allegro energico e passionato"
+  },
+  {
+   "startTime": 3242.5,
+   "title": "Bach: Goldberg Variations, Variation 25"
+  },
+  {
+   "startTime": 3724.9,
+   "title": "A fond good afternoon"
+  },
+  {
+   "startTime": 3761.4,
+   "title": "Hour two · Good afternoon from me"
+  },
+  {
+   "startTime": 3828.2,
+   "title": "Schubert: Sonata in A, D. 959 · II. Andantino"
+  },
+  {
+   "startTime": 4374.5,
+   "title": "Mozart: String Quartet in D minor, K. 421 · II. Andante"
+  },
+  {
+   "startTime": 4762.0,
+   "title": "Haydn: 'Lark' Quartet · II. Adagio cantabile"
+  },
+  {
+   "startTime": 5116.4,
+   "title": "Grieg: Aase's Death, from Peer Gynt"
+  },
+  {
+   "startTime": 5451.8,
+   "title": "Chopin: Ballade No. 4 in F minor, Op. 52"
+  },
+  {
+   "startTime": 6280.9,
+   "title": "Chopin: Nocturne in E, Op. 62 No. 2"
+  },
+  {
+   "startTime": 6682.6,
+   "title": "Farewell"
+  }
+ ]
+}

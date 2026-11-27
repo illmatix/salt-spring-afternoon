@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>A Salt Spring Afternoon</title>
+    <link>https://saltspring.chadpayne.ca/</link>
+    <atom:link href="https://saltspring.chadpayne.ca/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-ca</language>
+    <description>Two hours of classical music and stories, every weekday at one in the afternoon, Pacific time. Two hosts introduce every piece with the story behind it, in the spirit of the afternoon radio that drifted over the Gulf Islands from Vancouver. Public-domain recordings from Musopen.</description>
+    <itunes:summary>Two hours of classical music and stories, every weekday at one in the afternoon, Pacific time. Two hosts introduce every piece with the story behind it, in the spirit of the afternoon radio that drifted over the Gulf Islands from Vancouver. Public-domain recordings from Musopen.</itunes:summary>
+    <itunes:author>A Salt Spring Afternoon</itunes:author>
+    <itunes:type>serial</itunes:type>
+    <itunes:image href="https://saltspring.chadpayne.ca/cover.jpg"/>
+    <image><url>https://saltspring.chadpayne.ca/cover.jpg</url><title>A Salt Spring Afternoon</title><link>https://saltspring.chadpayne.ca/</link></image>
+    <itunes:category text="Music"><itunes:category text="Music Commentary"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <copyright>Scripts CC BY 4.0. Recordings: Musopen, public domain. Voices: Phonon 31M (Apache-2.0).</copyright>
+    <item>
+      <title>Day 1: Music Written on Holiday</title>
+      <itunes:title>Music Written on Holiday</itunes:title>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">saltspring.chadpayne.ca/afternoon/01</guid>
+      <pubDate>Fri, 27 Nov 2026 21:01:00 +0000</pubDate>
+      <description>Composers who got away for a summer and came home with something wonderful: Mendelssohn in the Hebrides, Dvorak in Iowa, Brahms by an Austrian lake, then Grieg, Schubert, Borodin, Haydn, Smetana and Suk.</description>
+      <content:encoded><![CDATA[<p>Composers who got away for a summer and came home with something wonderful: Mendelssohn in the Hebrides, Dvorak in Iowa, Brahms by an Austrian lake, then Grieg, Schubert, Borodin, Haydn, Smetana and Suk.</p><ol><li>0:00:00 Good afternoon, friends</li><li>0:01:38 Mendelssohn: The Hebrides</li><li>0:14:04 Dvořák: 'American' Quartet, Lento</li><li>0:23:08 Brahms: Symphony No. 2 · I. Allegro non troppo</li><li>0:41:08 Brahms: Symphony No. 2 · II. Adagio non troppo</li><li>0:50:24 Brahms: Symphony No. 2 · III. Allegretto grazioso</li><li>0:55:31 Brahms: Symphony No. 2 · IV. Allegro con spirito</li><li>1:05:17 Bach: Goldberg Variations, Aria</li><li>1:11:11 A fond good afternoon</li><li>1:11:40 Hour two · Good afternoon from me</li><li>1:12:39 Grieg: Morning, from Peer Gynt</li><li>1:16:29 Schubert: Sonata in A, D. 664 · I</li><li>1:24:58 Borodin: String Quartet No. 2, Notturno</li><li>1:35:07 Haydn: 'Lark' Quartet · I</li><li>1:42:00 Smetana: Vltava</li><li>1:56:03 Suk: Meditation on the St Wenceslas chorale</li><li>2:03:35 Farewell</li></ol>]]></content:encoded>
+      <enclosure url="https://saltspring.chadpayne.ca/audio/salt-spring-afternoon-01-24edaf90.mp3" length="179548043" type="audio/mpeg"/>
+      <itunes:duration>7481</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://saltspring.chadpayne.ca/chapters/01.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Day 2: Grand Tours</title>
+      <itunes:title>Grand Tours</itunes:title>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">saltspring.chadpayne.ca/afternoon/02</guid>
+      <pubDate>Fri, 27 Nov 2026 21:02:00 +0000</pubDate>
+      <description>An afternoon of musical journeys, from Borodin's imagined caravan to Mendelssohn's Scottish and Italian symphonies, with Grieg's theatrical traveller, Dvorak's American quartet and Chopin's piano music offering different ways to hear the world away from home.</description>
+      <content:encoded><![CDATA[<p>An afternoon of musical journeys, from Borodin's imagined caravan to Mendelssohn's Scottish and Italian symphonies, with Grieg's theatrical traveller, Dvorak's American quartet and Chopin's piano music offering different ways to hear the world away from home.</p><ol><li>0:00:00 Good afternoon, friends</li><li>0:01:47 Borodin: In the Steppes of Central Asia</li><li>0:10:44 Mendelssohn: 'Scottish' Symphony · I. Andante con moto - Allegro un poco agitato</li><li>0:26:25 Mendelssohn: 'Scottish' Symphony · II. Vivace non troppo</li><li>0:30:51 Mendelssohn: 'Scottish' Symphony · III. Adagio</li><li>0:40:20 Mendelssohn: 'Scottish' Symphony · IV. Allegro vivacissimo - Allegro maestoso assai</li><li>0:51:41 Chopin: Nocturne in F, Op. 15 No. 1</li><li>0:57:54 A fond good afternoon</li><li>0:58:27 Hour two · Good afternoon from me</li><li>0:59:32 Grieg: Anitra's Dance, from Peer Gynt</li><li>1:03:32 Mendelssohn: 'Italian' Symphony · I. Allegro vivace</li><li>1:12:34 Mendelssohn: 'Italian' Symphony · II. Andante con moto</li><li>1:18:25 Mendelssohn: 'Italian' Symphony · III. Con moto moderato</li><li>1:25:33 Mendelssohn: 'Italian' Symphony · IV. Saltarello: Presto</li><li>1:31:42 Dvořák: 'American' Quartet · IV. Finale</li><li>1:38:45 Chopin: Ballade No. 1 in G minor, Op. 23</li><li>1:50:13 Chopin: Waltz in A minor, Op. 34 No. 2</li><li>1:56:25 Farewell</li></ol>]]></content:encoded>
+      <enclosure url="https://saltspring.chadpayne.ca/audio/salt-spring-afternoon-02-545ac87f.mp3" length="169291896" type="audio/mpeg"/>
+      <itunes:duration>7054</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://saltspring.chadpayne.ca/chapters/02.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Day 3: Heroes</title>
+      <itunes:title>Heroes</itunes:title>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">saltspring.chadpayne.ca/afternoon/03</guid>
+      <pubDate>Fri, 27 Nov 2026 21:03:00 +0000</pubDate>
+      <description>Heroes real and imagined take the stage, from Beethoven's Egmont and the great Eroica Symphony to Mozart's fairy tale, Grieg's threatening trolls and Chopin's Heroic Polonaise, with quieter music offering a little shelter after the adventures.</description>
+      <content:encoded><![CDATA[<p>Heroes real and imagined take the stage, from Beethoven's Egmont and the great Eroica Symphony to Mozart's fairy tale, Grieg's threatening trolls and Chopin's Heroic Polonaise, with quieter music offering a little shelter after the adventures.</p><ol><li>0:00:00 Good afternoon, friends</li><li>0:01:32 Beethoven: Egmont Overture</li><li>0:11:43 Beethoven: 'Eroica' Symphony · I. Allegro con brio</li><li>0:28:25 Beethoven: 'Eroica' Symphony · II. Marcia funebre: Adagio assai</li><li>0:43:55 Beethoven: 'Eroica' Symphony · III. Scherzo: Allegro vivace</li><li>0:49:48 Beethoven: 'Eroica' Symphony · IV. Finale: Allegro molto</li><li>1:01:33 Bach: Goldberg Variations, Variation 13</li><li>1:08:26 A fond good afternoon</li><li>1:09:02 Hour two · Good afternoon from me</li><li>1:10:10 Mozart: The Magic Flute, Overture</li><li>1:16:52 Grieg: In the Hall of the Mountain King</li><li>1:20:30 Beethoven: Coriolan Overture</li><li>1:30:00 Chopin: Polonaise in A-flat, Op. 53, 'Heroic'</li><li>1:38:28 Brahms: Tragic Overture</li><li>1:53:31 Chopin: Nocturne in D-flat, Op. 27 No. 2</li><li>2:00:52 Farewell</li></ol>]]></content:encoded>
+      <enclosure url="https://saltspring.chadpayne.ca/audio/salt-spring-afternoon-03-deec7dbb.mp3" length="175841514" type="audio/mpeg"/>
+      <itunes:duration>7327</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://saltspring.chadpayne.ca/chapters/03.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Day 4: Autumn Light</title>
+      <itunes:title>Autumn Light</itunes:title>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">saltspring.chadpayne.ca/afternoon/04</guid>
+      <pubDate>Fri, 27 Nov 2026 21:04:00 +0000</pubDate>
+      <description>Late works and backward glances catch the warmth of an autumn afternoon, with Brahms's Fourth Symphony at the centre, quiet company from Mendelssohn and Bach, and a second hour that finds its way through Schubert to Chopin.</description>
+      <content:encoded><![CDATA[<p>Late works and backward glances catch the warmth of an autumn afternoon, with Brahms's Fourth Symphony at the centre, quiet company from Mendelssohn and Bach, and a second hour that finds its way through Schubert to Chopin.</p><ol><li>0:00:00 Good afternoon, friends</li><li>0:01:39 Mendelssohn: String Quartet No. 6, Op. 80 · III. Adagio</li><li>0:10:59 Brahms: Symphony No. 4 · I. Allegro non troppo</li><li>0:25:12 Brahms: Symphony No. 4 · II. Andante moderato</li><li>0:36:30 Brahms: Symphony No. 4 · III. Allegro giocoso</li><li>0:42:53 Brahms: Symphony No. 4 · IV. Allegro energico e passionato</li><li>0:54:02 Bach: Goldberg Variations, Variation 25</li><li>1:02:05 A fond good afternoon</li><li>1:02:41 Hour two · Good afternoon from me</li><li>1:03:48 Schubert: Sonata in A, D. 959 · II. Andantino</li><li>1:12:54 Mozart: String Quartet in D minor, K. 421 · II. Andante</li><li>1:19:22 Haydn: 'Lark' Quartet · II. Adagio cantabile</li><li>1:25:16 Grieg: Aase's Death, from Peer Gynt</li><li>1:30:52 Chopin: Ballade No. 4 in F minor, Op. 52</li><li>1:44:41 Chopin: Nocturne in E, Op. 62 No. 2</li><li>1:51:23 Farewell</li></ol>]]></content:encoded>
+      <enclosure url="https://saltspring.chadpayne.ca/audio/salt-spring-afternoon-04-c065958f.mp3" length="162027755" type="audio/mpeg"/>
+      <itunes:duration>6751</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://saltspring.chadpayne.ca/chapters/04.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Day 5: Slavic Winter</title>
+      <itunes:title>Slavic Winter</itunes:title>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">saltspring.chadpayne.ca/afternoon/05</guid>
+      <pubDate>Fri, 27 Nov 2026 21:05:00 +0000</pubDate>
+      <description>Bells against the dark, a great symphony fading into silence, and dances for a room with the curtains drawn: Rimsky-Korsakov and Tchaikovsky lead a winter afternoon that warms into chamber music by Borodin, Dvorak and Chopin.</description>
+      <content:encoded><![CDATA[<p>Bells against the dark, a great symphony fading into silence, and dances for a room with the curtains drawn: Rimsky-Korsakov and Tchaikovsky lead a winter afternoon that warms into chamber music by Borodin, Dvorak and Chopin.</p><ol><li>0:00:00 Good afternoon, friends</li><li>0:01:50 Rimsky-Korsakov: Russian Easter Festival Overture</li><li>0:18:43 Tchaikovsky: 'Pathétique' Symphony · I. Adagio - Allegro non troppo</li><li>0:37:49 Tchaikovsky: 'Pathétique' Symphony · II. Allegro con grazia</li><li>0:46:08 Tchaikovsky: 'Pathétique' Symphony · III. Allegro molto vivace</li><li>0:56:04 Tchaikovsky: 'Pathétique' Symphony · IV. Finale: Adagio lamentoso</li><li>1:06:24 A fond good afternoon</li><li>1:06:57 Hour two · Good afternoon from me</li><li>1:08:04 Borodin: String Quartet No. 2 · I. Allegro moderato</li><li>1:17:06 Chopin: Mazurka in A minor, Op. 17 No. 4</li><li>1:23:15 Dvořák: String Quartet No. 10, 'Slavonic' · II. Dumka</li><li>1:32:09 Borodin: String Quartet No. 1 · II. Andante con moto</li><li>1:42:01 Dvořák: String Quartet No. 10, 'Slavonic' · IV. Finale</li><li>1:50:21 Chopin: Waltz in B minor, Op. 69 No. 2</li><li>1:55:05 Farewell</li></ol>]]></content:encoded>
+      <enclosure url="https://saltspring.chadpayne.ca/audio/salt-spring-afternoon-05-caa90782.mp3" length="167348658" type="audio/mpeg"/>
+      <itunes:duration>6973</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://saltspring.chadpayne.ca/chapters/05.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Day 6: Friends and Letters</title>
+      <itunes:title>Friends and Letters</itunes:title>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">saltspring.chadpayne.ca/afternoon/06</guid>
+      <pubDate>Fri, 27 Nov 2026 21:06:00 +0000</pubDate>
+      <description>An afternoon of musical friendship, from Mozart's affectionate dedication to Haydn and Clara Schumann's response to Brahms, through Schubert's circle and Mozart's letters, to Chopin's piano pieces and the women named on their title pages.</description>
+      <content:encoded><![CDATA[<p>An afternoon of musical friendship, from Mozart's affectionate dedication to Haydn and Clara Schumann's response to Brahms, through Schubert's circle and Mozart's letters, to Chopin's piano pieces and the women named on their title pages.</p><ol><li>0:00:00 Good afternoon, friends</li><li>0:01:36 Mozart: 'Dissonance' Quartet, K. 465 · I. Adagio - Allegro</li><li>0:11:24 Brahms: Symphony No. 3 · I. Allegro con brio</li><li>0:23:03 Brahms: Symphony No. 3 · II. Andante</li><li>0:31:55 Brahms: Symphony No. 3 · III. Poco allegretto</li><li>0:38:08 Brahms: Symphony No. 3 · IV. Allegro</li><li>0:47:55 Schubert: Sonata in A, D. 664 · II. Andante</li><li>0:54:05 A fond good afternoon</li><li>0:54:38 Hour two · Good afternoon from me</li><li>0:55:42 Mozart: The Marriage of Figaro, Overture</li><li>0:59:44 Haydn: 'Lark' Quartet · III. Menuetto: Allegretto</li><li>1:04:46 Haydn: 'Lark' Quartet · IV. Finale: Vivace</li><li>1:06:19 Mozart: Symphony No. 40 · I. Molto allegro</li><li>1:13:37 Mozart: Symphony No. 40 · II. Andante</li><li>1:21:16 Mozart: Symphony No. 40 · III. Menuetto: Allegretto</li><li>1:25:50 Mozart: Symphony No. 40 · IV. Allegro assai</li><li>1:30:36 Chopin: Nocturne in E-flat, Op. 9 No. 2</li><li>1:36:23 Chopin: Waltz in D-flat, Op. 64 No. 1, 'Minute'</li><li>1:39:23 Chopin: Waltz in C-sharp minor, Op. 64 No. 2</li><li>1:43:13 Chopin: Nocturne in B, Op. 32 No. 1</li><li>1:49:10 Farewell</li></ol>]]></content:encoded>
+      <enclosure url="https://saltspring.chadpayne.ca/audio/salt-spring-afternoon-06-f0e503c7.mp3" length="158950088" type="audio/mpeg"/>
+      <itunes:duration>6623</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://saltspring.chadpayne.ca/chapters/06.json" type="application/json+chapters"/>
+    </item>
+  </channel>
+</rss>

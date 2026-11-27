@@ -1,0 +1,7 @@
+[Unit]
+Description=A Salt Spring Afternoon: today's two hours of classical radio
+Documentation=file://%h/Music/Salt%%20Spring%%20Afternoon/README.md
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/salt-spring-radio play --wait-for-call 45
