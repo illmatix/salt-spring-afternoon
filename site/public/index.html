@@ -12,16 +12,25 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/style.css">
 </head>
-<body>
-  <header class="masthead">
-    <img class="cover" src="/cover.jpg" alt="" width="132" height="132">
-    <div>
-      <p class="kicker">Weekdays at 1 p.m. Pacific</p>
-      <h1>A Salt Spring Afternoon</h1>
-      <p class="lede">Two hours of classical music, two hosts with a story about every piece, guests who know the music from the inside, and the kettle on. A tribute to the afternoon radio that drifted over the Gulf Islands from Vancouver.</p>
+<body class="home">
+  <header class="hero">
+    <picture>
+      <source type="image/webp" srcset="/img/valley-1200.webp 1200w, /img/valley-2400.webp 2400w" sizes="100vw">
+      <img class="hero-photo" src="/img/valley-1200.jpg" srcset="/img/valley-1200.jpg 1200w, /img/valley-2400.jpg 2400w" sizes="100vw"
+           alt="Farm fields and forest in a valley on south Salt Spring Island, running down to the sea and the islands beyond" width="2400" height="896">
+    </picture>
+    <div class="hero-text">
+      <img class="cover" src="/cover.jpg" alt="" width="112" height="112">
+      <div>
+        <p class="kicker">Weekdays at 1 p.m. Pacific</p>
+        <h1>A Salt Spring Afternoon</h1>
+        <p class="lede">Two hours of classical music, two hosts with a story about every piece, guests who know the music from the inside, and the kettle on. A tribute to the afternoon radio that drifted over the Gulf Islands from Vancouver.</p>
+      </div>
     </div>
+    <p class="hero-credit">The farm valleys of south Salt Spring, from Baynes Peak. Photo: <a href="https://commons.wikimedia.org/wiki/File:View_from_Baynes_Peak,_Saltspring_Island,_British_Columbia,_Canada_04.jpg">Michal Klajban</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
   </header>
 
+  <div class="page">
   <main>
     <section class="onair" aria-labelledby="onair-title">
       <div class="onair-head">
@@ -35,6 +44,33 @@
       </div>
       <audio id="player" controls preload="none"></audio>
       <p id="now-playing" class="now-playing" aria-live="polite"></p>
+    </section>
+
+    <section class="place" aria-labelledby="place-title">
+      <h2 id="place-title">From the south end of the island</h2>
+      <p class="note">The afternoons are named for Salt Spring Island. These pictures come from its south end, around Fulford Harbour and Beaver Point Road, where our family once farmed.</p>
+      <div class="gallery">
+        <figure>
+          <picture><source type="image/webp" srcset="/img/ferry-600.webp 600w, /img/ferry-1200.webp 1200w" sizes="(max-width: 34rem) 100vw, 22rem">
+          <img src="/img/ferry-600.jpg" srcset="/img/ferry-600.jpg 600w, /img/ferry-1200.jpg 1200w" sizes="(max-width: 34rem) 100vw, 22rem" alt="A white ferry crossing still, misty water toward a wooded shore" width="1200" height="675" loading="lazy"></picture>
+          <figcaption>The Skeena Queen gliding into Fulford Harbour on a February morning. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Skeena_Queen_approaches_Fulford.jpg">Flata</a>, CC0</span></figcaption>
+        </figure>
+        <figure>
+          <picture><source type="image/webp" srcset="/img/lane-600.webp 600w, /img/lane-1200.webp 1200w" sizes="(max-width: 34rem) 100vw, 22rem">
+          <img src="/img/lane-600.jpg" srcset="/img/lane-600.jpg 600w, /img/lane-1200.jpg 1200w" sizes="(max-width: 34rem) 100vw, 22rem" alt="A dirt lane between old fruit trees and weathered wooden gates" width="1200" height="786" loading="lazy"></picture>
+          <figcaption>The lane to the Ruckle Heritage Farm, at Beaver Point. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:A_road_to_Ruckle_Heritage_Farm,_Saltspring_Island,_British_Columbia,_Canada_009.jpg">Michal Klajban</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+        </figure>
+        <figure>
+          <picture><source type="image/webp" srcset="/img/house-600.webp 600w, /img/house-1200.webp 1200w" sizes="(max-width: 34rem) 100vw, 22rem">
+          <img src="/img/house-600.jpg" srcset="/img/house-600.jpg 600w, /img/house-1200.jpg 1200w" sizes="(max-width: 34rem) 100vw, 22rem" alt="A white farmhouse with a red roof beside a weathered shed, behind a field of summer grass" width="1200" height="646" loading="lazy"></picture>
+          <figcaption>The old farmhouse at the Ruckle Heritage Farm. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Ruckle_Heritage_Farm,_Saltspring_Island,_British_Columbia,_Canada_04.jpg">Michal Klajban</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+        </figure>
+        <figure>
+          <picture><source type="image/webp" srcset="/img/barn-600.webp 600w, /img/barn-1200.webp 1200w" sizes="(max-width: 34rem) 100vw, 22rem">
+          <img src="/img/barn-600.jpg" srcset="/img/barn-600.jpg 600w, /img/barn-1200.jpg 1200w" sizes="(max-width: 34rem) 100vw, 22rem" alt="A large weathered wooden barn with a metal roof and a small silo" width="1200" height="794" loading="lazy"></picture>
+          <figcaption>The Ruckle barn, built around 1920. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Barn_of_Ruckle_Heritage_Farm,_Saltspring_Island,_British_Columbia,_Canada_07.jpg">Michal Klajban</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+        </figure>
+      </div>
     </section>
 
     <section aria-labelledby="guide-title">
@@ -53,8 +89,10 @@
   <footer>
     <p>The music is free: public-domain recordings from <a href="https://musopen.org">Musopen</a>, and recordings by Seattle's Soni Ventorum Wind Quintet shared under a Creative Commons licence. The hosts and guests are speech-synthesis voices. The guests are characters written for the programme, not real people, and everything said on air about the music is checked against published sources.</p>
     <p>Made in memory of Bob Kerr's <i>Off the Record</i> and Jurgen Gothe's <i>DiscDrive</i>. An independent tribute, not affiliated with CBC/Radio-Canada.</p>
+    <p>Photographs of south Salt Spring Island by Michal Klajban (CC BY-SA 4.0) and Flata (CC0), via Wikimedia Commons; cropped and resized.</p>
     <p><a href="/credits">Credits and licences</a> · <a href="https://github.com/illmatix/salt-spring-afternoon">Source on GitHub</a></p>
   </footer>
+  </div>
   <script src="/app.js" type="module"></script>
 </body>
 </html>

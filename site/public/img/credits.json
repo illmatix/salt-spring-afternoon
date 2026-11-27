@@ -1,0 +1,62 @@
+{
+ "valley": {
+  "caption": "The farm valleys of south Salt Spring, seen from Baynes Peak",
+  "author": "Michal Klajban",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:View_from_Baynes_Peak,_Saltspring_Island,_British_Columbia,_Canada_04.jpg",
+  "size": [
+   5278,
+   1970
+  ],
+  "changes": "cropped and resized"
+ },
+ "ferry": {
+  "caption": "The Skeena Queen gliding into Fulford Harbour on a February morning",
+  "author": "Flata",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Skeena_Queen_approaches_Fulford.jpg",
+  "size": [
+   4032,
+   2268
+  ],
+  "changes": "cropped and resized"
+ },
+ "lane": {
+  "caption": "The lane to the Ruckle Heritage Farm, at Beaver Point",
+  "author": "Michal Klajban",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:A_road_to_Ruckle_Heritage_Farm,_Saltspring_Island,_British_Columbia,_Canada_009.jpg",
+  "size": [
+   3939,
+   2579
+  ],
+  "changes": "cropped and resized"
+ },
+ "house": {
+  "caption": "The old farmhouse at the Ruckle Heritage Farm",
+  "author": "Michal Klajban",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Ruckle_Heritage_Farm,_Saltspring_Island,_British_Columbia,_Canada_04.jpg",
+  "size": [
+   5293,
+   2850
+  ],
+  "changes": "cropped and resized"
+ },
+ "barn": {
+  "caption": "The Ruckle barn, built around 1920",
+  "author": "Michal Klajban",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Barn_of_Ruckle_Heritage_Farm,_Saltspring_Island,_British_Columbia,_Canada_07.jpg",
+  "size": [
+   4304,
+   2847
+  ],
+  "changes": "cropped and resized"
+ }
+}
