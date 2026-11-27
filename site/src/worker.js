@@ -1,5 +1,6 @@
-// A Salt Spring Afternoon: serves the static site, and the audio from R2 with byte ranges
-// (podcast apps and seeking need them).
+// A Salt Spring Afternoon: serves the static site, and /audio/<key> with byte ranges (podcast apps
+// and seeking need them). The audio comes from R2 when a bucket is bound as AUDIO; otherwise it is
+// streamed from the project's GitHub release (AUDIO_ORIGIN), so links never change either way.
 
 const AUDIO_KEY = /^[A-Za-z0-9][\w.-]*\.mp3$/;
 
@@ -18,14 +19,60 @@ async function audio(request, env, key) {
   if (request.method !== "GET" && request.method !== "HEAD") {
     return new Response("Method not allowed", { status: 405, headers: { Allow: "GET, HEAD" } });
   }
+  return env.AUDIO ? fromR2(request, env, key) : fromOrigin(request, env, key);
+}
 
-  const headers = new Headers({
+function audioHeaders() {
+  return new Headers({
     "accept-ranges": "bytes",
     "content-type": "audio/mpeg",
-    "cache-control": "public, max-age=31536000, immutable",
+    "cache-control": "public, max-age=31536000, immutable", // keys carry a content hash
     "access-control-allow-origin": "*",
   });
+}
 
+// GitHub answers with a redirect to signed storage that labels everything as a binary download;
+// passing the bytes through here keeps the address on this site and the type as audio/mpeg.
+async function fromOrigin(request, env, key) {
+  const url = `${env.AUDIO_ORIGIN}/${encodeURIComponent(key)}`;
+  const get = (method, range) => fetch(url, {
+    method,
+    headers: { "user-agent": "salt-spring-afternoon (saltspring.chadpayne.ca)", ...(range ? { range } : {}) },
+    redirect: "follow",
+  });
+
+  // One range "bytes=a-b" or "bytes=a-" passes through. "The last N bytes" (bytes=-N) is not supported
+  // by GitHub's storage, so it becomes an explicit range once the size is known. Anything else gets
+  // the whole file, which HTTP allows.
+  let range = null;
+  const asked = /^bytes=(\d*)-(\d*)$/.exec((request.headers.get("range") ?? "").trim());
+  if (asked?.[1]) range = asked[0];
+  else if (asked?.[2]) {
+    const head = await get("HEAD");
+    if (head.status === 404) return new Response("Not found", { status: 404 });
+    const size = Number(head.headers.get("content-length"));
+    const wanted = Math.min(Number(asked[2]), size);
+    if (!size || !wanted) return new Response(null, { status: 416, headers: { "content-range": `bytes */${size || 0}` } });
+    range = `bytes=${size - wanted}-${size - 1}`;
+  }
+  const upstream = await get(request.method, range);
+  if (upstream.status === 404) return new Response("Not found", { status: 404 });
+  if (upstream.status === 416) {
+    return new Response(null, { status: 416, headers: { "content-range": upstream.headers.get("content-range") ?? "" } });
+  }
+  if (upstream.status !== 200 && upstream.status !== 206) {
+    return new Response("The audio is unavailable for a moment. Please try again shortly.", { status: 502 });
+  }
+  const headers = audioHeaders();
+  for (const name of ["content-length", "content-range", "etag", "last-modified"]) {
+    const value = upstream.headers.get(name);
+    if (value) headers.set(name, value);
+  }
+  return new Response(request.method === "HEAD" ? null : upstream.body, { status: upstream.status, headers });
+}
+
+async function fromR2(request, env, key) {
+  const headers = audioHeaders();
   if (request.method === "HEAD") {
     const head = await env.AUDIO.head(key);
     if (!head) return new Response(null, { status: 404 });

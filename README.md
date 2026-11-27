@@ -63,11 +63,18 @@ salt-spring-radio status
 
 ## Website
 
-`site/` is a Cloudflare Worker with static assets. The audio lives in R2.
+`site/` is a Cloudflare Worker with static assets.
+- **Audio:** the programmes are published as downloads on this repository's
+  [`audio` release](https://github.com/illmatix/salt-spring-afternoon/releases/tag/audio). The Worker
+  streams them at `saltspring.chadpayne.ca/audio/…` with byte ranges and the right content type. If an
+  R2 bucket is bound as `AUDIO`, it serves from R2 instead, and the links stay the same.
 - **The live player:** `app.js` works out what's "on the air", from 1 p.m. Pacific on weekdays, and
-  joins the programme at the right moment.
+  joins the programme at the right moment. British Columbia stopped changing its clocks in November
+  2026, and many browsers' time-zone data predate that. So `generate.py` writes Vancouver's UTC offsets
+  into the catalogue from current tz data, and the page does plain UTC arithmetic.
 - **Publishing:** `site/deploy.py` regenerates the catalogue, the podcast feed and the chapter files,
-  uploads any new audio, deploys, and then checks the live site.
+  uploads any new audio, deploys, and then checks the live site. `site/serve_local.py` serves the
+  site locally for testing.
 
 ## Licences
 
