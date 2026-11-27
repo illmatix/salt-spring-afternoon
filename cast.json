@@ -1,0 +1,89 @@
+{
+  "note": "Every guest is a fictional character written for A Salt Spring Afternoon and voiced by speech synthesis (Phonon 31M). Names were checked so they don't match real musicians or scholars. Listeners are told at the top of each hour.",
+  "guests": {
+    "anouk-barriere": {
+      "name": "Anouk Barrière", "spoken": "Anouk Barriere", "first": "Anouk", "voice": "Hélène", "pace": 0.0,
+      "pronoun": "she", "from": "Lyon, France", "pnw": false,
+      "role": "violist and music historian",
+      "bio": "Plays in a string quartet in Lyon and teaches chamber music at a conservatory there. A champion of the viola, and of Haydn and Dvorak."
+    },
+    "katrin-wellenhorst": {
+      "name": "Katrin Wellenhorst", "spoken": "Katrin Wellenhorst", "first": "Katrin", "voice": "Josefine", "pace": 0.0,
+      "pronoun": "she", "from": "Hamburg, Germany", "pnw": false,
+      "role": "musicologist",
+      "bio": "A writer and lecturer from Brahms's home town, Hamburg, who studies Brahms's symphonies and his circle, Clara Schumann and Joseph Joachim among them."
+    },
+    "marta-oliver": {
+      "name": "Marta Oliver Sastre", "spoken": "Marta Oliver Sastre", "first": "Marta", "voice": "Alicia", "pace": 0.15,
+      "pronoun": "she", "from": "Palma de Mallorca, Spain", "pnw": false,
+      "role": "pianist",
+      "bio": "A pianist from Mallorca who specialises in Chopin, including the winter he spent on her island, and who also loves Schubert's last sonatas."
+    },
+    "itzel-escamilla": {
+      "name": "Itzel Escamilla Pavón", "spoken": "Itzel Escamilla Pavon", "first": "Itzel", "voice": "Azucena", "pace": 0.0,
+      "pronoun": "she", "from": "Mexico City, Mexico", "pnw": false,
+      "role": "youth-orchestra conductor",
+      "bio": "Conducts a youth orchestra in Mexico City, and is passionate about Beethoven and Tchaikovsky, and about teenagers discovering them."
+    },
+    "ligia-ravasco": {
+      "name": "Lígia Caldeirinha Ravasco", "spoken": "Ligia Caldeirinha Ravasco", "first": "Ligia", "voice": "Clarice", "pace": 0.0,
+      "pronoun": "she", "from": "Sao Paulo, Brazil", "pnw": false,
+      "role": "musicologist",
+      "bio": "A musicologist in Sao Paulo who studies how Romantic music travelled, and how composers wrote their homelands, and other people's, into sound."
+    },
+    "funmi-adesowokan": {
+      "name": "Funmilayo Adesowokan-Ellwood", "spoken": "Funmilayo Adesowokan-Ellwood", "first": "Funmi", "voice": "Bryony", "pace": 0.0,
+      "pronoun": "she", "from": "London, England, of Nigerian heritage", "pnw": false,
+      "role": "musicologist and programme-note writer",
+      "bio": "A London musicologist who writes programme notes, and an expert on Mozart and Haydn: their letters, their friendship and the eighteenth-century music business."
+    },
+    "marion-qiao": {
+      "name": "Marion Qiao", "spoken": "Marion Qiao", "first": "Marion", "voice": "Juniper", "pace": 0.0,
+      "pronoun": "she", "from": "born in Vancouver, of Chinese heritage; plays in Seattle", "pnw": true,
+      "role": "cellist",
+      "bio": "A Vancouver-born cellist who plays in a string quartet in Seattle, and who loves the inner voices: Schubert, Brahms and Mozart from the bottom up."
+    },
+    "peggy-aldercombe": {
+      "name": "Margaret (Peggy) Aldercombe", "spoken": "Peggy Aldercombe", "first": "Peggy", "voice": "Fairy Godmother", "pace": 0.0,
+      "pronoun": "she", "from": "born in England; lives on Salt Spring Island, British Columbia", "pnw": true,
+      "role": "retired orchestral violinist",
+      "bio": "Played second violin in orchestras for about forty years, in England and then on the West Coast, and now plays quartets with neighbours on Salt Spring Island."
+    },
+    "florian-aichstetter": {
+      "name": "Florian Aichstetter", "spoken": "Florian Aichstetter", "first": "Florian", "voice": "Anton", "pace": 0.0,
+      "pronoun": "he", "from": "Vienna, Austria", "pnw": false,
+      "role": "horn player",
+      "bio": "A Viennese horn player who knows Beethoven's, Brahms's and Mendelssohn's horn parts from the inside, and loves explaining the natural horn."
+    },
+    "jakob-lindenhofer": {
+      "name": "Jakob Lindenhofer", "spoken": "Jakob Lindenhofer", "first": "Jakob", "voice": "Henrik", "pace": 0.0,
+      "pronoun": "he", "from": "born in Bavaria, Germany; workshop on Salt Spring Island, British Columbia", "pnw": true,
+      "role": "violin maker",
+      "bio": "Trained as a violin maker in Bavaria and now builds and repairs violins, violas and cellos in a small workshop on Salt Spring Island."
+    },
+    "tomas-berumen": {
+      "name": "Tomás Berumen Ledesma", "spoken": "Tomas Berumen Ledesma", "first": "Tomas", "voice": "Ulises", "pace": 0.0,
+      "pronoun": "he", "from": "born in Mexico; lives in Vancouver", "pnw": true,
+      "role": "composer and teacher",
+      "bio": "A Mexican-born composer who teaches composition and orchestration in Vancouver, and can talk about how Rimsky-Korsakov and Borodin made an orchestra glow for hours."
+    },
+    "harit-bhalodiya": {
+      "name": "Harit Bhalodiya", "spoken": "Harit Bhalodiya", "first": "Harit", "voice": "Spencer", "pace": 0.0,
+      "pronoun": "he", "from": "England, of Indian heritage", "pnw": false,
+      "role": "cathedral organist",
+      "bio": "A cathedral organist in England who hears Bach everywhere, from the Goldberg Variations to the bass lines Brahms borrowed, and who loves the story of Mendelssohn's Bach revival."
+    },
+    "kwame-agyenim": {
+      "name": "Kwame Agyenim-Danquah", "spoken": "Kwame Agyenim-Danquah", "first": "Kwame", "voice": "Miles", "pace": 0.0,
+      "pronoun": "he", "from": "Ghanaian-American; lives in Portland, Oregon", "pnw": true,
+      "role": "conductor and teacher",
+      "bio": "A conductor who teaches conducting in Portland, Oregon, and has strong, cheerful opinions about Beethoven's tempos."
+    },
+    "geoffrey-ashdown": {
+      "name": "Geoffrey Ashdown", "spoken": "Geoffrey Ashdown", "first": "Geoffrey", "voice": "Master Aldric", "pace": 0.0,
+      "pronoun": "he", "from": "born in England; lives in Victoria, British Columbia", "pnw": true,
+      "role": "retired music librarian",
+      "bio": "A retired music librarian in Victoria and a lifelong radio listener, who knows the history of classical music on the West Coast."
+    }
+  }
+}

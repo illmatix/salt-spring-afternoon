@@ -1,103 +1,90 @@
-# Fact-check: Episode four, Autumn Light
+# Fact-check: Episode four, Autumn Light (version 2)
 
-Checked the spoken `segments[].text` against the sources linked below, rather than accepting `sources.md` as evidence. Repeated work identifications share a row. Performer credits are assignment-supplied facts and were neither checked nor changed. Humour, metaphors, personal listening impressions, and programme logistics are not historical claims.
+Every checkable claim in `script.json` was checked against sources I opened myself, not against `sources.md`. Sentences carried over word for word from v1 and marked TRUE there are listed as "verified in v1". I re-opened the source for most of them anyway and found nothing to change. Performer credits are assignment-supplied. Humour, metaphors and listening impressions are not historical claims, and neither are the guests' personal tastes.
 
 ## Verdict table
 
-| No. | Segment | Checkable claim | Verdict | Evidence and source URL |
+| No. | Segment | Claim | Verdict | Evidence and source |
 | --- | --- | --- | --- | --- |
-| 1 | A0 | Some selections come from composers' final periods. | TRUE | Schubert's sonata was completed two months before his death. [Parlance programme][schubert]. |
-| 2 | A0 | The opening work is for four string players. | TRUE | The quartet is scored for two violins, viola and cello. [Score catalogue][m-score]. |
-| 3 | A1 | Fanny was Felix Mendelssohn's sister. | TRUE | The relationship is explicitly documented. [Henle critical preface][m-preface]. |
-| 4 | A1 | Fanny died in May 1847. | TRUE | She died on 14 May 1847. [Henle critical preface][m-preface]. |
-| 5 | A1 | Fanny was herself a composer. | TRUE | Henle discusses her own piano works and their publication. [Henle manuscript discussion][m-blog]. |
-| 6 | A1 | Fanny's death devastated Felix. | TRUE | His letter of 19 May supplies contemporary evidence of his grief. [Henle critical preface][m-preface]. |
-| 7 | A1 | He worked on the F minor quartet that summer. | TRUE | The first surviving indications date from 6 July; the autograph is dated September 1847. [Henle manuscript discussion][m-blog]. |
-| 8 | A1 | The manuscript ends with a September 1847 date. | TRUE | The last page reads “Interlaken, September 1847.” This is a manuscript date, not proof of a final publication-ready version. [Henle critical preface][m-preface]. |
-| 9 | A1 | Mendelssohn died that November. | TRUE | He died on 4 November 1847. [Henle manuscript discussion][m-blog]. |
-| 10 | A1 | Moscheles was his friend and a pianist. | TRUE | Henle identifies Ignaz Moscheles as his close friend, pianist and composer. [Henle manuscript discussion][m-blog]. |
-| 11 | A1 | Moscheles heard Mendelssohn play the quartet. | TRUE | The diary entry records a piano rendition on 5 October 1847, not a string-quartet performance. The script correctly says “play.” [Henle critical preface][m-preface]. |
-| 12 | A1 | Moscheles linked the quartet's passionate character to grief over Fanny. | TRUE | His diary explicitly makes that connection. [Henle critical preface][m-preface]. |
-| 13 | A1 | That association is a contemporary listener's interpretation, not a programme supplied by Mendelssohn. | TRUE | The reported judgement is Moscheles's, phrased “seems to me”; the script does not claim to know the meaning of every phrase. [Henle critical preface][m-preface]. |
-| 14 | A1 | The slow third movement is marked Adagio. | TRUE | The movement sequence identifies III as Adagio. [Score catalogue][m-score]. |
-| 15 | A1 | The Adagio is in A flat major within a quartet in F minor. | TRUE | Henle explicitly corrects Moscheles's all-minor description by identifying the Adagio's A flat major key. [Henle manuscript discussion][m-blog]. |
-| 16 | A1, A2 | The work is String Quartet No. 6, Op. 80, Mendelssohn's last quartet. | TRUE | The number and opus identify the surviving work. [Score catalogue][m-score]. |
-| 17 | A2 | Brahms's Fourth was his last symphony. | TRUE | Walter Frisch explicitly calls it his last symphony. [American Symphony Orchestra][brahms-aso]. |
-| 18 | A2 | It was not his last music. | TRUE | The note discusses the later Four Serious Songs of 1896. [Boston Symphony Orchestra][brahms-bso]. |
-| 19 | A2 | Brahms conducted the first performance in October 1885. | TRUE | The first orchestral performance was at Meiningen on 25 October 1885, conducted by Brahms. A prior private two-piano reading does not invalidate the conventional premiere claim. [Boston Symphony Orchestra][brahms-bso]. |
-| 20 | A2 | The opening melody grows from a chain of falling thirds. | TRUE | Frisch identifies the descending-third chain and its transformation into a lyrical melody. [American Symphony Orchestra][brahms-aso]. |
-| 21 | A2 | Piccolo and triangle appear in the third movement. | TRUE | Both are used in the third movement only. [Boston Symphony Orchestra][brahms-bso]. |
-| 22 | A2 | The finale adapts a theme from a Bach cantata. | TRUE | The repeated theme derives from a Bach cantata bass, altered by Brahms with a chromatic note. “Adapts” is more accurate than “quotes unchanged.” [Boston Symphony Orchestra][brahms-bso]. |
-| 23 | A2 | The finale builds variations around a recurring pattern in an older form. | TRUE | Frisch identifies a Baroque passacaglia, with the theme present in different parts of the texture. The script does not incorrectly insist it always remains in the bass. [American Symphony Orchestra][brahms-aso]. |
-| 24 | A2 | The symphony has four movements and is in E minor. | TRUE | The title and four-movement outline are given in the programme. [American Symphony Orchestra][brahms-aso]. |
-| 25 | A3 | The symphony closes on a minor chord. | TRUE | The finale ends in minor, without a conventional last-minute major resolution. [Boston Symphony Orchestra][brahms-bso]. |
-| 26 | A3 | Bach's Goldberg Variations were published in 1741. | TRUE | The Berlin Philharmonic identifies the 1741 Nuremberg publication. [Berlin Philharmonic][goldberg-berlin]. |
-| 27 | A3 | The variations' framework comes from the Aria's bass and harmonies, rather than simply its melody. | TRUE | The programme explicitly distinguishes the bass-line and harmonic foundation from melodic variation. [Vancouver Recital Society][goldberg-vrs]. |
-| 28 | A3 | Variation 25 is in the minor mode. | TRUE | The programme identifies its minor mode. [Vancouver Recital Society][goldberg-vrs]. |
-| 29 | A3 | Variation 25 is marked Adagio. | TRUE | The slow tempo designation is documented. [Vancouver Recital Society][goldberg-vrs]. |
-| 30 | A3 | Variation 25 features chromatic turns and hesitant rhythms. | TRUE | The note identifies its chromaticisms and halting syncopations; “winding” is an apt listening description, not a historical assertion. [Vancouver Recital Society][goldberg-vrs]. |
-| 31 | B0, B1 | Schubert's sonata is in A major, D. 959. | TRUE | The work is identified under that key and catalogue number. [Parlance programme][schubert]. |
-| 32 | B0 | The sonata was completed in September 1828, Schubert's last autumn. | TRUE | The programme gives September completion and death two months later. It does not prove a conscious farewell, which the script correctly declines to assert. [Parlance programme][schubert]. |
-| 33 | B0 | The Andantino is the second movement. | TRUE | The movement is expressly identified as the second. [Vancouver Recital Society][schubert-vrs]. |
-| 34 | B0 | Its opening is spare and rocking. | TRUE | The programme describes a barcarolle and its unusually spare texture. [Vancouver Recital Society][schubert-vrs]. |
-| 35 | B0 | A turbulent central section precedes the opening music's return. | TRUE | The documented A–B–A design places a tempestuous fantasy between the lyrical outer sections. [Parlance programme][schubert]. |
-| 36 | B1 | Mozart's D minor quartet is not a last work. | TRUE | It belongs to the earlier part of the quartet cycle, completed before later quartets of 1784–85. [Henle critical preface][mozart-preface]. |
-| 37 | B1, B2 | Mozart published six quartets dedicated to Joseph Haydn in 1785. | TRUE | Artaria issued the set in Vienna in September 1785. [Henle critical preface][mozart-preface]. |
-| 38 | B1 | The dedication likens the quartets to children entrusted to a friend's care. | TRUE | The translated dedication says “my six children” and invokes their protection by a celebrated best friend. [Harmonia Mundi booklet][mozart-booklet]. |
-| 39 | B1 | Mozart worked over these pieces carefully. | TRUE | The surviving autographs contain unusually extensive corrections; the dedication calls them the fruit of long and laborious effort. [Henle critical preface][mozart-preface]. |
-| 40 | B1 | Haydn's judgement mattered to Mozart. | TRUE | The dedication explicitly says Haydn's approval encouraged Mozart to commend the works to him. [Henle critical preface][mozart-preface]. |
-| 41 | B1 | The D minor quartet was written in 1783. | TRUE | Paper studies establish completion in summer 1783 despite the undated autograph. This supports the year without depending on the childbirth anecdote. [Henle critical preface][mozart-preface]. |
-| 42 | B1 | Its Andante begins gently and has a darker middle passage. | TRUE | The booklet describes a gentle, elegiac opening and a middle section turning to minor. [Harmonia Mundi booklet][mozart-booklet]. |
-| 43 | B1, B2 | This D minor quartet is K. 421, with an Andante movement. | TRUE | The work and second-movement title are explicitly listed. [Harmonia Mundi booklet][mozart-booklet]. |
-| 44 | B2, B3 | Haydn's quartet is in D major, Op. 64 No. 5. | TRUE | The programme identifies the work by key and opus number. [Parlance programme][haydn-parlance]. |
-| 45 | B2, B3 | Its slow movement is marked Adagio cantabile. | TRUE | The movement list gives Adagio cantabile in second position. [Chris Darwin programme note][haydn-darwin]. |
-| 46 | B2 | The slow movement includes a violin melody. | TRUE | The note discusses the first violin's melody in the Adagio. Its loveliness is the host's opinion. [Chris Darwin programme note][haydn-darwin]. |
-| 47 | B3, B4 | Grieg's Aase's Death uses an orchestral string section. | TRUE | The orchestral note describes the music's quietly crooning strings. [Los Angeles Philharmonic][grieg]. |
-| 48 | B3 | Grieg wrote music for Henrik Ibsen's Peer Gynt. | TRUE | The note documents Ibsen's invitation to compose incidental music for the play. [Los Angeles Philharmonic][grieg]. |
-| 49 | B3 | Aase is Peer's mother, and Aase's Death belongs to her final scene. | TRUE | The note locates it at his mother's deathbed. The script does not misidentify it as Solveig's music or invent an additional dramatic programme. [Los Angeles Philharmonic][grieg]. |
-| 50 | B4, B5 | Chopin's Fourth Ballade is the F minor Ballade, Op. 52, for piano. | TRUE | The Institute's commentary and catalogue give the opus, key and pianistic medium. [Chopin Institute competition site][ballade]. |
-| 51 | B4 | Chopin worked on it in summer 1842. | TRUE | Tomaszewski specifies the first summer months of 1842. [Chopin Institute competition site][ballade]. |
-| 52 | B4 | It was Chopin's last ballade. | TRUE | The commentary calls it the last of his four ballades. [Chopin Institute competition site][ballade]. |
-| 53 | B4 | Its principal theme returns in altered forms, combining variation and counterpoint. | TRUE | Tomaszewski identifies the combination of variation and polyphony and the theme's successive transformations. [Chopin Institute competition site][ballade]. |
-| 54 | B5, B6 | The final piece is Chopin's Nocturne in E major, Op. 62 No. 2, from 1846. | TRUE | The Institute gives that key, opus number and date. [Chopin Institute competition site][nocturne]. |
-| 55 | B5 | Its opening melody moves over a measured accompaniment. | TRUE | The commentary describes accompaniment chords measured out consistently beneath the melody. [Chopin Institute competition site][nocturne]. |
-| 56 | B5 | A restless middle section intervenes before the melody returns. | TRUE | The middle is marked forte and agitato, followed by the principal melody's return. [Chopin Institute competition site][nocturne]. |
+| 1 | B1 | Cage worked with the dance department at the Cornish School, Seattle. | TRUE | Nellie Cornish hired him in September 1938 as pianist for the school's dance department. [HistoryLink][cage-hl] |
+| 2 | B1 | For Syvilla Fort he wrote *Bacchanale*, using what became known as a prepared piano. | TRUE | It was his first prepared-piano work, written for Fort. [Cage Complete Works][cage-cat], [HistoryLink][cage-hl] |
+| 3 | B1 | The performance space couldn't hold his percussion ensemble. | TRUE | The Playhouse lacked room for his percussion orchestra, so he used the piano instead. Both sources agree. [HistoryLink][cage-hl], [Cage Complete Works][cage-cat] |
+| 4 | B1 | He put objects between the strings, "including screws, bolts and strips of leather". | UNCERTAIN as first written, now softened | HistoryLink, citing Dunn (1962), lists "nine screws, eight bolts, two nuts and three strips of leather". The Cage Complete Works catalogue lists "weather-stripping, pieces of rubber, and screws and bolts". The sources agree on screws and bolts only. The spoken line now says "screws and bolts". See Edit 2. |
+| 5 | B1 | Fort danced and Cage played at Seattle's Repertory Playhouse in April 1940. | TRUE | Recital on Sunday 28 April 1940 at the Repertory Playhouse, 4045 University Way NE. The catalogue gives the *Bacchanale* premiere as Seattle, 28 April 1940. Cage accompanied "in part", alongside Frances Chatters Brook. *Bacchanale* was his own piano part, so "Cage played" holds. [HistoryLink][cage-hl], [Cage Complete Works][cage-cat] |
+| 6 | B1 | The Mozart D minor quartet is K. 421, written in 1783. | TRUE | Paper studies place its completion in summer 1783. [Henle preface][mozart-preface], [Harmonia Mundi booklet][mozart-booklet] |
+| 7 | B1 | Its Andante opens gently, with a darker turn in the middle. | TRUE | The booklet calls it "gently elegiac" at first, with a middle section that turns to minor. [Booklet][mozart-booklet] |
+| 8 | B1 | Mozart published six quartets dedicated to Haydn in 1785, and the dedication likens them to children entrusted to a friend. | TRUE | Artaria, Vienna, September 1785. The dedication reads "here then... are my six children". The script flags its own paraphrase. [Henle preface][mozart-preface], [Booklet][mozart-booklet] |
+| 9 | A2 | The Fourth's finale adapts the bass of the closing movement of Bach's cantata BWV 150. | TRUE | BWV 150 closes with a chaconne, whose bass line inspired Brahms for the Fourth's finale. [Bach Society][bwv150] BSO: Brahms played friends the cantata bass line in 1880, and the finale uses it "adapted, adding a chromatic note". [BSO][brahms-bso] |
+| 10 | A2 | Brahms doesn't simply copy it; he adds a chromatic note. | TRUE | Same BSO note. [BSO][brahms-bso] |
+| 11 | A2 | The pattern can move through the texture rather than stay in the bass. | TRUE | In the passacaglia the theme is "a constant presence in some part of the texture". [ASO][brahms-aso] |
+| 12 | A2 | Brahms conducted the first performance in October 1885, his last symphony but not his last music. | TRUE | First orchestral performance on 25 October 1885 at Meiningen, Brahms conducting. A private two-piano reading came earlier. The Four Serious Songs followed in 1896. [BSO][brahms-bso], [ASO][brahms-aso] |
+| 13 | A2 | The opening grows from falling thirds, and piccolo and triangle appear in the third movement. | TRUE | The chain of thirds is B–G–E–C–A–F–D♯–B. Piccolo and triangle appear in the third movement only. [ASO][brahms-aso], [BSO][brahms-bso] |
+| 14 | A2 | The symphony has four movements and is in E minor. | TRUE | [ASO][brahms-aso] |
+| 15 | A3 | The Fourth closes on a minor chord. | TRUE | The end is "a searing minor chord". [BSO][brahms-bso] |
+| 16 | A2, A3 | Goldberg Variations published 1741. Variations grow from the Aria's bass and harmonies, not its melody. Variation 25 is in the minor, Adagio, with chromatic turns and halting rhythms. | TRUE | [VRS notes][goldberg-vrs]: published 1741, the variations are based on "its bass-line and underlying harmonies". Variation 25 is "in the minor mode... at an Adagio tempo", with "agonizing chromaticisms and halting syncopations". |
+| 17 | A1 | Fanny died in May 1847 and was a composer. Her death devastated Felix. He worked on the F minor quartet that summer. The manuscript is dated September 1847. He died in November. | TRUE | Fanny died 14 May 1847 and Felix died 4 November 1847. First sketches are dated 6 July, and the autograph ends "Interlaken September 1847". [Henle blog][m-blog] |
+| 18 | A1 | Moscheles heard him play the quartet and linked its passion to grief, as a listener's response and not the composer's programme. | TRUE | The diary entry of 5 October 1847 says "seemed to me an expression of his deeply shaken soul". Mendelssohn played it on the piano only. [Henle blog][m-blog] |
+| 19 | A1 | The slow third movement is an Adagio in A flat major inside an F minor quartet. | TRUE | Movement III is an Adagio, and Henle notes the Adagio is in A flat. [IMSLP][m-score], [Henle blog][m-blog] |
+| 20 | B0 | Schubert's A major sonata D. 959 was completed in September 1828, his last autumn. The Andantino has a spare rocking opening, a turbulent middle and a return. | TRUE | All three late sonatas were completed in September 1828, two months before his death. The Andantino is A–B–A, with a "tempestuous" middle. [Parlance][schubert], [VRS][schubert-vrs] |
+| 21 | B2 | Haydn's quartet is D major, Op. 64 No. 5, "Lark". The slow movement is Adagio cantabile, with a violin melody. | TRUE | [Darwin note][haydn-darwin] |
+| 22 | B3 | Grieg wrote music for Ibsen's *Peer Gynt*. Aase is Peer's mother, and *Aase's Death* belongs to her final scene. | TRUE | Ibsen invited Grieg in January 1874. The piece "depicts... her desolate anticipation of death in quietly crooning strings". [LA Phil][grieg] |
+| 23 | B4 | Chopin worked on the F minor Ballade, Op. 52, in summer 1842. It was his last ballade. The theme returns transformed. | TRUE | The "first summer months of 1842". It is the last of his four ballades, woven from "variation and polyphony". [Chopin Institute][ballade] |
+| 24 | B5 | The Nocturne in E major, Op. 62 No. 2, dates from 1846. A melody over measured chords has a restless middle section before the melody returns. | TRUE | The middle section is "forte and agitato". [Chopin Institute][nocturne] |
+| 25 | B2W | The Soni Ventorum Wind Quintet was for many years the resident wind quintet at the University of Washington. | TRUE | The University hired it in 1968 as resident quintet. [UW, McColl obituary][uw-mccoll], [UW, Storch tribute][uw-storch], [group history][sv-history] |
+| 26 | B2W | The university brought the group to Seattle in 1968. | TRUE | [UW, Storch tribute][uw-storch]: Storch "came to the University of Washington with the quintet when it was hired in 1968". [UW, McColl obituary][uw-mccoll]: "In 1968 the members of the Soni Ventorum moved to the University of Washington". The group's own history agrees: a Rockefeller grant arranged by School of Music director William Bergsma. [Group history][sv-history] |
+| 27 | B2W | "The group first came together in Puerto Rico in the early nineteen sixties." | FALSE as worded, now corrected | The lineage is older. A high-school quintet around 1949 gave the name Soni Ventorum. A wind quintet formed in the Seventh Army Symphony in Germany in 1956–58, and the University calls it "the Seventh Army Wind Quintet, later known as the Soni Ventorum". The official formation was in Puerto Rico at Casals's Conservatory of Music. [Group history][sv-history], [UW, McColl obituary][uw-mccoll] The spoken line now says "took its official form in Puerto Rico in the early nineteen sixties". See Edit 1. The exact year is uncertain. The group's page says "1961-67 Puerto Rico, official formation". My earlier research note cites Wikipedia for 1962, which I did not re-open. "Early nineteen sixties" is safe at that precision. |
+| 28 | B2W | Taffanel wrote the Wind Quintet in G minor in 1876 for flute, oboe, clarinet, horn and bassoon. | TRUE | Written as his entry in the 1876–77 competition of the Société des Compositeurs, and it won the prize in May 1877. [Bru Zane][taffanel] The Soni Ventorum archive page prints "(1882)", which conflicts with the competition record. Bru Zane's dated documents are the more reliable source. |
+| 29 | B2W | In the Andante the horn states the principal melody with chords from the others, then oboe, flute and clarinet take it up in turn. A darker passage lies in the middle. | TRUE | The Bru Zane note says almost exactly this, calling the central section "the darkest episode in the entire quintet". [Bru Zane][taffanel] |
 
 ## Edits
 
-None. All 56 claim units are TRUE at the precision actually spoken. No FALSE or UNCERTAIN spoken claim requires replacement, so `script.json` is deliberately unchanged. There are no old-sentence → new-sentence entries.
+All three edited sentences keep their segment id, plan entry and place in the script.
 
-## High-risk details and scope
+1. **B2W** (claim 27, FALSE as worded)
+   - Old: "The group first came together in Puerto Rico in the early nineteen sixties, and the university brought it to Seattle in nineteen sixty-eight."
+   - New: "The group took its official form in Puerto Rico in the early nineteen sixties, and the university brought it to Seattle in nineteen sixty-eight."
+   - Reason: the players had already formed quintets in a high school (about 1949) and in the Seventh Army in Germany (1956–58). Only the official formation was in Puerto Rico. The 1968 clause was already correct and is unchanged.
+2. **B1, Marion Qiao** (claim 4, UNCERTAIN)
+   - Old: "He put objects between the strings, including screws, bolts and strips of leather, to change their sound."
+   - New: "He put objects between the strings, including screws and bolts, to change their sound."
+   - Reason: sources disagree on the leather and rubber details, and agree on screws and bolts.
 
-- **Mendelssohn:** The September date is the autograph's inscription, not an assertion that Mendelssohn completed his normal publication revision process. Moscheles's report is contemporary, and the script properly attributes the emotional interpretation to him. A flat major is the relative major of F minor; the script wisely does not repeat the source note's mistaken term “parallel key.”
-- **Brahms:** Composition in the summers of 1884 and 1885 is documented by the [Dayton Philharmonic programme][brahms-dayton]. The finale's model is the bass of the closing chaconne of Bach's cantata BWV 150, *Nach dir, Herr, verlanget mich*. “Passacaglia” and “chaconne” are both used in reputable notes. The spoken script asserts no variation count and quotes neither composer nor critic.
-- **Goldberg:** No Keyserlingk commission or insomnia story appears. The script does not claim that Variation 25 has the most written measures or an objectively fixed longest duration.
-- **Schubert:** The Andantino's rocking opening, contrasting turbulent middle and return are musical descriptions, not an assertion of delirium, illness or a literal autobiographical episode.
-- **Mozart:** K. 421 is one of the six Haydn quartets. No labour anecdote appears. Henle treats Constanze's later recollection as plausible rather than established eyewitness documentation of the exact composition moment; no anecdote was added.
-- **Haydn:** The script makes no unsupported nickname-origin, commission or travel-date claim.
-- **Grieg:** “Her final scene” correctly locates the deathbed context without claiming that the strings literally depict every detail of Peer's fantastical speech.
-- **Chopin:** No dedication claim is spoken. For the requested background check, Gerald Larner identifies the Fourth Ballade's dedicatee as [Baronne Charlotte de Rothschild][ballade-larner]. The Op. 62 pair belongs among Chopin's final nocturnes and was the last pair published during his lifetime, as documented in [Larner's nocturne notes][nocturne-larner]. These details were not inserted into an otherwise accurate script.
+## Details worth keeping
+
+- **Cage and Fort:** HistoryLink calls Fort one of the Cornish School's first African American students, and the Cage catalogue calls her a "fellow faculty member". The script says neither, so nothing needed changing. The 28 April 1940 recital was at the Repertory Playhouse. *Bacchanale* was repeated at Cornish Theatre on 5 June 1940, and the script claims only the April Playhouse performance.
+- **BWV 150:** the cantata is dated about 1707 and is "sometimes referred to as his earliest cantata". [Bach Society][bwv150] A web search suggested some programme notes now doubt Bach's authorship. I did not open that source, so I did not rely on it. The Bach Society and the BSO both attribute the cantata to Bach, so "Bach's Cantata Number One Hundred Fifty" is accurate at the precision spoken, and no edit was made. The script says "adapts", not "quotes".
+- **Taffanel:** the 1876 date is for composition. The Paris premiere was 3 May 1878 at the Salle Pleyel. The script gives only the composition year.
+- **Soni Ventorum:** "from Seattle" describes the ensemble's base after 1968, and it was not founded there. The script does not say it was.
+
+## Guest honesty
+
+- **Harit Bhalodiya** (cathedral organist in England), **Marion Qiao** (cellist in a string quartet in Seattle) and **Marta Oliver Sastre** (pianist from Palma de Mallorca) use only generic places and roles, matching `cast.json`.
+- No guest names a real employer, orchestra, conservatory or ensemble. No guest names or implies a real living person as friend, teacher or colleague. The only real people named are historical figures (Cage, Fort, Mendelssohn, Moscheles, Haydn, Mozart, Grieg, Ibsen, Chopin).
+- No guest line mentions speech synthesis or AI, or calls the guest real.
+- The exact disclosure sentence is present in both A0 and B0. A0 starts "Good afternoon, friends." and does not name the opening theme. B0 starts "And good afternoon from me." A4 ends "A fond good afternoon." and B6 ends "Good afternoon." and thanks Harit, Marion and Marta by name.
+- Guest statements of fact all appear in the verdict table above. Marion's and Marta's listening tips are opinion, not history.
 
 ## Validation
 
-`script.json` was validated with Python `json.load`. All twelve spoken text fields contain no digits, no parentheses and no diacritics, and no sentence exceeds thirty-two words. No script edit was made (file hash identical before and after), so its structure, identifiers, titles and plan remain untouched.
+Python `json.load` succeeds. All 13 segment ids (A0–A4, B0–B6 and B2W) each appear exactly once in the plan, and there are no unknown ids. Every `who` is A, B or an assigned cast id. No spoken text contains digits, parentheses, slashes, em dashes, ellipses or non-ASCII characters, and no sentence is over 32 words. Spoken text totals 2,609 words. The plan's music entries are unchanged from v1, and chapter titles and guest-conversation `say` entries were added in v2.
 
-[m-preface]: https://www.henle.de/media/a1/85/5c/1697725786/0678-1697725786-sync.pdf
-[m-blog]: https://blog.henle.de/en/2022/11/14/mendelssohn-string-quartet-in-f-minor-on-the-175th-anniversary-of-his-death/
-[m-score]: https://imslp.org/wiki/String_Quartet_No.6,_Op.80_(Mendelssohn,_Felix)
+[cage-hl]: https://historylink.org/File/9422
+[cage-cat]: https://data-johncage.org/pp/John-Cage-Work-Detail.cfm?work_ID=32
 [brahms-bso]: https://www.bso.org/works/brahms-symphony-no-4
 [brahms-aso]: https://americansymphony.org/concert-notes/symphony-no-4-in-e-minor-op-98/
-[brahms-dayton]: https://daytonperformingarts.org/program-note-brahmss-symphony-no-4/
-[goldberg-berlin]: https://www.berliner-philharmoniker.de/en/stories/the-mysteries-of-the-goldberg-variations/
+[bwv150]: https://www.bachvereniging.nl/en/bwv/bwv-150
 [goldberg-vrs]: https://vanrecital.com/2022/10/program-notes-sir-andras-schiff-goldberg-variations/
+[m-blog]: https://blog.henle.de/en/2022/11/14/mendelssohn-string-quartet-in-f-minor-on-the-175th-anniversary-of-his-death/
+[m-score]: https://imslp.org/wiki/String_Quartet_No.6,_Op.80_(Mendelssohn,_Felix)
 [schubert]: https://www.parlancechamberconcerts.org/individual-program-notes/franz-schubert-(1797-1828)/sonatas-in-c-minor%2C-d.-958%3B-a-major%2C-d.-959%3B-and-b-flat-major%2C-d.-960
 [schubert-vrs]: https://vanrecital.com/2016/04/program-notes-schubertiade-performance-three/
 [mozart-preface]: https://www.henle.de/media/a7/2e/7b/1697725843/1122-1697725843-sync.pdf
 [mozart-booklet]: https://static.qobuz.com/goodies/55/000144355.pdf
-[haydn-parlance]: https://www.parlancechamberconcerts.org/individual-program-notes/joseph-haydn-(1732-1809)/string-quartet-in-d-major%2C-hob.-iii%2F63%2C-op.-64%2C-no.-5%2C-%E2%80%9Cthe-lark%E2%80%9D
 [haydn-darwin]: https://users.sussex.ac.uk/~cjd/WebProgNotes/pdfs/HaydnOp64no5Lark.pdf
 [grieg]: https://www.laphil.com/works/peer-gynt-suite-no-1
 [ballade]: https://www.chopincompetition.pl/en/compositions/115
 [nocturne]: https://www.chopincompetition.pl/en/compositions/255
-[ballade-larner]: https://geraldlarner.com/work/chopin-ballade-no-4-in-f-minor-op-52
-[nocturne-larner]: https://geraldlarner.com/work/chopin-nocturnes-complete
+[taffanel]: https://www.bruzanemediabase.com/en/exploration/works/wind-quintet-g-minor-paul-taffanel
+[sv-history]: https://soniventorum.com/soniventorum_history.html
+[uw-mccoll]: https://music.washington.edu/news/2024/01/18/passages-william-mccoll-longtime-former-school-music-clarinet-professor
+[uw-storch]: https://music.washington.edu/news/2021/03/08/professor-emerita-laila-storch-turns-100

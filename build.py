@@ -4,19 +4,22 @@
     python3 build.py [EPISODE ...] [--edition home|public|all] [--only-tts]
 
 EPISODE is a number (1, 2, ...); default is every episode. Layout beside this file:
-  config.json                     the hosts' voices, and each edition's theme recording
-  episodes/NN-slug/script.json    host segments and the running order ("plan")
+  config.json                     the hosts' voices, the speech engine, and each edition's theme recording
+  cast.json                       the guests: name, voice and pace (they recur across afternoons)
+  episodes/NN-slug/script.json    spoken segments and the running order ("plan")
   sources/*.mp3 + analysis.json   recordings, with their loudness and credits
 Output: program/<edition>/NN - Title.mp3 (with chapters), a tracklist beside it, and catalog.json.
+Speech: Phonon via tts.py in .venv (python3 -m venv .venv && .venv/bin/pip install -r requirements.txt).
 
 Plan entries:
   {"open": "A0"}                          theme alone, then dipped under this segment
-  {"say": "A1", "chapter": "..."}         a host segment (chapter optional)
-  {"play": "file.mp3", "title": "..."}    one piece; its chapter starts at the host's introduction
+  {"say": "A1", "chapter": "..."}         a spoken segment (chapter optional)
+  {"play": "file.mp3", "title": "..."}    one piece; its chapter starts at the introduction before it
   {"work": ["a.mp3", ...], "titles": [...]}  movements of one work, levelled together
   {"pause": 4}                            extra silence, in seconds
   {"close": "B6"}                         the farewell over the theme, which then rises to its end
-A segment may carry "text_public": the public edition reads that instead of "text".
+Segments: {"id", "host": "A", "text"} for one voice, or {"id", "turns": [{"who": "A" | guest id, "text"}, ...]}
+for a conversation. A segment or turn may carry "text_public": the public edition reads that instead.
 """
 from __future__ import annotations
 
@@ -31,7 +34,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "sources"
 WORK = Path("/tmp/salt-spring-work")
-OMP = Path.home() / ".bun/bin/omp"
+VENV_PYTHON = ROOT / ".venv" / "bin" / "python"
+TURN_GAP = 0.45  # seconds between speakers in a conversation
 
 MUSIC_LUFS = -20.0
 VOICE_LUFS = -19.0
@@ -41,6 +45,7 @@ GAP = {("voice", "music"): 1.2, ("music", "voice"): 2.0, ("voice", "voice"): 0.8
 MOVEMENT_GAP = 4.0
 
 config = json.loads((ROOT / "config.json").read_text())
+cast = json.loads((ROOT / "cast.json").read_text())["guests"] if (ROOT / "cast.json").exists() else {}
 analysis = json.loads((ROOT / "analysis.json").read_text())
 
 
@@ -77,37 +82,78 @@ class Episode:
         self.voice_dir = ROOT / "voice" / f"{self.number:02d}"
         self.work = WORK / f"{self.number:02d}"
 
-    def text(self, seg_id: str, edition: str) -> str:
+    def lines(self, seg_id: str, edition: str) -> list[tuple[dict, str]]:
+        """The segment's spoken lines for an edition, as (speaker, text)."""
         seg = self.segments[seg_id]
-        return seg.get(f"text_{edition}", seg["text"])
+        turns = seg.get("turns") or [{"who": seg["host"], **{k: v for k, v in seg.items() if k.startswith("text")}}]
+        return [(speaker(t["who"]), pronounce(t.get(f"text_{edition}", t["text"]))) for t in turns]
 
-    def tts(self, seg_id: str, edition: str) -> Path:
-        """Synthesize one host segment, cached by voice, speed and text."""
-        host = config["hosts"][self.segments[seg_id]["host"]]
-        text = self.text(seg_id, edition)
-        key = hashlib.sha1(f"{host['voice']}|{host['speed']}|{text}".encode()).hexdigest()[:12]
-        raw = self.voice_dir / f"{seg_id}-{key}.wav"
-        if not raw.exists():
+    def line_file(self, seg_id: str, index: int, who: dict, text: str) -> Path:
+        engine = config["engine"]
+        key = hashlib.sha1(f"{engine['model']}|{engine['quant']}|{who['voice']}|{who['pace']}|{engine['seed']}|{text}".encode()).hexdigest()[:12]
+        return self.voice_dir / f"{seg_id}-{index}-{key}.wav"
+
+    def synthesize(self, editions: list[str]) -> int:
+        """Render every line not already cached, in one batch (the model loads once)."""
+        jobs, seen = [], set()
+        for seg_id in self.segments:
+            for edition in editions:
+                for i, (who, text) in enumerate(self.lines(seg_id, edition)):
+                    out = self.line_file(seg_id, i, who, text)
+                    if not out.exists() and out not in seen:
+                        seen.add(out)
+                        jobs.append({"voice": who["voice"], "pace": who["pace"], "seed": config["engine"]["seed"], "text": text, "out": str(out)})
+        if jobs:
             self.voice_dir.mkdir(parents=True, exist_ok=True)
             self.work.mkdir(parents=True, exist_ok=True)
-            text_file = self.work / f"{seg_id}-{key}.txt"
-            text_file.write_text(text)
-            run(str(OMP), "say", "--file", str(text_file), "--voice", host["voice"], "--speed", str(host["speed"]), "--out", str(raw))
-        return raw
+            batch = self.work / "tts-jobs.json"
+            batch.write_text(json.dumps({**config["engine"], "jobs": jobs}, ensure_ascii=False))
+            result = subprocess.run([str(VENV_PYTHON), str(ROOT / "tts.py"), str(batch)], capture_output=True, text=True)
+            if result.returncode != 0:
+                raise RuntimeError(f"episode {self.number}: speech synthesis failed:\n{result.stderr[-3000:]}")
+        return len(jobs)
 
     def voice_part(self, seg_id: str, edition: str) -> Path:
-        """A host segment as 44.1 kHz stereo, gently shaped and levelled to VOICE_LUFS."""
-        raw = self.tts(seg_id, edition)
-        out = self.work / f"voice-{raw.stem}.wav"
+        """A spoken segment as 44.1 kHz stereo: each line shaped and levelled to VOICE_LUFS, speakers a breath apart."""
+        files = [self.line_file(seg_id, i, who, text) for i, (who, text) in enumerate(self.lines(seg_id, edition))]
+        out = self.work / f"voice-{seg_id}-{hashlib.sha1('|'.join(f.name for f in files).encode()).hexdigest()[:12]}.wav"
         if out.exists():
             return out
-        shaped = self.work / f"voice-{raw.stem}-shaped.wav"
-        run("ffmpeg", "-y", "-hide_banner", "-i", str(raw), "-af",
-            "highpass=f=70,acompressor=threshold=-24dB:ratio=2.5:attack=15:release=250," + wav(shaped)[0], wav(shaped)[1])
-        gain = VOICE_LUFS - measure_lufs(shaped)
-        run("ffmpeg", "-y", "-hide_banner", "-i", str(shaped), "-af", f"volume={gain:.2f}dB,alimiter=limit=0.89:level=disabled", str(out))
-        shaped.unlink()
+        levelled = []
+        for raw in files:
+            line = self.work / f"line-{raw.stem}.wav"
+            if not line.exists():
+                shaped = self.work / f"line-{raw.stem}-shaped.wav"
+                run("ffmpeg", "-y", "-hide_banner", "-i", str(raw), "-af",
+                    "highpass=f=70,acompressor=threshold=-24dB:ratio=2.5:attack=15:release=250," + wav(shaped)[0], wav(shaped)[1])
+                gain = VOICE_LUFS - measure_lufs(shaped)
+                run("ffmpeg", "-y", "-hide_banner", "-i", str(shaped), "-af", f"volume={gain:.2f}dB,alimiter=limit=0.89:level=disabled", str(line))
+                shaped.unlink()
+            levelled.append(line)
+        if len(levelled) == 1:
+            run("ffmpeg", "-y", "-hide_banner", "-i", str(levelled[0]), "-c", "copy", str(out))
+            return out
+        listing = self.work / f"{out.stem}.txt"
+        gap = silence(TURN_GAP)
+        listing.write_text("".join(f"file '{p}'\n" + (f"file '{gap}'\n" if i < len(levelled) - 1 else "") for i, p in enumerate(levelled)))
+        run("ffmpeg", "-y", "-hide_banner", "-f", "concat", "-safe", "0", "-i", str(listing), "-c", "copy", str(out))
         return out
+
+
+def speaker(who: str) -> dict:
+    """A host ("A", "B") or a guest id from cast.json, as {"voice", "pace", "name"}."""
+    if who in config["hosts"]:
+        return {"voice": config["hosts"][who]["voice"], "pace": config["hosts"][who].get("pace", 0.0), "name": f"Host {who}"}
+    if who in cast:
+        return {"voice": cast[who]["voice"], "pace": cast[who].get("pace", 0.0), "name": cast[who]["name"]}
+    raise KeyError(f"unknown speaker {who!r}: not a host in config.json or a guest in cast.json")
+
+
+def pronounce(text: str) -> str:
+    """Respell words the voices mispronounce (config "pronounce"); only the speech changes, never the scripts."""
+    for word, spoken in config.get("pronounce", {}).items():
+        text = re.sub(rf"\b{re.escape(word)}\b", spoken, text)
+    return text
 
 
 def music_gain(names: list[str]) -> float:
@@ -253,10 +299,7 @@ def main() -> None:
     episodes = [Episode(f) for f in folders if not args or int(f.name[:2]) in {int(a) for a in args}]
 
     for ep in episodes:
-        for seg_id in ep.segments:
-            for edition in editions:
-                ep.tts(seg_id, edition)
-        print(f"episode {ep.number}: voices ready", flush=True)
+        print(f"episode {ep.number}: {ep.synthesize(editions)} new lines synthesized", flush=True)
     if "--only-tts" in sys.argv:
         return
 

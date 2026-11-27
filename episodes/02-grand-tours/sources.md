@@ -33,3 +33,22 @@ B3 | Striding introduction, steely main theme, sweeter second theme, presto con 
 B4 | Waltz Op. 34 No. 2: melancholy song underlies the work; the theme is timid, the complement almost folkloric | https://chopin.nifc.pl/en/chopin/kompozycja/229
 B4 | Frederick Niecks recorded an anecdote told to him by Stephen Heller: Heller told Chopin this was his favourite waltz, and Chopin invited his Hungarian colleague to lunch at the Cafe Riche | https://chopin.nifc.pl/en/chopin/kompozycja/229
 B5 | Credits (Czech National Symphony Orchestra, Musopen String Quartet, Musopen's Chopin collection) | Supplied in the assignment
+
+## Version two additions and claim locations
+
+The original checked source record above is retained for reused facts. The Anitra claims formerly in B0 are now in BG, where Ligia also reuses the checked Mendelssohn travel dates from A2 and B1. AG is the new Seattle recording introduction. Guest identities, cities and fictional roles come from cast.json; personal preferences and host comparisons are commentary.
+
+A1 | The Vancouver Symphony Orchestra dates its founding as a not-for-profit society to 1919; no conflicting 1930 founding claim is made | https://www.vancouversymphony.ca/about/history/
+A1 | Borodin's programme describes conquerors and conquered, military protection and melodies merging in harmony; the interpretation as an imperial account is explicitly commentary | https://www.andrews.edu/~mack/pnotes/2000%20concerts/oct1400.html
+A1 | The two melodies are heard separately and then combined, with the caravan approaching and fading away; listening advice follows the programme's narrative | https://research.allclassical.org/composer/borodin-aleksandr/in-the-steppes-of-central-asia/
+AG, B5 | Soni Ventorum was for many years the resident wind quintet at the University of Washington in Seattle; the group's own history dates the residency to 1968 (took its official form in Puerto Rico in the early nineteen sixties; no founding year or Seattle founding is claimed on air) | https://soniventorum.com/soniventorum_history.html ; https://en.wikipedia.org/wiki/Soni_Ventorum_Wind_Quintet
+AG | Gounod's Petite Symphonie second movement is Andante cantabile; the requested display title is correct | https://imslp.org/wiki/Petite_symphonie_(Gounod,_Charles)
+AG | Gounod scores the work for nine wind players: flute, two oboes, two clarinets, two horns and two bassoons, with no strings | https://imslp.org/wiki/Petite_symphonie_(Gounod,_Charles)
+AG | The Soni Ventorum archive lists the Gounod performance with four assisting guest musicians and identifies movement two as Andante cantabile | https://soniventorum.com/soniventorum_archives.html
+AG, A2, B5 | Recording credit: Soni Ventorum Wind Quintet and guests (named on air in AG, A2 and B5 only as the group and its guest players); Commons identifies Felix Skowronek, Laila Storch, William McColl, Christopher Leuba, Arthur Grossman, assisted by Ove Hanson, Julie Oster, David Cottrell and Robert Olson | https://commons.wikimedia.org/wiki/File:Charles_Gounod_-_Petite_Symphony,_Opus_216,_Movement_II.ogg
+AG | Added recording e2-sv-gounod-petite-symphonie-ii.ogg is the Commons second-movement file, length 5:14, licensed CC BY-SA 2.0; source attribution and license recorded here, with no new audio processing performed in this script assignment | https://commons.wikimedia.org/wiki/File:Charles_Gounod_-_Petite_Symphony,_Opus_216,_Movement_II.ogg
+AG | Recording license link for attribution: Creative Commons Attribution-ShareAlike 2.0 Generic | https://creativecommons.org/licenses/by-sa/2.0/
+A3 | Chopin came to Mallorca with George Sand in 1838 and left in 1839 | https://www.chopin.pl/majorca.en.html
+A3 | They spent part of the winter at the former Carthusian monastery in Valldemossa | https://www.chopin.pl/majorca.en.html
+A3 | The Nocturne Op. 15 No. 1 was published in 1833, hence before the Mallorca stay; no claim that it was composed on the island | https://chopin.nifc.pl/en/chopin/kompozycja/172
+

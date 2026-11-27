@@ -1,75 +1,106 @@
 {
   "number": 1,
   "title": "Music Written on Holiday",
-  "description": "Composers who got away for a summer and came home with something wonderful: Mendelssohn in the Hebrides, Dvorak in Iowa, Brahms by an Austrian lake, then Grieg, Schubert, Borodin, Haydn, Smetana and Suk.",
-  "factcheck": "Claims verified 2026-11-27 (independent web check); 9 corrections applied: A1 letter begun 7 Aug + Klingemann wording, A2 Czech-speaking community, A3 Levi remark hedged + summer-to-autumn, A4 Keyserlingk hedged, B1 eight girls + D.664 uncertain, B2 holidays/illness, B4 flutes then clarinets, B5 1898/1904/1905.",
+  "description": "Holiday music with Anouk Barriere on Dvorak, Katrin Wellenhorst on Brahms and Salt Spring violinist Peggy Aldercombe on Haydn. A Seattle detour brings the Soni Ventorum Wind Quintet into an afternoon of islands, lakes and remembered homes.",
+  "factcheck": "Version two retains checked version-one facts; new claims and recording attribution are documented in sources.md for independent review.",
   "segments": [
     {
       "id": "A0",
       "host": "A",
-      "text": "Good afternoon, friends. That's the Bergamasca, from Ottorino Respighi's second suite of Ancient Airs and Dances, with Antal Dorati conducting. Respighi took an old Italian lute tune from the sixteen-hundreds and dressed it up for a full orchestra, and for years, a fellow in Vancouver began his afternoons with exactly this record. I can't think of a better way to begin. This afternoon was put together for someone who first heard music like this as a youngster, on holidays at their grandparents' on Salt Spring Island. So wherever you are, in the city, up the coast, or on an island with the windows open and the kettle on, welcome. Our theme this afternoon is music written on holiday: composers who got away for a summer, or went travelling, and came home with something wonderful in their luggage.",
-      "text_public": "Good afternoon, friends. That's the opening of Joseph Haydn's string quartet called The Lark, played by the Musopen String Quartet, and it will be our signature tune. For years, a fellow in Vancouver began his afternoons with a favourite record and the words you've just heard, and I can't think of a better way to begin. This afternoon was put together for someone who first heard music like this as a youngster, on holidays at their grandparents' on Salt Spring Island. So wherever you are, in the city, up the coast, or on an island with the windows open and the kettle on, welcome. Our theme this afternoon is music written on holiday: composers who got away for a summer, or went travelling, and came home with something wonderful in their luggage."
+      "text": "Good afternoon, friends. Our guests are characters written for the programme, voiced, like your hosts, by speech synthesis, and everything they tell you about the music has been checked. A familiar record, an open afternoon, and absolutely no need to hurry. For years, a fellow in Vancouver began his afternoons with that record and those welcoming words. I can't think of a better invitation. This afternoon was put together for someone who first heard music like this as a youngster, on holidays at their grandparents' on Salt Spring Island. So wherever you are, in the city, up the coast, or on an island with the windows open and the kettle on, welcome. Our subject is music written on holiday. Not necessarily music that took a holiday itself. Some of these composers worked alarmingly hard while they were away. We'll visit Scotland, Iowa and an Austrian lake, with company along the way. Later, a Salt Spring neighbour will help us listen to Haydn. First, though, pack something waterproof.",
+      "text_public": "Good afternoon, friends. Our guests are characters written for the programme, voiced, like your hosts, by speech synthesis, and everything they tell you about the music has been checked. That's the opening of Joseph Haydn's string quartet called The Lark, played by the Musopen String Quartet, our signature tune. For years, a fellow in Vancouver began his afternoons with a favourite record and those welcoming words. I can't think of a better invitation. This afternoon was put together for someone who first heard music like this as a youngster, on holidays at their grandparents' on Salt Spring Island. So wherever you are, in the city, up the coast, or on an island with the windows open and the kettle on, welcome. Our subject is music written on holiday. Not necessarily music that took a holiday itself. Some of these composers worked alarmingly hard while they were away. We'll visit Scotland, Iowa and an Austrian lake, with company along the way. Later, a Salt Spring neighbour will help us listen to Haydn. First, though, pack something waterproof."
     },
     {
       "id": "A1",
       "host": "A",
-      "text": "We begin in the summer of eighteen twenty-nine. Felix Mendelssohn was twenty years old, and he and his friend Karl Klingemann had gone walking through the Scottish Highlands, and out to the Hebrides. On the seventh of August, he began a letter home with twenty-one bars of music in it, and a sentence that has become rather famous: so that you may understand how extraordinarily the Hebrides affected me, I send you the following, which came into my mind there. Those twenty-one bars are how the piece you're about to hear begins. The next day the two of them took the boat out to Staffa, and Fingal's Cave, and Klingemann reported, a little unkindly, that Felix got on better with the sea as an artist than as a man with a stomach. So as you listen to the long Atlantic swell in the strings, spare a thought for the composer at the rail. Here is the Czech National Symphony Orchestra, with Mendelssohn's overture, The Hebrides."
+      "text": "We begin in the summer of eighteen twenty-nine. Felix Mendelssohn was twenty, travelling through the Scottish Highlands and out to the Hebrides with his friend Karl Klingemann. A splendid holiday, unless you happened to be his stomach. We'll come to that. On the seventh of August, Mendelssohn began a letter home with twenty-one bars of music. Imagine opening that envelope! Not the usual account of the accommodation. He explained that these notes would convey how extraordinarily the Hebrides had affected him. They're the opening of the overture we're about to hear. The following day, the friends took a boat to Staffa and Fingal's Cave. Klingemann reported that Felix got on better with the sea as a musician than as a man with a stomach. Friendship can be merciless. Still, there is the music, with that long Atlantic swell. Listen as though you're looking out from shore, rather than inspecting the composer's unfortunate crossing. You can feel the distance without getting your shoes wet. That's one of radio's more useful services. Here is the Czech National Symphony Orchestra, with Mendelssohn's overture, The Hebrides."
     },
     {
       "id": "A2",
-      "host": "A",
-      "text": "Mendelssohn's Hebrides overture, sometimes called Fingal's Cave. Those players were recorded for the Musopen project, which paid musicians to record this music and then gave the recordings away, so that anyone, anywhere, can hear them for nothing. I approve. They even tell you who is playing, which is more than I can say for some of the record jackets I've had to put up with. From the Hebrides, now, to Iowa. In the summer of eighteen ninety-three, Antonin Dvorak was running the National Conservatory of Music in New York, and missing home badly. So he took his family to Spillville, a little farming village in Iowa with a large Czech-speaking community. He played the organ for the morning mass, walked along the Turkey River, and listened to the birds, and in a little over two weeks, he wrote a string quartet. Here is its slow movement, the Lento, played by the Musopen String Quartet. It is the music, I think, of a man a long way from home, who has just been reminded what home sounds like."
+      "turns": [
+        {"who": "A", "text": "Mendelssohn's Hebrides overture, also called Fingal's Cave. Those players were recorded for Musopen, which paid musicians to make recordings and made them freely available. A rather good holiday souvenir for everybody. Now to Iowa, with Anouk Barriere, a violist and music historian from Lyon. Welcome, Anouk. Dvorak's American Quartet sounds like an obvious choice for a cheerful summer. Yet we're playing its slow movement. Have I brought the wrong picnic?"},
+        {"who": "anouk-barriere", "text": "Not at all. You can have a happy summer and still feel a pang when you think of home. I wouldn't turn the music into a diary, but that mixture is what draws me to this movement."},
+        {"who": "A", "text": "In eighteen ninety-three, Dvorak took his family to Spillville, Iowa, a farming village with a large Czech-speaking community. He was taking a summer break from New York's National Conservatory. And he worked quickly, didn't he?"},
+        {"who": "anouk-barriere", "text": "The quartet dates from the eighth to the twenty-third of June. He was delighted with how quickly it came together. But speed of composition doesn't mean the listener needs to rush."},
+        {"who": "A", "text": "An instruction I'm very happy to obey. As a viola player, what would you have us notice beneath the tune?"},
+        {"who": "anouk-barriere", "text": "Listen for the repeated accompanying figure in the lower voices. Let that quiet persistence carry you while the long melody unfolds above it. I like the feeling of movement without impatience."},
+        {"who": "A", "text": "And does that long line simply stay sad, or should we listen for a change of temperature?"},
+        {"who": "anouk-barriere", "text": "It gathers towards a climax roughly two thirds of the way through, then draws back. Listen for that retreat as carefully as the rise. To me, the tenderness is in the way it lets go."},
+        {"who": "A", "text": "Thank you, Anouk. No compulsory story, then, just a little help finding our way through the sound. Here's the Lento from Dvorak's American Quartet, played by the Musopen String Quartet."}
+      ]
     },
     {
       "id": "A3",
-      "host": "A",
-      "text": "And now, the main work of the hour. When Johannes Brahms finally finished his First Symphony, it had taken him the better part of twenty years. One biographer tells us he said that you can't imagine how it feels to hear the footsteps of a giant like Beethoven always behind you, though whether he really said it, nobody knows. So you might expect the Second to take another twenty. It came together in just a few months, from summer into autumn. In June of eighteen seventy-seven, Brahms took rooms in a little village on a lake in southern Austria, and wrote that there were so many melodies flying about that one had to be careful not to step on them. He was also a terrible tease. He wrote to his publisher that the new symphony was so melancholy that he wouldn't be able to bear it, and that the score ought to be printed with a black border, as if for a funeral. It is, of course, the sunniest thing he ever wrote: forty minutes of lake light, green hills, and good humour. Here is the Czech National Symphony Orchestra, with the Symphony Number Two, in D major, by Johannes Brahms."
+      "turns": [
+        {"who": "A", "text": "From that quiet ending to our main work of the hour. Katrin Wellenhorst joins us, a musicologist from Hamburg who studies Brahms's symphonies. Welcome, Katrin. Brahms took the better part of twenty years over his First Symphony. The Second came together in months, from summer into autumn. Did somebody finally persuade him to relax?"},
+        {"who": "katrin-wellenhorst", "text": "The contrast is irresistible, isn't it? In June of eighteen seventy-seven he went to a lakeside village in southern Austria. He wrote that melodies were so plentiful there that you had to take care not to step on them."},
+        {"who": "A", "text": "Most holiday accommodation merely warns you about the low beams. He also told his publisher this symphony was unbearably melancholy, and wanted the score printed with a black border. A joke?"},
+        {"who": "katrin-wellenhorst", "text": "A tease, but not the whole truth either way. There is warmth here, certainly, but there are shadows too. I wouldn't ask anybody to pretend those darker sounds aren't there just because we've mentioned a lake."},
+        {"who": "A", "text": "Good. We can put down the postcard. What should catch our ears at the beginning? Something small enough to remember when the orchestra gets going."},
+        {"who": "katrin-wellenhorst", "text": "The little three-note turn in the basses comes first, before the answering wind phrase. That small shape matters throughout the symphony. Listen from the bottom upwards, rather than waiting only for a tune on top."},
+        {"who": "A", "text": "And the shadows you mentioned? I'd hate to spend the whole first movement admiring the view and miss the weather changing."},
+        {"who": "katrin-wellenhorst", "text": "Listen for the dark entrance of the trombones and tuba after the balmy opening. Near the end of the finale, the trombones sound triumphant instead. I love hearing the same instrumental colour arrive with such a different emotional weight."},
+        {"who": "A", "text": "That's a wonderful pair of landmarks, Katrin. Not a promise of constant sunshine, but room for joy to mean something. Thank you for joining us. Settle in, friends. We're hearing the complete Symphony Number Two, in D major, by Johannes Brahms, with the Czech National Symphony Orchestra."}
+      ]
     },
     {
       "id": "A4",
       "host": "A",
-      "text": "The Symphony Number Two, by Johannes Brahms. If that doesn't leave you in a good humour, I'm not sure what will. Let me close my hour with something quiet. There is a story that Count Kaiserling, the Russian ambassador in Dresden, couldn't sleep, and that his young harpsichordist, Johann Gottlieb Goldberg, would play to him through the long nights, from a set of variations that Bach had written for the purpose. It's a lovely story, though nobody knows for certain whether it happened. Goldberg was only about fourteen when the music was published, and Bach's title page doesn't mention any count at all, only music lovers, for the refreshment of their spirits. But the name stuck. For Canadians, of course, these will always be Glenn Gould's variations. His recording of them in nineteen fifty-five made his name. This afternoon, it's the pianist Shelley Katz, with the Aria from the Goldberg Variations."
+      "text": "Brahms's Symphony Number Two. Well! After that ending, even the furniture seems to be sitting a little straighter. Thank you to Katrin for pointing out the shadows as well as the sunshine. Let me close my hour with something quiet. There is a story that Count Kaiserling, the Russian ambassador in Dresden, couldn't sleep. His young harpsichordist, Johann Gottlieb Goldberg, supposedly played through the long nights from variations Bach had written for the purpose. It's a lovely story, though nobody knows for certain whether it happened. Goldberg was about fourteen when the music was published. Bach's title page mentions no count, only music lovers and the refreshment of their spirits. That's quite enough of a purpose for me. Glenn Gould's recording of these variations in nineteen fifty-five made his name. Our pianist today is Shelley Katz, playing the Aria. You don't have to solve anything while it plays. Leave the letters unanswered for another few minutes. Here is the Aria from Bach's Goldberg Variations."
     },
     {
       "id": "A5",
       "host": "A",
-      "text": "That was the Aria: the beginning, and the end, of the Goldberg Variations. Thank you for spending part of your afternoon with me. This hour was made in memory of Bob Kerr, who said good afternoon, friends, to this coast for nearly forty years. Stay where you are. There's more music to come. A fond good afternoon."
+      "text": "That was the Aria, the beginning and the end of the Goldberg Variations. Thank you for spending part of your afternoon with me, and thanks to Anouk and Katrin for their company. This hour was made in memory of Bob Kerr, who said good afternoon, friends, to this coast for nearly forty years. Stay where you are. There's more music to come, and somebody else can take responsibility for the kettle. A fond good afternoon."
     },
     {
       "id": "B0",
       "host": "B",
-      "text": "And good afternoon from me. This is the time of day when the shadows get long and the kettle goes on again. Or, if you're better organised than I am, something a little more interesting comes out of the cupboard. If you're driving home, drive gently. If you're on the ferry, find a window seat. We'll carry on with music made away from home, and we'll start with a sunrise. Everybody knows Edvard Grieg's Morning. It has been played over more Norwegian fjords on television than I've had hot dinners. But in Ibsen's play Peer Gynt, which Grieg wrote it for, the sun is coming up over the desert in Morocco, where Peer has been left stranded, after his ship sailed off without him. Grieg's Norway it isn't. Never mind. Close your eyes, and put the sun wherever you like. The Czech National Symphony Orchestra: Morning, from Peer Gynt."
+      "text": "And good afternoon from me. Our guests are characters written for the programme, voiced, like your hosts, by speech synthesis, and everything they tell you about the music has been checked. Right. Has anybody put the kettle on, or have we all been admiring it? We'll carry on with music made away from home. There'll be Schubert, a conversation with Peggy from Salt Spring Island, and a small excursion to Seattle by way of a wind quintet. First, a sunrise. Grieg's Morning belongs to his incidental music for Ibsen's Peer Gynt. But the dramatic sunrise is in Morocco, not over a Norwegian fjord. Peer has been stranded after his ship sailed off without him. A less convenient holiday than the brochure suggested. If you're driving, keep your eyes on the road. The rest of us may imagine whatever horizon we please. I'm choosing one without a queue for breakfast. Here's the Czech National Symphony Orchestra, with Morning, from Peer Gynt."
     },
     {
       "id": "B1",
       "host": "B",
-      "text": "Grieg's Morning, from Peer Gynt. In the summer of eighteen nineteen, Franz Schubert went off on holiday to a little town in Upper Austria, with his friend, the great baritone who sang his songs. Schubert wrote home to his brother, very pleased with himself, that the house where he was staying had eight girls, nearly all of them pretty. One young lady in the town, Josephine von Koller, played the piano rather well, and this sonata in A major may have been written for her, though its origins remain uncertain. Whether or not Schubert was in love that summer, the sonata certainly is. Here is the first movement, played by Paul Pitman."
+      "text": "Grieg's Morning. Lovely. No alarm clock has ever made that convincing a case for getting up. In the summer of eighteen nineteen, Franz Schubert went on holiday to Upper Austria with his friend Vogl, the baritone who sang his songs. Schubert wrote to his brother that the house where he was staying had eight girls, nearly all of them pretty. Not much about the local geology in that letter. A young woman in the town, Josephine von Koller, played the piano well. This sonata in A major may have been written for her, though its origins remain uncertain. May have been. We mustn't turn a possibility into a holiday romance just because the music makes us susceptible. I can manage that part entirely on my own. For me, this opening has the ease of finding a comfortable chair in somebody else's house. Here's Paul Pitman, playing the first movement."
     },
     {
       "id": "B2",
       "host": "B",
-      "text": "Alexander Borodin was a professor of chemistry in Saint Petersburg, and a very good one. There's a chemical reaction named after him. He composed whenever he could find the time, during holidays, or bouts of illness. He once wrote that in winter he could only compose when he was too unwell to give his lectures, so his musical friends, instead of saying I hope you are well, would say, I hope you are ill. In the summer of eighteen eighty-one, he wrote his Second String Quartet, and dedicated it to his wife, Ekaterina, twenty years after they had met, in Heidelberg. The third movement, the Notturno, is a love letter, and the cello sings the first verse. If it sounds familiar, that's because Broadway borrowed it in the nineteen fifties. It became And This Is My Beloved, in Kismet. Here is the Notturno, from Borodin's Second String Quartet."
+      "text": "Schubert, with Paul Pitman at the piano. From a summer visitor to a man trying to squeeze composition around a rather demanding day job. Alexander Borodin was a chemistry professor in Saint Petersburg. There's even a chemical reaction named after him. I can barely get the vinaigrette to stay together. He composed when he could, during holidays or bouts of illness. He wrote that winter illness freed him from lectures, so musical friends would wish him ill instead of well. An alarming bedside manner, however affectionate the intention. In the summer of eighteen eighty-one he wrote his Second String Quartet, dedicated to his wife Ekaterina. They had met in Heidelberg twenty years earlier. The third movement, the Notturno, gives its main melody first to the cello. I hear it as a love letter, with no need to explain the contents. Broadway later borrowed that melody for And This Is My Beloved, in Kismet. Listen first to the cello's voice. Here is Borodin's Notturno."
     },
     {
       "id": "B3",
+      "turns": [
+        {"who": "B", "text": "Borodin's Notturno. Now, Peggy Aldercombe is with us, a retired orchestral violinist who lives on Salt Spring Island and plays quartets with neighbours. Welcome, Peggy. We're about to hear Haydn's Lark. Does summer quartet-playing mean open windows and a civilized cup of tea?", "text_public": "Borodin's Notturno. Now, Peggy Aldercombe is with us, a retired orchestral violinist who lives on Salt Spring Island and plays quartets with neighbours. Welcome, Peggy. We're about to hear Haydn's Lark, and listeners already know how it begins: it's our signature tune. Does summer quartet-playing mean open windows and a civilized cup of tea?"},
+        {"who": "peggy-aldercombe", "text": "That's the ambition. In my imaginary perfect afternoon, nobody has brought a telephone into the room. In practice, I'm happy if we've remembered the music and someone knows where the biscuits are."},
+        {"who": "B", "text": "A serious artistic priority. You spent years playing second violin. When the first violin takes flight in this piece, what do you listen to?"},
+        {"who": "peggy-aldercombe", "text": "First, enjoy that high singing line. That's the theme behind the Lark nickname, though Haydn didn't give the quartet that name. Then try listening to the group underneath, without losing sight of the bird."},
+        {"who": "B", "text": "So the rest of the room isn't merely waiting for the soloist to finish? I feel that's a useful lesson for broadcasters."},
+        {"who": "peggy-aldercombe", "text": "I like having a part that makes me listen to someone else. In our little sessions, I sometimes want to stop and say, wasn't that lovely? Then I remember I'm supposed to be playing."},
+        {"who": "B", "text": "Peggy, for somebody listening on their own this afternoon, what's the pleasure you would most like them to share?"},
+        {"who": "peggy-aldercombe", "text": "The feeling of company, without anybody demanding that you say something clever. Let the melody sing, and allow yourself to be pleased. You can always put the kettle on afterwards."},
+        {"who": "B", "text": "Thank you, Peggy. We'll leave you the biscuit tin. Haydn wrote this quartet in seventeen ninety. No claim that he wrote it on holiday, but it certainly deserves an invitation to one. The Musopen String Quartet plays the first movement of The Lark."}
+      ]
+    },
+    {
+      "id": "BSeattle",
       "host": "B",
-      "text": "Borodin's Notturno. A love letter, as I said, from a man who also knew his way around a test tube. Something bright now, for the middle of the afternoon. Joseph Haydn wrote this quartet in seventeen ninety, and somebody later nicknamed it The Lark. It wasn't Haydn. It's because of the way the first violin climbs up above the others right at the start, and simply sings. If you have a cat, it will now go and sit at the window. Here is the first movement of Haydn's Lark Quartet, with the Musopen String Quartet.",
-      "text_public": "Borodin's Notturno. A love letter, as I said, from a man who also knew his way around a test tube. Something bright now, for the middle of the afternoon, and you'll already know how it begins, because it's our signature tune. Joseph Haydn wrote this quartet in seventeen ninety, and somebody later nicknamed it The Lark. It wasn't Haydn. It's because of the way the first violin climbs up above the others right at the start, and simply sings. If you have a cat, it will now go and sit at the window. Here is the first movement of Haydn's Lark Quartet, with the Musopen String Quartet."
+      "text": "Haydn's Lark, and my thanks again to Peggy. Let's stay with the pleasure of musical company, but change the colours. Here's the Soni Ventorum Wind Quintet, for many years the resident wind quintet at the University of Washington in Seattle. The group took its official form in Puerto Rico in the early nineteen sixties. The University of Washington made it its resident quintet in nineteen sixty-eight. Their recordings have another life now in an online archive, including files on Wikimedia Commons. This performance is available under a Creative Commons Attribution Share Alike licence. A very welcome addition to our afternoon's company. We're hearing Franz Danzi's Wind Quintet in E minor, Opus sixty-seven, Number Two, its fourth movement, marked Allegretto. Danzi was a German cellist, composer and conductor who lived from seventeen sixty-three to eighteen twenty-six. He is known chiefly for his wind quintets. The instruments are flute, oboe, clarinet, horn and bassoon. Five distinct colours, and nobody has to bow anything. Notice how your ear separates the voices after the blended strings of Haydn. I enjoy that change as much as opening a different jar of spice, preferably before discovering I've used all the cinnamon. This is a Seattle detour, not a claim that Danzi wrote the piece on holiday. Here is the Soni Ventorum Wind Quintet, with Danzi's Allegretto."
     },
     {
       "id": "B4",
       "host": "B",
-      "text": "Haydn's Lark. And the cat, I'm told, is still at the window. In the autumn of eighteen seventy-four, the Czech composer Smetana went completely deaf. Within weeks, he began writing a piece about a river: the Vltava, which runs through Prague, and which the Germans called the Moldau. He would never hear it played. Here's a map, so you can follow along. Two little springs, high in the Bohemian forest, one warm and one cold: listen for the flutes, and then the clarinets. They join into a stream, and the stream becomes a river, with that big, flowing tune. It runs past a hunt in the woods, so listen for the horns, and then a village wedding, with a polka. Then night falls, and water nymphs dance in the moonlight. Then come the Saint John's Rapids, all spray and drama, and at last the river widens, and sweeps past the old castle rock into Prague, and away out of sight. The Czech National Symphony Orchestra, in their own home river: Vltava, from My Homeland, by Smetana."
+      "text": "Danzi's Allegretto, played by the Soni Ventorum Wind Quintet, for many years the resident wind quintet at the University of Washington in Seattle. Now a river journey. In the autumn of eighteen seventy-four, Smetana became completely deaf. Within weeks he began Vltava, a piece about the river through Prague, also known as the Moldau. He would never hear it performed. Yet what a world he gives us to hear. Here's a little map. Two springs in Bohemia, one warm and one cold. Listen for the flutes, then the clarinets. The streams join, and the great river melody appears. Then a hunt in the woods, with horns, followed by a village wedding and its dance. No need to identify every guest at the wedding. Just enjoy being there. Night brings water nymphs in the moonlight. Then come the Saint John's Rapids, before the river widens towards Prague and the old castle rock. Finally, it flows away. You can follow the landmarks, or simply follow the current. Both are perfectly good ways to travel. Here's the Czech National Symphony Orchestra, with Vltava, from Smetana's My Homeland."
     },
     {
       "id": "B5",
       "host": "B",
-      "text": "Smetana's Vltava. One more, and it takes us back to where the afternoon began. Josef Suk was Antonin Dvorak's favourite student, and then his son-in-law. He married Dvorak's daughter Otilie in eighteen ninety-eight. Dvorak died in nineteen-oh-four, and Otilie the following year. In nineteen fourteen, as war came to Europe, Suk wrote this Meditation on an old Czech chorale, the hymn to Saint Wenceslas, which is a prayer for the protection of the land. It's music for the end of a long day, and for the light going off the water. The Musopen String Quartet, with Josef Suk's Meditation on the Saint Wenceslas chorale."
+      "text": "Smetana's Vltava. From all that movement to something still. Josef Suk was Dvorak's pupil and became his son-in-law, marrying Otilie Dvorak in eighteen ninety-eight. Dvorak died in nineteen hundred and four. Otilie died the following year. In nineteen fourteen, as war came to Europe, Suk wrote this Meditation on an old Czech chorale, the hymn to Saint Wenceslas. The hymn asks for the protection of the land. After an afternoon of travelling, it brings us to the thought of home, and of wanting it kept safe. I don't hear this as background to the next thing on the list. Let's give it a few minutes of its own. The Musopen String Quartet plays Josef Suk's Meditation on the Saint Wenceslas chorale."
     },
     {
       "id": "B6",
       "host": "B",
-      "text": "Josef Suk's Meditation. And that is where we'll leave the afternoon. My thanks to the players of the Musopen project: the Czech National Symphony Orchestra, the Musopen String Quartet, Shelley Katz and Paul Pitman. And a tip of the hat to Disc Drive, which drove this coast home every weekday afternoon for twenty-three years. Wherever you are, the city, the coast, or a porch on Salt Spring Island, thank you for listening. Good afternoon."
+      "text": "Josef Suk's Meditation. That's where we'll leave the afternoon. Thank you to our guests, Anouk, Katrin and Peggy, for giving us something particular to listen for, and for being such good company. Thanks to the Czech National Symphony Orchestra, the Musopen String Quartet, Shelley Katz and Paul Pitman. And to the Soni Ventorum Wind Quintet, for many years the resident wind quintet at the University of Washington in Seattle, for our detour through Danzi. A tip of the hat, too, to Disc Drive, which accompanied weekday afternoons for twenty-three years. Wherever you are, in the city, along the coast, or on a porch on Salt Spring Island, thank you for listening. Leave a little room in the afternoon for whatever comes next. Good afternoon."
     }
   ],
   "plan": [
@@ -85,14 +116,16 @@
       "title": "Mendelssohn: The Hebrides"
     },
     {
-      "say": "A2"
+      "say": "A2",
+      "chapter": "Anouk Barriere on Dvorak's quartet"
     },
     {
       "play": "02-dvorak-american-lento.mp3",
       "title": "Dvořák: 'American' Quartet, Lento"
     },
     {
-      "say": "A3"
+      "say": "A3",
+      "chapter": "Katrin Wellenhorst on Brahms's Second Symphony"
     },
     {
       "work": [
@@ -145,11 +178,20 @@
       "title": "Borodin: String Quartet No. 2, Notturno"
     },
     {
-      "say": "B3"
+      "say": "B3",
+      "chapter": "Peggy Aldercombe on Salt Spring quartet afternoons"
     },
     {
       "play": "08-haydn-lark-i.mp3",
       "title": "Haydn: 'Lark' Quartet · I"
+    },
+    {
+      "say": "BSeattle",
+      "chapter": "Seattle's Soni Ventorum Wind Quintet"
+    },
+    {
+      "play": "e1-sv-danzi-op67-2-iv.ogg",
+      "title": "Danzi: Wind Quintet in E minor, Op. 67 No. 2 · IV. Allegretto"
     },
     {
       "say": "B4"

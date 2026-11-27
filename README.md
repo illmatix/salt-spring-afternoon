@@ -1,8 +1,9 @@
 # A Salt Spring Afternoon
 
 Two hours of classical radio for a weekday afternoon. There are two hosts, a story behind every piece,
-and the kettle on. It's a tribute to the afternoon radio that drifted over the Gulf Islands from
-Vancouver: Bob Kerr's *Off the Record* and Jurgen Gothe's *DiscDrive*, on CBC Stereo.
+guests who know the music from the inside, and the kettle on. It's a tribute to the afternoon radio
+that drifted over the Gulf Islands from Vancouver: Bob Kerr's *Off the Record* and Jurgen Gothe's
+*DiscDrive*, on CBC Stereo.
 
 **Listen:** <https://saltspring.chadpayne.ca> airs weekdays at 1 p.m. Pacific, or you can play any
 afternoon from the start. There's also a podcast feed at <https://saltspring.chadpayne.ca/feed.xml>.
@@ -22,19 +23,48 @@ This is an independent tribute. It is not affiliated with or endorsed by CBC/Rad
 
 Each afternoon has two hours. In the first, a warm, dry host builds the hour around one major work.
 In the second, a wittier host plays shorter pieces. Each host introduces every piece with the story
-behind it. Every story was then checked by an independent fact-checker. Each afternoon's
-`episodes/*/factcheck.md` gives a verdict and a source for every claim, plus any corrections made.
-Days 2 to 6 also keep the writers' own `sources.md`.
+behind it.
+
+**Guests.** Each afternoon has two or three conversations with guest experts. The guests come from a
+recurring cast of fourteen, listed in `cast.json`: a violist from Lyon, a Brahms scholar from Hamburg, a
+Mallorcan pianist, a youth-orchestra conductor from Mexico City, a Sao Paulo musicologist, a London
+programme-note writer, a Seattle cellist, a retired violinist on Salt Spring Island, and others. They
+are **fictional characters**, voiced by speech synthesis. Their names were checked so they don't match
+real musicians or scholars, and listeners are told so at the top of each hour. What they say about the
+music is fact-checked like everything else on air.
+
+**The Pacific Northwest.** Every afternoon has a regional thread:
+- a guest based in the region;
+- a story, such as John Cage's prepared piano at Seattle's Cornish School, Ernest Bloch at Agate Beach,
+  the CBC Vancouver Orchestra, or the Vancouver Symphony's founding;
+- a recording by Seattle's **Soni Ventorum Wind Quintet**, for many years the resident wind quintet at the
+  University of Washington, from its archive on Wikimedia Commons (CC BY-SA 2.0).
+
+Day 5 also plays Theo Karle, the Washington-raised tenor, on a 1916 Victor record (public domain).
+
+**Fact-checking.** Every script was checked by an independent fact-checker.
+`episodes/*/factcheck.md` gives a verdict and a source for every claim, plus any corrections made, and
+`sources.md` keeps the writers' own sources.
 
 ## How it's made
 
-- **Music:** public-domain recordings from [Musopen](https://musopen.org), via the Internet Archive.
-  `sources/manifest.json` lists every file and its licence. The hosts' voices come from the open
-  [Phonon 31M](https://huggingface.co/gradium/phonon-31m-en) speech model (Apache-2.0), run locally
-  through `omp say`.
-- **`episodes/NN-slug/script.json`:** the host segments and each afternoon's running order.
+- **Music:**
+  - Public-domain recordings from [Musopen](https://musopen.org), via the Internet Archive.
+  - The Soni Ventorum Wind Quintet, from Wikimedia Commons (CC BY-SA 2.0).
+  - One 1916 Victor record, from the Library of Congress National Jukebox.
+
+  `sources/manifest.json` lists every file and its licence.
+- **Voices:** the open [Phonon 31M](https://huggingface.co/gradium/phonon-31m-en) speech model and its
+  [voice catalogue](https://huggingface.co/gradium/phonon-voices) (Apache-2.0), run locally through
+  the `ptts` runtime (`tts.py`). The hosts are Preston and Hugh. Each guest's voice is set in
+  `cast.json`. `config.json` respells the few names the voices mispronounce.
+- **`episodes/NN-slug/script.json`:** each afternoon's running order and its spoken segments. A
+  segment is either one host speaking, or a conversation (`turns`) between a host and a guest.
 - **`build.py`:** synthesizes the voices and levels everything to broadcast loudness: music at
   −20 LUFS, voice at −19 LUFS. It then writes one MP3 per afternoon, with chapters.
+- **`qa.py`:** checks each finished afternoon. It measures loudness and dead air, then transcribes the
+  audio to confirm that listeners hear the disclosure about the guests each hour, and that the guests'
+  names come through clearly.
 - **Editions:**
   - `public` opens with Haydn's "Lark".
   - `home` opens with Antal Doráti's 1958 recording of Respighi's Bergamasca, the record *Off the
@@ -42,8 +72,10 @@ Days 2 to 6 also keep the writers' own `sources.md`.
     private listening in Canada.
 
 ```
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 python3 fetch_sources.py          # download the recordings (about 1.4 GB)
 python3 build.py --edition=public # or: build.py 3 --edition=home
+.venv/bin/python qa.py            # optional checks (also needs: .venv/bin/pip install faster-whisper)
 ```
 
 ## Home radio
@@ -79,6 +111,10 @@ salt-spring-radio status
 ## Licences
 
 - Code: MIT (`LICENSE`).
-- Scripts and finished programmes: CC BY 4.0.
-- Recordings: Public Domain Mark 1.0 / CC0 (Musopen).
-- Speech model: Apache-2.0.
+- Scripts and finished programmes: CC BY 4.0, except the Soni Ventorum recordings inside them, which
+  stay under CC BY-SA 2.0.
+- Recordings:
+  - Musopen: Public Domain Mark 1.0 / CC0.
+  - Soni Ventorum Wind Quintet: CC BY-SA 2.0.
+  - Theo Karle (Victor, 1916): Public Domain Mark 1.0.
+- Speech model and voices: Apache-2.0.

@@ -25,8 +25,10 @@ TIMEZONE = "America/Vancouver"
 START = "13:00"
 SHOW = "A Salt Spring Afternoon"
 SUMMARY = ("Two hours of classical music and stories, every weekday at one in the afternoon, Pacific time. "
-           "Two hosts introduce every piece with the story behind it, in the spirit of the afternoon radio "
-           "that drifted over the Gulf Islands from Vancouver. Public-domain recordings from Musopen.")
+           "Two hosts introduce every piece with the story behind it, with guests who know the music from the inside, "
+           "in the spirit of the afternoon radio that drifted over the Gulf Islands from Vancouver. "
+           "The hosts and guests are speech-synthesis voices, and the guests are fictional characters; everything said "
+           "about the music is checked. Recordings from Musopen (public domain) and Seattle's Soni Ventorum Wind Quintet (CC BY-SA 2.0).")
 
 
 def sha8(path: Path) -> str:
@@ -56,6 +58,18 @@ def zone_offsets(name: str, years: int = 3) -> list[dict]:
         if minutes(t) != offsets[-1]["minutes"]:
             offsets.append({"from": t.strftime("%Y-%m-%dT%H:%M:%SZ"), "minutes": minutes(t)})
     return offsets
+
+
+def render_cast() -> None:
+    """Write the guest list from cast.json into credits.html, between its cast markers."""
+    cast = json.loads((ROOT / "cast.json").read_text())["guests"]
+    items = "".join(f"\n        <li><b>{escape(g['name'])}</b>, {escape(g['role'])}; {escape(g['from'])}"
+                    f"{' (Pacific Northwest)' if g.get('pnw') else ''}. <i>Voice: {escape(g['voice'])}.</i></li>"
+                    for g in sorted(cast.values(), key=lambda g: g["name"].split()[-1]))
+    page = PUBLIC / "credits.html"
+    html = page.read_text()
+    start, end = html.index("<!-- cast:start -->") + len("<!-- cast:start -->"), html.index("<!-- cast:end -->")
+    page.write_text(html[:start] + f"\n      <ul class=\"cast\">{items}\n      </ul>\n      " + html[end:])
 
 
 def main() -> None:
@@ -115,13 +129,14 @@ def main() -> None:
     <image><url>{SITE}/cover.jpg</url><title>{SHOW}</title><link>{SITE}/</link></image>
     <itunes:category text="Music"><itunes:category text="Music Commentary"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
-    <copyright>Scripts CC BY 4.0. Recordings: Musopen, public domain. Voices: Phonon 31M (Apache-2.0).</copyright>
+    <copyright>Scripts and programmes CC BY 4.0. Recordings: Musopen (public domain); Soni Ventorum Wind Quintet (CC BY-SA 2.0). Voices: Phonon 31M (Apache-2.0). Guests are fictional characters.</copyright>
 {chr(10).join(items)}
   </channel>
 </rss>
 """
     (PUBLIC / "feed.xml").write_text(feed)
     (ROOT / "site" / "uploads.json").write_text(json.dumps(uploads, indent=1) + "\n")
+    render_cast()
     total = sum(e["bytes"] for e in episodes) / 1e6
     print(f"catalog: {len(episodes)} afternoons, {total:.0f} MB of audio; feed.xml and chapters/ written")
 

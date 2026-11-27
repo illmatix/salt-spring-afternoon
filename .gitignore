@@ -14,3 +14,8 @@ __pycache__/
 # working copies
 script.draft1.json
 episodes/*/script.home-original.json
+# local environment and listening demos
+.venv/
+auditions/
+episodes/*/script.v1.json
+sources/*.ogg

@@ -31,3 +31,17 @@ B4 | No verified literary programme; the suggestion it was a prelude to Goethe's
 B4 | Opens with two chordal exclamations, then an austere unison string theme; a little march idea returns at a slower tempo | https://www.laphil.com/works/tragic-overture-op-81
 B5 | A nocturne is a "night piece"; the D-flat nocturne of Op. 27 carries markings from dolce to forte and appassionato | https://www.laphil.com/works/nocturne-op-27-no-2
 B5 | In September 1835 Chopin played the D-flat nocturne in Leipzig; Mendelssohn wrote to his sister Fanny that he had learned a considerable part of it by ear | https://www.laphil.com/works/nocturne-op-27-no-2
+
+## Version 2 additions
+
+A2 | The Oregon Symphony traces itself to the Portland Symphony Society; the Portland Symphony played its first concert on 30 October 1896, a 33-member orchestra conducted by W. H. Kinross at the Marquam Grand Opera House | https://www.orsymphony.org/history
+A2 | In 1911 the Portland Symphony became a permanent institution; five rotating conductors were chosen from the musicians' ranks | https://www.orsymphony.org/history
+A2H | The Eroica calls for three horns (unusual for the time); the scherzo has an interlude for hunting horns | https://www.bso.org/works/beethoven-the-nine-symphonies
+A2H | Natural horns have no valves and produce only natural harmonics, selected by the lips | https://www.yamaha.com/en/musical_instrument_guide/horn/structure/
+A2H | Hand-stopping (the right hand in the bell) lets natural-horn players change pitch; it also alters the tone (muffled or keener timbre) | https://www.yamaha.com/en/musical_instrument_guide/horn/play/play002.html
+BF | Emanuel Schikaneder wrote the libretto of The Magic Flute, drawing on collections of stories and fairy tales popular in Germany and Austria; it is a singspiel, a German-language form | https://www.laphil.com/works/overture-the-magic-flute
+BF | Tamino travels with his companion Papageno; the overture opens with a tonic triad statement, then an Allegro with fugal treatment of a single theme | https://www.laphil.com/works/overture-the-magic-flute
+BW | Octet in E-flat, Op. 103, for two oboes, two clarinets, two horns and two bassoons; composed presumably before November 1792 in Bonn, revised about a year later perhaps in Vienna under Haydn; first edition published posthumously by Artaria in Vienna in autumn 1830 | https://www.lvbeethoven.org/opus103/
+BW | Opus number 103 was listed in 1819 as the last missing opus number; the work was published only after Beethoven's death (the high number reflects late publication) | https://www.lvbeethoven.org/opus103/
+BW | Recording: Octet, 4. Presto, 3 min 38 s, Soni Ventorum Wind Quintet members assisted by other players, Meany Theatre, 30 May 1981; CC BY-SA 2.0 (EFF Open Audio License); category "Audio files of classical music by the Soni Ventorum Wind Quintet" | https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_Octet_-_4._Presto.ogg
+BW | Soni Ventorum became the University of Washington's resident wind quintet in 1968 (Seattle, hometown of founder-member Felix Skowronek) and remained so for about thirty years; no founding year or Seattle founding is claimed | https://soniventorum.com/soniventorum_history.html

@@ -1064,5 +1064,93 @@
    "artist": "Paul Pitman",
    "album_artist": "Paul Pitman"
   }
+ },
+ "e1-sv-danzi-op67-2-iv.ogg": {
+  "secs": 184,
+  "I": -20.2,
+  "LRA": 7.7,
+  "TP": -2.9,
+  "tags": {
+   "title": "Franz Danzi - Wind Quintet Op. 67 No. 2 in E minor - 4. Allegretto",
+   "artist": "Soni Ventorum Wind Quintet",
+   "comment": "https://commons.wikimedia.org/wiki/File:Franz_Danzi_-_Wind_Quintet_Op._67_No._2_in_E_minor_-_4._Allegretto.ogg"
+  }
+ },
+ "e2-sv-gounod-petite-symphonie-ii.ogg": {
+  "secs": 314,
+  "I": -19.2,
+  "LRA": 8.8,
+  "TP": -2.1,
+  "tags": {
+   "title": "Charles Gounod - Petite Symphony, Opus 216, Movement II",
+   "artist": "Soni Ventorum Wind Quintet",
+   "comment": "https://commons.wikimedia.org/wiki/File:Charles_Gounod_-_Petite_Symphony,_Opus_216,_Movement_II.ogg"
+  }
+ },
+ "e3-sv-beethoven-octet-iv.ogg": {
+  "secs": 218,
+  "I": -20.6,
+  "LRA": 9.0,
+  "TP": -2.0,
+  "tags": {
+   "title": "Ludwig van Beethoven - Octet - 4. Presto",
+   "artist": "Soni Ventorum Wind Quintet",
+   "comment": "https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_Octet_-_4._Presto.ogg"
+  }
+ },
+ "e4-sv-mozart-oboe-quartet-ii.ogg": {
+  "secs": 184,
+  "I": -28.1,
+  "LRA": 10.6,
+  "TP": -11.8,
+  "tags": {
+   "title": "Wolfgang Amadeus Mozart - Oboe Quartet - 2. Adagio",
+   "artist": "Soni Ventorum Wind Quintet",
+   "comment": "https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_Mozart_-_Oboe_Quartet_-_2._Adagio.ogg"
+  }
+ },
+ "e4-sv-taffanel-quintet-ii.ogg": {
+  "secs": 381,
+  "I": -24.2,
+  "LRA": 8.2,
+  "TP": -8.4,
+  "tags": {
+   "title": "Claude Paul Taffanel - Wind Quintet in G minor - 2. Andante",
+   "artist": "Soni Ventorum Wind Quintet",
+   "comment": "https://commons.wikimedia.org/wiki/File:Claude_Paul_Taffanel_-_Wind_Quintet_in_G_minor_-_2._Andante.ogg"
+  }
+ },
+ "e5-sv-reicha-op91-6-ii.ogg": {
+  "secs": 485,
+  "I": -19.9,
+  "LRA": 10.1,
+  "TP": -3.2,
+  "tags": {
+   "title": "Anton Reicha - Wind Quintet Op. 91 No. 6 in C minor - 2. Larghetto",
+   "artist": "Soni Ventorum Wind Quintet",
+   "comment": "https://commons.wikimedia.org/wiki/File:Anton_Reicha_-_Wind_Quintet_Op._91_No._6_in_C_minor_-_2._Larghetto.ogg"
+  }
+ },
+ "e6-sv-mozart-k375-iii.ogg": {
+  "secs": 406,
+  "I": -17.5,
+  "LRA": 10.1,
+  "TP": -2.3,
+  "tags": {
+   "title": "Wolfgang Amadeus Mozart - Serenade K.375 - 3. Adagio",
+   "artist": "Soni Ventorum Wind Quintet",
+   "comment": "https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_Mozart_-_Serenade_K.375_-_3._Adagio.ogg"
+  }
+ },
+ "e5-karle-siciliana-1916.mp3": {
+  "secs": 138.7,
+  "I": -16.4,
+  "LRA": 14.0,
+  "TP": -0.1,
+  "tags": {
+   "title": "Mascagni: Cavalleria rusticana, Siciliana (sung in English)",
+   "artist": "Theo Karle, tenor",
+   "comment": "Victor, recorded 14 December 1916; Library of Congress National Jukebox via https://archive.org/details/loc-jukebox-16910-siciliana"
+  }
  }
 }

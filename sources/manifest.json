@@ -478,5 +478,53 @@
   "file": "Nocturne Op. 32 no. 1 in B major.mp3",
   "url": "https://archive.org/download/musopen-chopin/Nocturne%20Op.%2032%20no.%201%20in%20B%20major.mp3",
   "license": "CC0 1.0 (Musopen)"
+ },
+ "e1-sv-danzi-op67-2-iv.ogg": {
+  "item": "https://commons.wikimedia.org/wiki/File:Franz_Danzi_-_Wind_Quintet_Op._67_No._2_in_E_minor_-_4._Allegretto.ogg",
+  "file": "Franz Danzi - Wind Quintet Op. 67 No. 2 in E minor - 4. Allegretto.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Franz_Danzi_-_Wind_Quintet_Op._67_No._2_in_E_minor_-_4._Allegretto.ogg",
+  "license": "CC BY-SA 2.0"
+ },
+ "e2-sv-gounod-petite-symphonie-ii.ogg": {
+  "item": "https://commons.wikimedia.org/wiki/File:Charles_Gounod_-_Petite_Symphony,_Opus_216,_Movement_II.ogg",
+  "file": "Charles Gounod - Petite Symphony, Opus 216, Movement II.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Charles_Gounod_-_Petite_Symphony%2C_Opus_216%2C_Movement_II.ogg",
+  "license": "CC BY-SA 2.0"
+ },
+ "e3-sv-beethoven-octet-iv.ogg": {
+  "item": "https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_Octet_-_4._Presto.ogg",
+  "file": "Ludwig van Beethoven - Octet - 4. Presto.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Ludwig_van_Beethoven_-_Octet_-_4._Presto.ogg",
+  "license": "CC BY-SA 2.0"
+ },
+ "e4-sv-mozart-oboe-quartet-ii.ogg": {
+  "item": "https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_Mozart_-_Oboe_Quartet_-_2._Adagio.ogg",
+  "file": "Wolfgang Amadeus Mozart - Oboe Quartet - 2. Adagio.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Wolfgang_Amadeus_Mozart_-_Oboe_Quartet_-_2._Adagio.ogg",
+  "license": "CC BY-SA 2.0"
+ },
+ "e4-sv-taffanel-quintet-ii.ogg": {
+  "item": "https://commons.wikimedia.org/wiki/File:Claude_Paul_Taffanel_-_Wind_Quintet_in_G_minor_-_2._Andante.ogg",
+  "file": "Claude Paul Taffanel - Wind Quintet in G minor - 2. Andante.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Claude_Paul_Taffanel_-_Wind_Quintet_in_G_minor_-_2._Andante.ogg",
+  "license": "CC BY-SA 2.0"
+ },
+ "e5-sv-reicha-op91-6-ii.ogg": {
+  "item": "https://commons.wikimedia.org/wiki/File:Anton_Reicha_-_Wind_Quintet_Op._91_No._6_in_C_minor_-_2._Larghetto.ogg",
+  "file": "Anton Reicha - Wind Quintet Op. 91 No. 6 in C minor - 2. Larghetto.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Anton_Reicha_-_Wind_Quintet_Op._91_No._6_in_C_minor_-_2._Larghetto.ogg",
+  "license": "CC BY-SA 2.0"
+ },
+ "e6-sv-mozart-k375-iii.ogg": {
+  "item": "https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_Mozart_-_Serenade_K.375_-_3._Adagio.ogg",
+  "file": "Wolfgang Amadeus Mozart - Serenade K.375 - 3. Adagio.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Wolfgang_Amadeus_Mozart_-_Serenade_K.375_-_3._Adagio.ogg",
+  "license": "CC BY-SA 2.0"
+ },
+ "e5-karle-siciliana-1916.mp3": {
+  "item": "loc-jukebox-16910-siciliana",
+  "file": "jukebox-16910_siciliana.mp3",
+  "url": "https://archive.org/download/loc-jukebox-16910-siciliana/jukebox-16910_siciliana.mp3",
+  "license": "Public Domain Mark 1.0 (recorded 1916; public domain in the US and Canada). English translation by an unidentified translator."
  }
 }

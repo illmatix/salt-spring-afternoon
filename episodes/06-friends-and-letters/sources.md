@@ -38,6 +38,30 @@ B4 | Op. 64 No. 1 is commonly known as the "Minute" Waltz | The title is as supp
 B5 | Chopin's Nocturnes Op. 32 are dedicated to Baroness de Billing | https://www.chopin-hamburg.de/chopin/werkverzeichnis
 B5 | Op. 32 No. 1 in B major closes with a recitative-like passage (the National Edition commentary discusses the recitative minims; the hosted-search summary identifies it as an Adagio recitative closing the piece). The "postscript" image is the host's own fancy and is labelled as such | https://www.chopin-nationaledition.com/wp-content/uploads/2017/05/nocturnes_commentaries.pdf
 
+V2 additions (A0 to B6). Guests' personal colour (what they love, what they listen for) is not a historical claim; every claim below is sourced.
+
+A1 | Jakob's and the host's retained claims (six sons, guidance, labour, Dissonance last of six, February 1785 hearing with Leopold present, Haydn's verdict, entries cello then viola then second violin then first violin, slow introduction then Allegro) | same sources as the A1 lines above
+B1 | Lark finale: quick notes run continuously (Jakob's listening tip); minuet and finale as above | https://users.sussex.ac.uk/~cjd/WebProgNotes/pdfs/HaydnOp64no5Lark.pdf
+
+A2 | Katrin's and the host's retained claims (two-piano arrangement, February 1884 reply, woods and forests, little forest shrine, could not say which movement she loved most, motto is an interpretation, material returns, cellos open the third movement, every movement ends quietly) | same sources as the A2 lines above
+
+A3 | Ernest Bloch lived at Agate Beach, near Newport, Oregon, from 1941 until his death in 1959; he and his wife Marguerite bought the property in 1941 | https://www.oregonencyclopedia.org/articles/bloch_ernest_1880_1959_/ and https://www.oregonencyclopedia.org/articles/ernest_bloch_house/
+A3 | The house overlooks Agate Beach and the Pacific; Bloch made his studio upstairs in a smaller building (originally a carriage house or garage) beside it; a 300-foot trail led from behind the house to the beach | https://www.oregonencyclopedia.org/articles/ernest_bloch_house/
+A3 | Bloch was well known for his photography and photographed Oregon | https://www.oregonencyclopedia.org/articles/bloch_ernest_1880_1959_/
+A3 | "No claim about his music": the encyclopedia says the bond with Oregon is difficult to pinpoint in his scores, so the script says we cannot identify a particular wave or tree in the music | https://www.oregonencyclopedia.org/articles/bloch_ernest_1880_1959_/
+
+B0 | Mozart to his father, Vienna, 3 November 1781: he spent his name day at Baroness Waldstaedten's in Leopoldstadt; at eleven in the evening he was given a night music for 2 clarinets, 2 horns and 2 bassoons, of his own composition (editorial note: Serenade in E-flat, K. 375) | https://dme.mozarteum.at/DME/objs/raradocs/transcr/pdf_eng/0638_WAM_LM_1781.pdf
+B0 | Same letter: the six players "make a very fine wind sound together, especially the first clarinettist and the 2 hunting horn players"; they took up position in the middle of the courtyard; Mozart was about to undress when he was "surprised in the most pleasant way in the world with the first Eb chord" (Mozarteum translation; spoken without quotation marks) | https://dme.mozarteum.at/DME/objs/raradocs/transcr/pdf_eng/0638_WAM_LM_1781.pdf
+B0 | Serenade K. 375 on this recording is played by eight winds (2 oboes: Laila Storch, Ove Hanson; 2 clarinets: William McColl, Julie Oster; 2 horns: Christopher Leuba, David Cottrell; 2 bassoons: Arthur Grossman, Terry Ewell), members of the Soni Ventorum Wind Quintet plus other performers; performed 19 May 1978, Meany Theatre; file length 6 min 46 s; licence CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_Mozart_-_Serenade_K.375_-_3._Adagio.ogg
+B0 | The archive lists the work as Serenade in E-flat for 2 oboes, 2 clarinets, 2 horns and 2 bassoons, K. 375, with guests assisting | https://soniventorum.com/soniventorum_archives.html
+B0 | The Soni Ventorum Wind Quintet became the University of Washington School of Music's resident quintet in 1968 and remained so for about thirty years ("for many years"); no founding year or founding city is stated on air | https://soniventorum.com/soniventorum_history.html
+B0 | Credit wording as agreed with the main agent after separate verification: "the Soni Ventorum Wind Quintet, for many years the resident wind quintet at the University of Washington in Seattle" | https://soniventorum.com/soniventorum_history.html and https://en.wikipedia.org/wiki/Soni_Ventorum_Wind_Quintet
+B0 | The Marriage of Figaro is the first of Mozart's three operas with Lorenzo Da Ponte; the overture quotes no opera themes and opens with busy whispering before the full orchestra | https://www.laphil.com/works/overture-to-the-marriage-of-figaro
+
+Notes (V2)
+- The Mozart letter translation quoted by sentiment only is the Mozarteum's (Digital Mozart Edition) English transcription; the hosted search summary used a different paraphrase and was not relied on.
+- The recording is a live 1978 concert performance with guest players; the script says it uses eight players, not the six of the letter, and does not claim it reproduces the courtyard performance.
+
 Notes
 - Performer credits (Musopen String Quartet, Czech National Symphony Orchestra, Paul Pitman, Musopen's Chopin collection) are as given in the assignment. No Chopin pianist is named.
 - The Morgan Library page for the dedication was blocked (HTTP 403); the dedication text was taken from Landon's Collected Correspondence of Haydn instead.

@@ -1,15 +1,23 @@
 {
   "show": "A Salt Spring Afternoon",
+  "engine": { "model": "hf://gradium/phonon-31m-en", "quant": "q8", "seed": 7 },
+  "pronounce": {
+    "Qiao": "Chow",
+    "Tomas": "Toh-mahs",
+    "Funmilayo": "Foon-mee-lah-yo",
+    "Adesowokan-Ellwood": "Ah-day-so-woh-kahn Ellwood",
+    "programme-note": "programme note"
+  },
   "hosts": {
     "A": {
-      "voice": "preston",
-      "speed": 0.84,
-      "style": "first hour, in the spirit of Off the Record (Bob Kerr, CBC Stereo, Vancouver): warm, erudite, a little dry; opens 'Good afternoon, friends.' and closes 'A fond good afternoon.'"
+      "voice": "Preston",
+      "pace": 0.0,
+      "style": "first hour, in the spirit of Off the Record (Bob Kerr, CBC Stereo, Vancouver): warm, erudite, a little dry, and audibly delighted by the music; opens 'Good afternoon, friends.' and closes 'A fond good afternoon.'"
     },
     "B": {
-      "voice": "hugh",
-      "speed": 0.88,
-      "style": "second hour, in the spirit of DiscDrive (Jurgen Gothe): witty, eclectic, food, drink and cats; closes with a warm 'Good afternoon.'"
+      "voice": "Hugh",
+      "pace": 0.0,
+      "style": "second hour, in the spirit of DiscDrive (Jurgen Gothe): witty, eclectic, quick on his feet; food, drink and cats; closes with a warm 'Good afternoon.'"
     }
   },
   "editions": {
