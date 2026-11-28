@@ -526,5 +526,29 @@
   "file": "jukebox-16910_siciliana.mp3",
   "url": "https://archive.org/download/loc-jukebox-16910-siciliana/jukebox-16910_siciliana.mp3",
   "license": "Public Domain Mark 1.0 (recorded 1916; public domain in the US and Canada). English translation by an unidentified translator."
+ },
+ "e2-cherniavsky-spring-song-1918.flac": {
+  "item": "https://archive.org/details/edison-80429_01_6130",
+  "file": "e2-cherniavsky-spring-song-1918.mp3",
+  "url": "https://archive.org/download/edison-80429_01_6130/cusb_ed_80429_01_6130_0c.mp3",
+  "license": "Public domain (published 1918 to 1920). The Cherniavsky Trio: Leo (violin), Jan (piano) and Mischel (cello) Cherniavsky. Edison Diamond Disc, recorded 1918 (public domain in Canada and the US). Arranger of the trio version not identified. Restored for broadcast: mono, clicks removed, band-limited to 70 Hz to 6.5 kHz, light hiss reduction, levelled."
+ },
+ "e3-cherniavsky-anitra-brook-1918.flac": {
+  "item": "https://archive.org/details/edison-80429_01_6128",
+  "file": "e3-cherniavsky-anitra-brook-1918.mp3",
+  "url": "https://archive.org/download/edison-80429_01_6128/cusb_ed_80429_01_6128_0a.mp3",
+  "license": "Public domain (published 1918 to 1920). The Cherniavsky Trio: Leo (violin), Jan (piano) and Mischel (cello) Cherniavsky. Edison Diamond Disc, recorded 1918 (public domain in Canada and the US). Arranger of the trio version not identified. Restored for broadcast: mono, clicks removed, band-limited to 70 Hz to 6.5 kHz, light hiss reduction, levelled."
+ },
+ "e4-cherniavsky-barcarolle-1918.flac": {
+  "item": "https://archive.org/details/78_barcarolle-the-tales-of-hoffman_leo-jan-and-mischel-cherniavsky-offenbach_gbia0191882b",
+  "file": "e4-cherniavsky-barcarolle-1918.mp3",
+  "url": "https://archive.org/download/78_barcarolle-the-tales-of-hoffman_leo-jan-and-mischel-cherniavsky-offenbach_gbia0191882b/Barcarolle%20-%20The%20Tales%20%20-%20Leo%2C%20Jan%20and%20Mischel%20CHERNIAVSKY.mp3",
+  "license": "Public domain (published 1918 to 1920). The Cherniavsky Trio: Leo (violin), Jan (piano) and Mischel (cello) Cherniavsky. Edison Diamond Disc, recorded 1918 (public domain in Canada and the US). Arranger of the trio version not identified. Restored for broadcast: mono, clicks removed, band-limited to 70 Hz to 6.5 kHz, light hiss reduction, levelled."
+ },
+ "e6-cherniavsky-thome-andante-1918.flac": {
+  "item": "https://archive.org/details/78_andante-religioso_leo-cherniavsky-jan-cherniavsky-mischel-cherniavsky-francis-thome_gbia0191882a",
+  "file": "e6-cherniavsky-thome-andante-1918.mp3",
+  "url": "https://archive.org/download/78_andante-religioso_leo-cherniavsky-jan-cherniavsky-mischel-cherniavsky-francis-thome_gbia0191882a/Andante%20Religioso%20-%20Leo%20CHERNIAVSKY%20-%20Jan%20CHERNIAVSKY.mp3",
+  "license": "Public domain (published 1918 to 1920). The Cherniavsky Trio: Leo (violin), Jan (piano) and Mischel (cello) Cherniavsky. Edison Diamond Disc, recorded 1918 (public domain in Canada and the US). Arranger of the trio version not identified. Restored for broadcast: mono, clicks removed, band-limited to 70 Hz to 6.5 kHz, light hiss reduction, levelled."
  }
 }

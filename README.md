@@ -40,7 +40,12 @@ music is fact-checked like everything else on air.
 - a recording by Seattle's **Soni Ventorum Wind Quintet**, for many years the resident wind quintet at the
   University of Washington, from its archive on Wikimedia Commons (CC BY-SA 2.0).
 
-Day 5 also plays Theo Karle, the Washington-raised tenor, on a 1916 Victor record (public domain).
+Two archive threads run alongside it:
+- **Days 2, 3, 4 and 6** each play a 1918 Edison record by the **Cherniavsky Trio**: the brothers Leo,
+  Jan and Mischel Cherniavsky, whose pianist Jan made his home in Vancouver.
+- **Day 5** plays Theo Karle, the Washington-raised tenor, on a 1916 Victor record.
+
+Both are public domain. `restore.py` cleans the acoustic-era records for broadcast.
 
 **Fact-checking.** Every script was checked by an independent fact-checker.
 `episodes/*/factcheck.md` gives a verdict and a source for every claim, plus any corrections made, and
@@ -104,6 +109,9 @@ salt-spring-radio status
   joins the programme at the right moment. British Columbia stopped changing its clocks in November
   2026, and many browsers' time-zone data predate that. So `generate.py` writes Vancouver's UTC offsets
   into the catalogue from current tz data, and the page does plain UTC arithmetic.
+- **Photographs:** the home page shows the south end of Salt Spring Island, around Fulford Harbour and Beaver
+  Point Road. The photos come from Wikimedia Commons: Michal Klajban (CC BY-SA 4.0) and Flata (CC0). `site/make_photos.py`
+  fetches, crops and sizes them, and records the credits in `site/public/img/credits.json`.
 - **Publishing:** `site/deploy.py` regenerates the catalogue, the podcast feed and the chapter files,
   uploads any new audio, deploys, and then checks the live site. `site/serve_local.py` serves the
   site locally for testing.
@@ -117,4 +125,6 @@ salt-spring-radio status
   - Musopen: Public Domain Mark 1.0 / CC0.
   - Soni Ventorum Wind Quintet: CC BY-SA 2.0.
   - Theo Karle (Victor, 1916): Public Domain Mark 1.0.
+  - The Cherniavsky Trio (Edison, 1918): public domain; arranger of the trio versions not identified.
+- Site photographs (`site/public/img`): CC BY-SA 4.0 (Michal Klajban, cropped and resized) and CC0 (Flata).
 - Speech model and voices: Apache-2.0.

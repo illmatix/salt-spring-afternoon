@@ -88,3 +88,17 @@ Python `json.load` succeeds. All 13 segment ids (A0–A4, B0–B6 and B2W) each 
 [sv-history]: https://soniventorum.com/soniventorum_history.html
 [uw-mccoll]: https://music.washington.edu/news/2024/01/18/passages-william-mccoll-longtime-former-school-music-clarinet-professor
 [uw-storch]: https://music.washington.edu/news/2021/03/08/professor-emerita-laila-storch-turns-100
+
+## Cherniavsky Trio additions
+
+Checked 2026-11-27 against independent sources. Segments: CHR (second one, before the Barcarolle), B4 and the final close (B6). No edits were needed.
+
+| Segment | Claim | Verdict | Source |
+|---|---|---|---|
+| CHR | Barcarolle comes from the Venice act of The Tales of Hoffmann | TRUE (Act 3 opens with the barcarolle; the 1881 premiere omitted that act, which the script does not claim) | https://en.wikipedia.org/wiki/The_Tales_of_Hoffmann |
+| CHR | A version for piano trio; Leo violin, Jan piano, Mischel cello | TRUE (Edison 80428, matrix 6129, "arranged") | https://adp.library.ucsb.edu/index.php/matrix/refer/2000153275 |
+| CHR | After the trio disbanded, Leo performed and broadcast in Australia | TRUE (disbanded 1934; Leo then went to Australia, later South Africa) | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc |
+| CHR, B4 | Edison record made in 1918 | TRUE (March 1918) | https://adp.library.ucsb.edu/index.php/matrix/refer/2000153275 |
+| B6 | Thanks to the Cherniavsky Trio | Not a historical claim | https://adp.library.ucsb.edu/index.php/mastertalent/detail/100768/Cherniavsky_Trio |
+
+Edits: none. "Music travelled with this family" is interpretation, not a checkable claim.

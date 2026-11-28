@@ -1,12 +1,18 @@
 {
   "show": "A Salt Spring Afternoon",
-  "engine": { "model": "hf://gradium/phonon-31m-en", "quant": "q8", "seed": 7 },
+  "engine": {
+    "model": "hf://gradium/phonon-31m-en",
+    "quant": "q8",
+    "seed": 7
+  },
   "pronounce": {
     "Qiao": "Chow",
     "Tomas": "Toh-mahs",
     "Funmilayo": "Foon-mee-lah-yo",
     "Adesowokan-Ellwood": "Ah-day-so-woh-kahn Ellwood",
-    "programme-note": "programme note"
+    "programme-note": "programme note",
+    "Jan": "Yahn",
+    "Thome": "Toh-may"
   },
   "hosts": {
     "A": {

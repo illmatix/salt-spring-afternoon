@@ -67,3 +67,13 @@ Notes
 - The Morgan Library page for the dedication was blocked (HTTP 403); the dedication text was taken from Landon's Collected Correspondence of Haydn instead.
 - The nocturne recitative claim rests on the National Edition commentary plus a search summary, so the script presents it as a listening observation, not as a story.
 - No digits, abbreviations or day-1 anecdotes are used in the spoken text.
+
+## Cherniavsky archival addition
+
+CHR | The Cherniavsky Trio were brothers Leo, Jan and Mischel, who played together from childhood in 1901 until disbanding in 1934; the script does not imply uninterrupted lifelong touring | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc
+CHR | They briefly revived the trio in 1958 for a South African tour | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc
+CHR | Francis Thome was a French composer | https://en.wikipedia.org/wiki/Francis_Thom%C3%A9
+CHR | Thome's Andante religioso, Op. 70, was originally for violin and piano | https://imslp.org/wiki/Andante_religioso,_Op.70_(Thom%C3%A9,_Francis)
+CHR | The trio recorded Andante religioso on violin, cello and piano for Edison in March 1918, matrix 6127, issued as Edison 80428; no arranger is identified on air; the matrix text was opened through a text mirror after the direct page returned a JavaScript challenge | https://adp.library.ucsb.edu/index.php/matrix/detail/2000153273/6127-Andante_religioso ; https://r.jina.ai/https://adp.library.ucsb.edu/index.php/matrix/detail/2000153273/6127-Andante_religioso
+CHR | The trio's instruments (violin, piano, cello) per the Edison matrix and the Canadian Encyclopedia article | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc
+CHR | The 1918 Edison coupling of Andante religioso is on Edison 80428 alongside the Barcarolle; no arranger is named in any opened source | https://adp.library.ucsb.edu/index.php/matrix/detail/2000153273/6127-Andante_religioso

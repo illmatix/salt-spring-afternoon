@@ -1,140 +1,311 @@
 {
-  "number": 3,
-  "title": "Heroes",
-  "description": "Beethoven's heroes meet Portland's orchestral pioneers, Mozart's theatrical collaborators and a horn player's view of the Eroica. Three guest conversations and a Seattle wind recording bring a Pacific Northwest thread to an afternoon of courage, comedy and quieter reflection.",
-  "segments": [
+ "number": 3,
+ "title": "Heroes",
+ "description": "Beethoven's heroes meet Portland's orchestral pioneers, Mozart's theatrical collaborators and a horn player's view of the Eroica. Three guest conversations and a Seattle wind recording bring a Pacific Northwest thread to an afternoon of courage, comedy and quieter reflection. Plus a 1918 Edison record by the Cherniavsky Trio.",
+ "segments": [
+  {
+   "id": "A0",
+   "host": "A",
+   "text": "Good afternoon, friends. Welcome to A Salt Spring Afternoon. Our guests are characters written for the programme, voiced, like your hosts, by speech synthesis, and everything they tell you about the music has been checked. Now, heroes. Do you trust them? I like mine with a few doubts and preferably no horse in the kitchen. This afternoon we'll meet some splendid musical candidates, and ask what happens when the pedestal starts to wobble. We've company from Portland, Vienna and London, with things to listen for rather than an examination afterwards. There is Beethoven on a grand scale, Mozart at the theatre, and a lively wind recording from Seattle. There will be quiet music too. Nobody should have to be heroic for the whole afternoon. Settle in. Our first adventure begins behind a theatre curtain."
+  },
+  {
+   "id": "A1",
+   "host": "A",
+   "text": "Beethoven wrote music for Goethe's play Egmont, completing it in eighteen ten. The play takes its name from a real sixteenth-century nobleman, but this is drama, not a history lesson. In Goethe's telling, Egmont opposes Spanish rule in the Netherlands. He is imprisoned and condemned to death. Not a promising start to a victory parade, is it? Yet the overture moves from a dark, deliberate opening to a conclusion that seems to throw every window open. Beethoven brings back that victorious music at the end of the play. The man can be defeated without the cause being defeated with him. That's how I hear it, anyway. Listen for the change of outlook, not simply the increase in volume. I want to feel that the light has cost something. Don't hurry the shadows away, Beethoven. We need those. The Czech National Symphony Orchestra plays his Egmont Overture."
+  },
+  {
+   "id": "A2",
+   "turns": [
     {
-      "id": "A0",
-      "host": "A",
-      "text": "Good afternoon, friends. Welcome to A Salt Spring Afternoon. Our guests are characters written for the programme, voiced, like your hosts, by speech synthesis, and everything they tell you about the music has been checked. Now, heroes. Do you trust them? I like mine with a few doubts and preferably no horse in the kitchen. This afternoon we'll meet some splendid musical candidates, and ask what happens when the pedestal starts to wobble. We've company from Portland, Vienna and London, with things to listen for rather than an examination afterwards. There is Beethoven on a grand scale, Mozart at the theatre, and a lively wind recording from Seattle. There will be quiet music too. Nobody should have to be heroic for the whole afternoon. Settle in. Our first adventure begins behind a theatre curtain."
+     "who": "A",
+     "text": "Beethoven's Egmont Overture, with the Czech National Symphony Orchestra. Now the Eroica, and a welcome to Kwame Agyenim-Danquah, conductor and teacher in Portland, Oregon. Kwame, before we tackle Beethoven's hero, who gets your local vote?"
     },
     {
-      "id": "A1",
-      "host": "A",
-      "text": "Beethoven wrote music for Goethe's play Egmont, completing it in eighteen ten. The play takes its name from a real sixteenth-century nobleman, but this is drama, not a history lesson. In Goethe's telling, Egmont opposes Spanish rule in the Netherlands. He is imprisoned and condemned to death. Not a promising start to a victory parade, is it? Yet the overture moves from a dark, deliberate opening to a conclusion that seems to throw every window open. Beethoven brings back that victorious music at the end of the play. The man can be defeated without the cause being defeated with him. That's how I hear it, anyway. Listen for the change of outlook, not simply the increase in volume. I want to feel that the light has cost something. Don't hurry the shadows away, Beethoven. We need those. The Czech National Symphony Orchestra plays his Egmont Overture."
+     "who": "kwame-agyenim",
+     "text": "The people who get an orchestra started! The Oregon Symphony traces its beginnings to the Portland Symphony's first concert in eighteen ninety-six. Thirty-three musicians played at the Marquam Grand Opera House on October the thirtieth. I like to think about the human scale of that beginning."
     },
     {
-      "id": "A2",
-      "turns": [
-        {"who": "A", "text": "Beethoven's Egmont Overture, with the Czech National Symphony Orchestra. Now the Eroica, and a welcome to Kwame Agyenim-Danquah, conductor and teacher in Portland, Oregon. Kwame, before we tackle Beethoven's hero, who gets your local vote?"},
-        {"who": "kwame-agyenim", "text": "The people who get an orchestra started! The Oregon Symphony traces its beginnings to the Portland Symphony's first concert in eighteen ninety-six. Thirty-three musicians played at the Marquam Grand Opera House on October the thirtieth. I like to think about the human scale of that beginning."},
-        {"who": "A", "text": "Thirty-three people, rather than one enormous personality. A useful antidote to our theme. Was the conductor already the solitary figure at the top?"},
-        {"who": "kwame-agyenim", "text": "Not in the arrangement adopted when Portland's orchestra became a permanent institution in nineteen eleven. Five conductors rotated, chosen from the musicians themselves. That detail delights me, because making music together means listening as well as leading."},
-        {"who": "A", "text": "Five conductors! I'll resist the obvious joke about agreeing on a tempo. Beethoven initially associated the Eroica with Napoleon Bonaparte. His pupil Ferdinand Ries later recalled Beethoven's anger when Napoleon declared himself emperor. How tidy should we make that story?"},
-        {"who": "kwame-agyenim", "text": "Not too tidy. Ries gave a later recollection, not a recording of the conversation. A surviving copyist's score really does have the Bonaparte wording scratched out, leaving a hole. But Beethoven later added words saying it was written for Bonaparte, and still used that name in a letter."},
-        {"who": "A", "text": "So we can retire the neat little fable, without retiring the symphony. What should a listener carry into that enormous first movement?"},
-        {"who": "kwame-agyenim", "text": "Hear the two opening chords as a beginning, not the whole personality of the music. Then follow the main idea as it moves on, rather than waiting for another explosion. When the funeral march follows, let its steady tread register before you try to explain it. For me, the contrast makes the strength feel human."},
-        {"who": "A", "text": "Thank you, Kwame. That's a useful invitation, not a map with every tree numbered. Before we hear all four movements, another player has a particular sound to put in our ears."}
-      ]
+     "who": "A",
+     "text": "Thirty-three people, rather than one enormous personality. A useful antidote to our theme. Was the conductor already the solitary figure at the top?"
     },
     {
-      "id": "A2H",
-      "turns": [
-        {"who": "A", "text": "Florian Aichstetter, horn player from Vienna, welcome. Florian, I'm offering you an entire symphony, and I suspect you've already reserved a seat in its third movement."},
-        {"who": "florian-aichstetter", "text": "Yes, in the scherzo's middle section, the trio. Beethoven brings three horns into the foreground there. Listen for that broad, hunting-call sound against the restless music around it. It's one of those moments when I want the radio just a little closer."},
-        {"who": "A", "text": "Three horns together, not a lonely hero on a summit. And the natural horn, the instrument of Beethoven's time, didn't have valves. Does that mean a player simply blew harder and hoped?"},
-        {"who": "florian-aichstetter", "text": "Hope is not a technique, although I have occasionally tried it. Without valves, the basic notes come from the instrument's natural harmonics, selected with the lips. Players could also change pitches by adjusting the right hand inside the bell. That's called hand-stopping."},
-        {"who": "A", "text": "So the hand isn't just there to keep it warm. Does it change the sound as well as the note?"},
-        {"who": "florian-aichstetter", "text": "It does, and that's part of the instrument's character. Changing the hand position can change the tone colour as well as the pitch. But don't turn this recording into an instrument-identification test. Just listen for the three horn parts sounding as a little group within the orchestra."},
-        {"who": "A", "text": "A smaller conversation suddenly visible inside the big one. Can we enjoy that without counting every entrance?"},
-        {"who": "florian-aichstetter", "text": "Please do! Notice when the sound opens out into those calls, then notice the scherzo's quick energy returning. The contrast is the pleasure. I love the sense that a different landscape has appeared, without our having to leave the symphony."},
-        {"who": "A", "text": "Thank you, Florian. We've our ears ready, and I promise not to interrupt between movements. Two chords, a funeral march, a scherzo with those horns, and a finale built with variations. The Czech National Symphony Orchestra, in Beethoven's Symphony Number Three, the Eroica."}
-      ]
+     "who": "kwame-agyenim",
+     "text": "Not in the arrangement adopted when Portland's orchestra became a permanent institution in nineteen eleven. Five conductors rotated, chosen from the musicians themselves. That detail delights me, because making music together means listening as well as leading."
     },
     {
-      "id": "A3",
-      "host": "A",
-      "text": "The Eroica Symphony by Beethoven, played by the Czech National Symphony Orchestra. Well! I'd rather not put another monument beside that one. Let's find a smaller room. Bach published the music we call the Goldberg Variations in seventeen forty-one, for a harpsichord with two keyboards. These variations rest on the harmonic foundation of the opening aria, rather than simply decorating its tune. We'll hear only Variation Thirteen, played on the piano. It has the character of a sarabande, a dance in three beats, with a wonderfully ornamented upper melody. Let that line sing. Then, if you like, listen underneath it. The quieter voices have their own business, and nobody seems anxious to stand on a pedestal. I find that rather companionable after the Eroica. You needn't sit bolt upright to pay attention. A comfortable chair can be an excellent listening instrument. Shelley Katz is the pianist, in Variation Thirteen from Bach's Goldberg Variations."
+     "who": "A",
+     "text": "Five conductors! I'll resist the obvious joke about agreeing on a tempo. Beethoven initially associated the Eroica with Napoleon Bonaparte. His pupil Ferdinand Ries later recalled Beethoven's anger when Napoleon declared himself emperor. How tidy should we make that story?"
     },
     {
-      "id": "A4",
-      "host": "A",
-      "text": "Bach's Goldberg Variations, Variation Thirteen, played by Shelley Katz. That is where I shall leave my part of the afternoon. My thanks to Kwame and Florian for opening our ears, and to you for keeping us company. There is another hour ahead, with Mozart's theatre, more adventures and that Seattle wind recording. I am handing over the chair, not the responsibility for finishing the tea. That remains a private matter. Wherever the afternoon finds you, I hope there is room for something grand and something gentle. From this end of the record shelf, thank you. A fond good afternoon."
+     "who": "kwame-agyenim",
+     "text": "Not too tidy. Ries gave a later recollection, not a recording of the conversation. A surviving copyist's score really does have the Bonaparte wording scratched out, leaving a hole. But Beethoven later added words saying it was written for Bonaparte, and still used that name in a letter."
     },
     {
-      "id": "B0",
-      "host": "B",
-      "text": "And good afternoon from me. Welcome back, or welcome aboard. Our guests are characters written for the programme, voiced, like your hosts, by speech synthesis, and everything they tell you about the music has been checked. If you're heading home, may the traffic behave. If you're already home, congratulations on having the better chair. I have a small piece of cheese keeping me company, though I fear the friendship may be brief. Our heroes now enter Mozart's theatre. Before the curtain rises, let's give the person who wrote the words a little room beside the person who wrote the notes."
+     "who": "A",
+     "text": "So we can retire the neat little fable, without retiring the symphony. What should a listener carry into that enormous first movement?"
     },
     {
-      "id": "BF",
-      "turns": [
-        {"who": "B", "text": "Welcome to Funmilayo Adesowokan-Ellwood, musicologist and programme-note writer from London. Funmi, Mozart's name fills the label, but The Magic Flute has another maker. Who should we invite out for a bow?"},
-        {"who": "funmi-adesowokan", "text": "Emanuel Schikaneder, who wrote the libretto, the opera's words. He drew on collections of stories and fairy tales popular in Germany and Austria. I like to keep that collaboration in mind. Mozart wasn't composing into an empty room."},
-        {"who": "B", "text": "A room with an actual story in it. We've Prince Tamino and the bird-catcher Papageno travelling together. I confess that I lean towards the companion who sounds more likely to remember lunch."},
-        {"who": "funmi-adesowokan", "text": "That mixture of the elevated and the everyday is part of what I love here. The Magic Flute is a singspiel, a German-language theatrical form with singing and spoken dialogue. It can make room for conversation as well as ceremony. I don't want either side tidied away."},
-        {"who": "B", "text": "Good. Ceremony is welcome, provided it doesn't confiscate the sandwiches. We're hearing the overture, without any of the dialogue. What can it tell us on its own?"},
-        {"who": "funmi-adesowokan", "text": "First, enjoy the weight of the opening chords. Then listen for the quick theme setting off, and for other parts taking it up. That's the fugal writing, voices entering with the same idea. You don't need to catch them all to feel the bustle."},
-        {"who": "B", "text": "So I may miss an entrance without being sent back to the foyer. Do you hear solemnity giving way to comedy, or is that too neat as well?"},
-        {"who": "funmi-adesowokan", "text": "For me, the delight is that the serious and playful energies belong in the same piece. Listen to the difference between a firm chord and a quick line that won't sit still. Let those gestures speak before assigning anyone a costume. The overture can be its own adventure."},
-        {"who": "B", "text": "Thank you, Funmi. We'll leave the costumes on their hooks and let Mozart do the scene changing. Here is the Czech National Symphony Orchestra, opening the door to The Magic Flute."}
-      ]
+     "who": "kwame-agyenim",
+     "text": "Hear the two opening chords as a beginning, not the whole personality of the music. Then follow the main idea as it moves on, rather than waiting for another explosion. When the funeral march follows, let its steady tread register before you try to explain it. For me, the contrast makes the strength feel human."
     },
     {
-      "id": "B1",
-      "host": "B",
-      "text": "Mozart's Magic Flute Overture, with the Czech National Symphony Orchestra. What a bustle! Now for company with rather less attractive table manners. Grieg supplies a mountain king and his trolls. This music belongs to Peer Gynt, the play by Henrik Ibsen for which Grieg wrote incidental music. Peer finds himself among the trolls, and his escape becomes a chase. Listen to the little tune returning. Again. And again. The pace quickens, the sound grows, and a furtive bit of business becomes a thoroughly noisy emergency. Don't use it to judge how fast to stir a saucepan. The sauce will finish on the ceiling. I love how much changes while that troublesome idea remains recognisable. Same tune, increasingly alarming neighbours. There are afternoons when my cat regards a closed cupboard in much the same spirit. The Czech National Symphony Orchestra, and Grieg's In the Hall of the Mountain King."
-    },
-    {
-      "id": "BW",
-      "host": "B",
-      "text": "Grieg's In the Hall of the Mountain King. Everyone out? Good. Before the next dramatic hero arrives, a breath of Seattle air. Our next recording comes from the Soni Ventorum Wind Quintet, for many years the resident wind quintet at the University of Washington in Seattle. Here its members are joined by other players, because Beethoven's Octet needs eight. Two oboes, two clarinets, two horns and two bassoons. The music is thought to date from his Bonn years, around seventeen ninety-two. It may have been revised in Vienna a year later. Yet it wasn't published until eighteen thirty, after his death. That high opus number, one hundred and three, does not tell us when Beethoven wrote the music. Young Beethoven, not late Beethoven. We shall hear the final Presto. Try letting your attention move between the instruments rather than appointing a single hero. Here are members of the Soni Ventorum Wind Quintet and their fellow players, in the finale of Beethoven's Octet in E flat."
-    },
-    {
-      "id": "B2",
-      "host": "B",
-      "text": "The finale of Beethoven's Octet in E flat, with members of the Soni Ventorum Wind Quintet and fellow players. Now, a hero with a harder problem than escaping from trolls. Beethoven's Coriolan Overture was inspired by a play by the Austrian dramatist Heinrich von Collin. It isn't directly an overture to Shakespeare's Coriolanus, although the Roman general is the same legendary figure. Exiled from Rome, he joins its enemies and threatens his own city. His mother begs him to turn back. There's a predicament that cannot be solved by having the louder orchestra. The stern opening music is commonly heard as the general's resolve, the gentler contrasting theme as his mother's appeal. That's a way into the piece, not stage directions for every bar. Notice the ending. Where Egmont found a blaze of light, Coriolan seems to lose the strength to continue. Not every hero gets a triumphant exit. The Czech National Symphony Orchestra plays Beethoven's Coriolan Overture."
-    },
-    {
-      "id": "B3",
-      "host": "B",
-      "text": "Beethoven's Coriolan Overture, with the Czech National Symphony Orchestra. After that, something that can stand squarely on its own feet. Chopin's Polonaise in A flat, Opus fifty-three, is often called the Heroic. A polonaise is a Polish dance in three beats, but this is music for listening, not a polite invitation to the floor. It dates from eighteen forty-two and eighteen forty-three. Hear how that grand main theme makes the piano seem larger than the furniture ought to allow. In the middle section, listen for repeated bass octaves beneath a figure suggesting distant fanfares. The left hand has its afternoon's work arranged! I enjoy the sheer confidence, but there's no need for us to imitate it physically. Remain seated. Keep a firm grip on the teacup. Any small domestic victory you achieve before supper will do. This is Chopin's Heroic Polonaise, from Musopen's Chopin collection."
-    },
-    {
-      "id": "B4",
-      "host": "B",
-      "text": "Chopin's Heroic Polonaise, from Musopen's Chopin collection. Now an overture without a named hero waiting in the wings. Brahms wrote his Tragic Overture in eighteen eighty, the same year as his Academic Festival Overture. One festive, the other deeply serious. There is no established play or particular personal tragedy we have to attach to this music. What a relief. We can listen without identifying a king, a battlefield or somebody's unfortunate cousin. Two emphatic chords open the work, followed by an austere theme in the strings. Later, a marchlike idea returns at a slower pace, and the mood seems to draw inward. For me, the strength lies in that ability to be forceful without treating sorrow as a competition in noise. If you hear someone simply finding the courage to carry on, you're in good company here. That's my thought, not a story Brahms left us. The Czech National Symphony Orchestra plays his Tragic Overture."
-    },
-    {
-      "id": "B5",
-      "host": "B",
-      "text": "The Tragic Overture by Brahms, with the Czech National Symphony Orchestra. Time to put away the armour. Give the horses the afternoon off. Chopin will take us home more quietly, with his Nocturne in D flat, Opus twenty-seven, Number Two. A nocturne is a night piece, though nobody needs to wait for darkness. In eighteen thirty-five, Chopin is said to have played this one during a visit to Leipzig. Mendelssohn wrote to his sister about learning a considerable part of a new Chopin nocturne by ear. The letter doesn't name it. I like that glimpse of one musician listening closely to another, without pretending we know more than the letter says. This music can sound sweet and untroubled, but its score asks for passion and real strength too. Quiet isn't the same as having nothing to say. Leave the day's business where it is for a few minutes. Chopin's Nocturne in D flat, from Musopen's Chopin collection."
-    },
-    {
-      "id": "B6",
-      "host": "B",
-      "text": "Chopin's Nocturne in D flat, Opus twenty-seven, Number Two, from Musopen's Chopin collection. And that is our afternoon among heroes. Thank you to Kwame, Florian and Funmi, for the company and the listening tips. Thanks also to the Czech National Symphony Orchestra, Shelley Katz, the Soni Ventorum players and their colleagues, and the players of Musopen's Chopin collection. We've travelled a fair way without anybody needing to polish a helmet. Wherever you are, on the last stretch home or already considering supper, thank you for listening. May the evening ask nothing more heroic than finding a clean plate and a comfortable chair. Good afternoon."
+     "who": "A",
+     "text": "Thank you, Kwame. That's a useful invitation, not a map with every tree numbered. Before we hear all four movements, another player has a particular sound to put in our ears."
     }
-  ],
-  "plan": [
-    {"open": "A0", "chapter": "Good afternoon, friends"},
-    {"say": "A1"},
-    {"play": "e3-beethoven-egmont.mp3", "title": "Beethoven: Egmont Overture"},
-    {"say": "A2", "chapter": "Kwame on Portland's orchestra and the Eroica"},
-    {"say": "A2H", "chapter": "Florian on the Eroica's three horns"},
+   ]
+  },
+  {
+   "id": "A2H",
+   "turns": [
     {
-      "work": ["e3-beethoven-eroica-1.mp3", "e3-beethoven-eroica-2.mp3", "e3-beethoven-eroica-3.mp3", "e3-beethoven-eroica-4.mp3"],
-      "titles": ["Beethoven: 'Eroica' Symphony · I. Allegro con brio", "Beethoven: 'Eroica' Symphony · II. Marcia funebre: Adagio assai", "Beethoven: 'Eroica' Symphony · III. Scherzo: Allegro vivace", "Beethoven: 'Eroica' Symphony · IV. Finale: Allegro molto"]
+     "who": "A",
+     "text": "Florian Aichstetter, horn player from Vienna, welcome. Florian, I'm offering you an entire symphony, and I suspect you've already reserved a seat in its third movement."
     },
-    {"say": "A3"},
-    {"play": "e3-bach-goldberg-var13.mp3", "title": "Bach: Goldberg Variations, Variation 13"},
-    {"say": "A4", "chapter": "A fond good afternoon"},
-    {"pause": 4},
-    {"say": "B0", "chapter": "Hour two · Good afternoon from me"},
-    {"say": "BF", "chapter": "Funmi on Mozart and Schikaneder"},
-    {"play": "e3-mozart-magic-flute.mp3", "title": "Mozart: The Magic Flute, Overture"},
-    {"say": "B1"},
-    {"play": "e3-grieg-mountain-king.mp3", "title": "Grieg: In the Hall of the Mountain King"},
-    {"say": "BW", "chapter": "Young Beethoven, played in Seattle"},
-    {"play": "e3-sv-beethoven-octet-iv.ogg", "title": "Beethoven: Octet in E-flat, Op. 103 · IV. Presto"},
-    {"say": "B2"},
-    {"play": "e3-beethoven-coriolan.mp3", "title": "Beethoven: Coriolan Overture"},
-    {"say": "B3"},
-    {"play": "e3-chopin-polonaise-op53.mp3", "title": "Chopin: Polonaise in A-flat, Op. 53, 'Heroic'"},
-    {"say": "B4"},
-    {"play": "e3-brahms-tragic.mp3", "title": "Brahms: Tragic Overture"},
-    {"say": "B5"},
-    {"play": "e3-chopin-nocturne-op27-2.mp3", "title": "Chopin: Nocturne in D-flat, Op. 27 No. 2"},
-    {"close": "B6", "chapter": "Farewell"}
-  ]
+    {
+     "who": "florian-aichstetter",
+     "text": "Yes, in the scherzo's middle section, the trio. Beethoven brings three horns into the foreground there. Listen for that broad, hunting-call sound against the restless music around it. It's one of those moments when I want the radio just a little closer."
+    },
+    {
+     "who": "A",
+     "text": "Three horns together, not a lonely hero on a summit. And the natural horn, the instrument of Beethoven's time, didn't have valves. Does that mean a player simply blew harder and hoped?"
+    },
+    {
+     "who": "florian-aichstetter",
+     "text": "Hope is not a technique, although I have occasionally tried it. Without valves, the basic notes come from the instrument's natural harmonics, selected with the lips. Players could also change pitches by adjusting the right hand inside the bell. That's called hand-stopping."
+    },
+    {
+     "who": "A",
+     "text": "So the hand isn't just there to keep it warm. Does it change the sound as well as the note?"
+    },
+    {
+     "who": "florian-aichstetter",
+     "text": "It does, and that's part of the instrument's character. Changing the hand position can change the tone colour as well as the pitch. But don't turn this recording into an instrument-identification test. Just listen for the three horn parts sounding as a little group within the orchestra."
+    },
+    {
+     "who": "A",
+     "text": "A smaller conversation suddenly visible inside the big one. Can we enjoy that without counting every entrance?"
+    },
+    {
+     "who": "florian-aichstetter",
+     "text": "Please do! Notice when the sound opens out into those calls, then notice the scherzo's quick energy returning. The contrast is the pleasure. I love the sense that a different landscape has appeared, without our having to leave the symphony."
+    },
+    {
+     "who": "A",
+     "text": "Thank you, Florian. We've our ears ready, and I promise not to interrupt between movements. Two chords, a funeral march, a scherzo with those horns, and a finale built with variations. The Czech National Symphony Orchestra, in Beethoven's Symphony Number Three, the Eroica."
+    }
+   ]
+  },
+  {
+   "id": "A3",
+   "host": "A",
+   "text": "The Eroica Symphony by Beethoven, played by the Czech National Symphony Orchestra. Well! I'd rather not put another monument beside that one. Let's find a smaller room. Bach published the music we call the Goldberg Variations in seventeen forty-one, for a harpsichord with two keyboards. These variations rest on the harmonic foundation of the opening aria, rather than simply decorating its tune. We'll hear only Variation Thirteen, played on the piano. It has the character of a sarabande, a dance in three beats, with a wonderfully ornamented upper melody. Let that line sing. Then, if you like, listen underneath it. The quieter voices have their own business, and nobody seems anxious to stand on a pedestal. I find that rather companionable after the Eroica. You needn't sit bolt upright to pay attention. A comfortable chair can be an excellent listening instrument. Shelley Katz is the pianist, in Variation Thirteen from Bach's Goldberg Variations."
+  },
+  {
+   "id": "A4",
+   "host": "A",
+   "text": "Bach's Goldberg Variations, Variation Thirteen, played by Shelley Katz. That is where I shall leave my part of the afternoon. My thanks to Kwame and Florian for opening our ears, and to you for keeping us company. There is another hour ahead, with Mozart's theatre, more adventures and that Seattle wind recording. I am handing over the chair, not the responsibility for finishing the tea. That remains a private matter. Wherever the afternoon finds you, I hope there is room for something grand and something gentle. From this end of the record shelf, thank you. A fond good afternoon."
+  },
+  {
+   "id": "B0",
+   "host": "B",
+   "text": "And good afternoon from me. Welcome back, or welcome aboard. Our guests are characters written for the programme, voiced, like your hosts, by speech synthesis, and everything they tell you about the music has been checked. If you're heading home, may the traffic behave. If you're already home, congratulations on having the better chair. I have a small piece of cheese keeping me company, though I fear the friendship may be brief. Our heroes now enter Mozart's theatre. Before the curtain rises, let's give the person who wrote the words a little room beside the person who wrote the notes."
+  },
+  {
+   "id": "BF",
+   "turns": [
+    {
+     "who": "B",
+     "text": "Welcome to Funmilayo Adesowokan-Ellwood, musicologist and programme-note writer from London. Funmi, Mozart's name fills the label, but The Magic Flute has another maker. Who should we invite out for a bow?"
+    },
+    {
+     "who": "funmi-adesowokan",
+     "text": "Emanuel Schikaneder, who wrote the libretto, the opera's words. He drew on collections of stories and fairy tales popular in Germany and Austria. I like to keep that collaboration in mind. Mozart wasn't composing into an empty room."
+    },
+    {
+     "who": "B",
+     "text": "A room with an actual story in it. We've Prince Tamino and the bird-catcher Papageno travelling together. I confess that I lean towards the companion who sounds more likely to remember lunch."
+    },
+    {
+     "who": "funmi-adesowokan",
+     "text": "That mixture of the elevated and the everyday is part of what I love here. The Magic Flute is a singspiel, a German-language theatrical form with singing and spoken dialogue. It can make room for conversation as well as ceremony. I don't want either side tidied away."
+    },
+    {
+     "who": "B",
+     "text": "Good. Ceremony is welcome, provided it doesn't confiscate the sandwiches. We're hearing the overture, without any of the dialogue. What can it tell us on its own?"
+    },
+    {
+     "who": "funmi-adesowokan",
+     "text": "First, enjoy the weight of the opening chords. Then listen for the quick theme setting off, and for other parts taking it up. That's the fugal writing, voices entering with the same idea. You don't need to catch them all to feel the bustle."
+    },
+    {
+     "who": "B",
+     "text": "So I may miss an entrance without being sent back to the foyer. Do you hear solemnity giving way to comedy, or is that too neat as well?"
+    },
+    {
+     "who": "funmi-adesowokan",
+     "text": "For me, the delight is that the serious and playful energies belong in the same piece. Listen to the difference between a firm chord and a quick line that won't sit still. Let those gestures speak before assigning anyone a costume. The overture can be its own adventure."
+    },
+    {
+     "who": "B",
+     "text": "Thank you, Funmi. We'll leave the costumes on their hooks and let Mozart do the scene changing. Here is the Czech National Symphony Orchestra, opening the door to The Magic Flute."
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "host": "B",
+   "text": "Mozart's Magic Flute Overture, with the Czech National Symphony Orchestra. What a bustle! Now for company with rather less attractive table manners. Grieg supplies a mountain king and his trolls. This music belongs to Peer Gynt, the play by Henrik Ibsen for which Grieg wrote incidental music. Peer finds himself among the trolls, and his escape becomes a chase. Listen to the little tune returning. Again. And again. The pace quickens, the sound grows, and a furtive bit of business becomes a thoroughly noisy emergency. Don't use it to judge how fast to stir a saucepan. The sauce will finish on the ceiling. I love how much changes while that troublesome idea remains recognisable. Same tune, increasingly alarming neighbours. There are afternoons when my cat regards a closed cupboard in much the same spirit. The Czech National Symphony Orchestra, and Grieg's In the Hall of the Mountain King."
+  },
+  {
+   "id": "BW",
+   "host": "B",
+   "text": "The Cherniavsky Trio, on a nineteen eighteen Edison record, with Grieg's Anitra's Dance and Boisdeffre's At the Brook. Before the next dramatic hero arrives, a breath of Seattle air. Our next recording comes from the Soni Ventorum Wind Quintet, for many years the resident wind quintet at the University of Washington in Seattle. Here its members are joined by other players, because Beethoven's Octet needs eight. Two oboes, two clarinets, two horns and two bassoons. The music is thought to date from his Bonn years, around seventeen ninety-two. It may have been revised in Vienna a year later. Yet it wasn't published until eighteen thirty, after his death. That high opus number, one hundred and three, does not tell us when Beethoven wrote the music. Young Beethoven, not late Beethoven. We shall hear the final Presto. Try letting your attention move between the instruments rather than appointing a single hero. Here are members of the Soni Ventorum Wind Quintet and their fellow players, in the finale of Beethoven's Octet in E flat."
+  },
+  {
+   "id": "B2",
+   "host": "B",
+   "text": "The finale of Beethoven's Octet in E flat, with members of the Soni Ventorum Wind Quintet and fellow players. Now, a hero with a harder problem than escaping from trolls. Beethoven's Coriolan Overture was inspired by a play by the Austrian dramatist Heinrich von Collin. It isn't directly an overture to Shakespeare's Coriolanus, although the Roman general is the same legendary figure. Exiled from Rome, he joins its enemies and threatens his own city. His mother begs him to turn back. There's a predicament that cannot be solved by having the louder orchestra. The stern opening music is commonly heard as the general's resolve, the gentler contrasting theme as his mother's appeal. That's a way into the piece, not stage directions for every bar. Notice the ending. Where Egmont found a blaze of light, Coriolan seems to lose the strength to continue. Not every hero gets a triumphant exit. The Czech National Symphony Orchestra plays Beethoven's Coriolan Overture."
+  },
+  {
+   "id": "B3",
+   "host": "B",
+   "text": "Beethoven's Coriolan Overture, with the Czech National Symphony Orchestra. After that, something that can stand squarely on its own feet. Chopin's Polonaise in A flat, Opus fifty-three, is often called the Heroic. A polonaise is a Polish dance in three beats, but this is music for listening, not a polite invitation to the floor. It dates from eighteen forty-two and eighteen forty-three. Hear how that grand main theme makes the piano seem larger than the furniture ought to allow. In the middle section, listen for repeated bass octaves beneath a figure suggesting distant fanfares. The left hand has its afternoon's work arranged! I enjoy the sheer confidence, but there's no need for us to imitate it physically. Remain seated. Keep a firm grip on the teacup. Any small domestic victory you achieve before supper will do. This is Chopin's Heroic Polonaise, from Musopen's Chopin collection."
+  },
+  {
+   "id": "B4",
+   "host": "B",
+   "text": "Chopin's Heroic Polonaise, from Musopen's Chopin collection. Now an overture without a named hero waiting in the wings. Brahms wrote his Tragic Overture in eighteen eighty, the same year as his Academic Festival Overture. One festive, the other deeply serious. There is no established play or particular personal tragedy we have to attach to this music. What a relief. We can listen without identifying a king, a battlefield or somebody's unfortunate cousin. Two emphatic chords open the work, followed by an austere theme in the strings. Later, a marchlike idea returns at a slower pace, and the mood seems to draw inward. For me, the strength lies in that ability to be forceful without treating sorrow as a competition in noise. If you hear someone simply finding the courage to carry on, you're in good company here. That's my thought, not a story Brahms left us. The Czech National Symphony Orchestra plays his Tragic Overture."
+  },
+  {
+   "id": "B5",
+   "host": "B",
+   "text": "The Tragic Overture by Brahms, with the Czech National Symphony Orchestra. Time to put away the armour. Give the horses the afternoon off. Chopin will take us home more quietly, with his Nocturne in D flat, Opus twenty-seven, Number Two. A nocturne is a night piece, though nobody needs to wait for darkness. In eighteen thirty-five, Chopin is said to have played this one during a visit to Leipzig. Mendelssohn wrote to his sister about learning a considerable part of a new Chopin nocturne by ear. The letter doesn't name it. I like that glimpse of one musician listening closely to another, without pretending we know more than the letter says. This music can sound sweet and untroubled, but its score asks for passion and real strength too. Quiet isn't the same as having nothing to say. Leave the day's business where it is for a few minutes. Chopin's Nocturne in D flat, from Musopen's Chopin collection."
+  },
+  {
+   "id": "CHR",
+   "host": "B",
+   "text": "Grieg's In the Hall of the Mountain King. Everyone out? Good. Another encounter for Peer Gynt, without the trolls this time. Grieg's Anitra's Dance belongs to the scene where Peer, posing as a prophet, meets a chieftain's daughter, who then robs him. A hero should watch his wallet. The Cherniavsky Trio, brothers Leo, Jan and Mischel, toured North America from nineteen fifteen to nineteen seventeen. They give us the dance in a version for piano trio. This Edison record was made in nineteen eighteen, and the side continues with Rene de Boisdeffre's At the Brook. It sounds its age, but wears the years well. The hiss and old-record sound are part of the charm, not unwelcome guests. Here are the brothers, with Anitra first and the brook to follow."
+  },
+  {
+   "id": "B6",
+   "host": "B",
+   "text": "Chopin's Nocturne in D flat, Opus twenty-seven, Number Two, from Musopen's Chopin collection. And that is our afternoon among heroes. Thank you to Kwame, Florian and Funmi, for the company and the listening tips. Thanks also to the Czech National Symphony Orchestra, Shelley Katz, the Cherniavsky Trio, the Soni Ventorum players and their colleagues, and the players of Musopen's Chopin collection. We've travelled a fair way without anybody needing to polish a helmet. Wherever you are, on the last stretch home or already considering supper, thank you for listening. May the evening ask nothing more heroic than finding a clean plate and a comfortable chair. Good afternoon."
+  }
+ ],
+ "plan": [
+  {
+   "open": "A0",
+   "chapter": "Good afternoon, friends"
+  },
+  {
+   "say": "A1"
+  },
+  {
+   "play": "e3-beethoven-egmont.mp3",
+   "title": "Beethoven: Egmont Overture"
+  },
+  {
+   "say": "A2",
+   "chapter": "Kwame on Portland's orchestra and the Eroica"
+  },
+  {
+   "say": "A2H",
+   "chapter": "Florian on the Eroica's three horns"
+  },
+  {
+   "work": [
+    "e3-beethoven-eroica-1.mp3",
+    "e3-beethoven-eroica-2.mp3",
+    "e3-beethoven-eroica-3.mp3",
+    "e3-beethoven-eroica-4.mp3"
+   ],
+   "titles": [
+    "Beethoven: 'Eroica' Symphony · I. Allegro con brio",
+    "Beethoven: 'Eroica' Symphony · II. Marcia funebre: Adagio assai",
+    "Beethoven: 'Eroica' Symphony · III. Scherzo: Allegro vivace",
+    "Beethoven: 'Eroica' Symphony · IV. Finale: Allegro molto"
+   ]
+  },
+  {
+   "say": "A3"
+  },
+  {
+   "play": "e3-bach-goldberg-var13.mp3",
+   "title": "Bach: Goldberg Variations, Variation 13"
+  },
+  {
+   "say": "A4",
+   "chapter": "A fond good afternoon"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "say": "B0",
+   "chapter": "Hour two · Good afternoon from me"
+  },
+  {
+   "say": "BF",
+   "chapter": "Funmi on Mozart and Schikaneder"
+  },
+  {
+   "play": "e3-mozart-magic-flute.mp3",
+   "title": "Mozart: The Magic Flute, Overture"
+  },
+  {
+   "say": "B1"
+  },
+  {
+   "play": "e3-grieg-mountain-king.mp3",
+   "title": "Grieg: In the Hall of the Mountain King"
+  },
+  {
+   "say": "CHR",
+   "chapter": "The Cherniavsky Trio: Anitra and a brook"
+  },
+  {
+   "play": "e3-cherniavsky-anitra-brook-1918.flac",
+   "title": "Grieg: Anitra's Dance; Boisdeffre: At the Brook · The Cherniavsky Trio (Edison, 1918)"
+  },
+  {
+   "say": "BW",
+   "chapter": "Young Beethoven, played in Seattle"
+  },
+  {
+   "play": "e3-sv-beethoven-octet-iv.ogg",
+   "title": "Beethoven: Octet in E-flat, Op. 103 · IV. Presto"
+  },
+  {
+   "say": "B2"
+  },
+  {
+   "play": "e3-beethoven-coriolan.mp3",
+   "title": "Beethoven: Coriolan Overture"
+  },
+  {
+   "say": "B3"
+  },
+  {
+   "play": "e3-chopin-polonaise-op53.mp3",
+   "title": "Chopin: Polonaise in A-flat, Op. 53, 'Heroic'"
+  },
+  {
+   "say": "B4"
+  },
+  {
+   "play": "e3-brahms-tragic.mp3",
+   "title": "Brahms: Tragic Overture"
+  },
+  {
+   "say": "B5"
+  },
+  {
+   "play": "e3-chopin-nocturne-op27-2.mp3",
+   "title": "Chopin: Nocturne in D-flat, Op. 27 No. 2"
+  },
+  {
+   "close": "B6",
+   "chapter": "Farewell"
+  }
+ ]
 }

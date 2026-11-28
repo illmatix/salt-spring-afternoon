@@ -45,3 +45,13 @@ BW | Octet in E-flat, Op. 103, for two oboes, two clarinets, two horns and two b
 BW | Opus number 103 was listed in 1819 as the last missing opus number; the work was published only after Beethoven's death (the high number reflects late publication) | https://www.lvbeethoven.org/opus103/
 BW | Recording: Octet, 4. Presto, 3 min 38 s, Soni Ventorum Wind Quintet members assisted by other players, Meany Theatre, 30 May 1981; CC BY-SA 2.0 (EFF Open Audio License); category "Audio files of classical music by the Soni Ventorum Wind Quintet" | https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_Octet_-_4._Presto.ogg
 BW | Soni Ventorum became the University of Washington's resident wind quintet in 1968 (Seattle, hometown of founder-member Felix Skowronek) and remained so for about thirty years; no founding year or Seattle founding is claimed | https://soniventorum.com/soniventorum_history.html
+
+## Cherniavsky archival addition
+
+CHR | Anitra is a chieftain's daughter in Ibsen's Peer Gynt; Peer tries to seduce her and she steals his money and rings | https://en.wikipedia.org/wiki/Peer_Gynt
+CHR | Anitra's Dance is the dance of that chieftain's daughter (Runyan: "the daughter of an Arabian chieftain") and belongs to Grieg's music for Ibsen's play; the script says only that she dances for Peer and robs him | https://www.runyanprogramnotes.com/program_note/selections-peer-gynt-op-23/ ; https://adp.library.ucsb.edu/index.php/matrix/detail/2000153274/6128-Anitras_dance
+CHR | The Cherniavsky Trio consisted of brothers Leo, Jan and Mischel | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc
+CHR | The brothers toured North America from 1915 to 1917 | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc
+CHR | Edison matrix 6128 contains Anitra's Dance followed by At the Brook, played by the trio on violin, cello and piano; no arranger is identified on air | https://adp.library.ucsb.edu/index.php/matrix/detail/2000153274/6128-Anitras_dance
+CHR | At the Brook is Rene de Boisdeffre's Au bord d'un ruisseau, Op. 52 | https://imslp.org/wiki/Au_bord_d%27un_ruisseau,_Op.52_(Boisdeffre,_Ren%C3%A9_de) ; https://adp.library.ucsb.edu/index.php/matrix/detail/2000153274/6128-Anitras_dance
+CHR | The record was made for Edison in March 1918, matrix 6128, issued as Edison 80429; the matrix text was opened through a text mirror after the direct page returned a JavaScript challenge | https://adp.library.ucsb.edu/index.php/matrix/detail/2000153274/6128-Anitras_dance ; https://r.jina.ai/https://adp.library.ucsb.edu/index.php/matrix/detail/2000153274/6128-Anitras_dance

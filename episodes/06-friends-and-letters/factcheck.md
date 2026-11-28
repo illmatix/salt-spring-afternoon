@@ -170,3 +170,19 @@ No `build.py`, audio tool, build, formatter or unrelated test suite was run.
 [minute]: https://www.henle.de/us/Waltz-D-flat-major-op.-64-no.-1-Minute-Waltz/HN-662
 [chopinthirtytwo]: https://chopin.nifc.pl/en/chopin/pierwodruk/256
 [chopinbmajor]: https://chopin.nifc.pl/en/chopin/kompozycja/222
+
+## Cherniavsky Trio additions
+
+Checked 2026-11-27 against independent sources. Segments: CHR, B2 and the final close (B6). No edits were needed.
+
+| Segment | Claim | Verdict | Source |
+|---|---|---|---|
+| CHR | Leo, Jan and Mischel on violin, piano and cello | TRUE | https://adp.library.ucsb.edu/index.php/mastertalent/detail/100768/Cherniavsky_Trio |
+| CHR | Played together from childhood in 1901 until 1934 | TRUE | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc |
+| CHR | They briefly reunited in 1958 | TRUE (a South African tour) | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc |
+| CHR | Andante religioso by the French composer Francis Thome | TRUE (French; born in Mauritius, which is not spoken) | https://en.wikipedia.org/wiki/Francis_Thom%C3%A9 |
+| CHR | The original was for violin and piano; this is a version for piano trio | TRUE | https://imslp.org/wiki/Andante_religioso,_Op.70_(Thom%C3%A9,_Francis) |
+| CHR, B2 | Edison record made in 1918 | TRUE (Edison 80428, matrix 6127, March 1918; DAHR's detail page was blocked by a bot check, so the date rests on its list page and the Internet Archive item) | https://adp.library.ucsb.edu/index.php/mastertalent/detail/100768/Cherniavsky_Trio |
+| B6 | Thanks to the Cherniavsky Trio | Not a historical claim | https://adp.library.ucsb.edu/index.php/mastertalent/detail/100768/Cherniavsky_Trio |
+
+Edits: none. "A family conversation lasting decades, with a substantial pause" is interpretation; the gap from 1934 to 1958 is real.

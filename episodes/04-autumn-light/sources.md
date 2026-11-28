@@ -66,3 +66,10 @@ B4 | Marta's listening advice about returning themes and gathering musical stran
 ## Added recording attribution
 
 `e4-sv-taffanel-quintet-ii.ogg`: Paul Taffanel, Wind Quintet in G minor, II. Andante; performed by the Soni Ventorum Wind Quintet, 19 January 1980, Meany Theatre. Felix Skowronek, flute; Laila Storch, oboe; William McColl, clarinet; David Kappy, horn; Arthur Grossman, bassoon. Source: Al Goldstein collection, Pandora Music, ibiblio, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Claude_Paul_Taffanel_-_Wind_Quintet_in_G_minor_-_2._Andante.ogg). The source file has a duration of 6:21. Licensed [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). The local filename is a programme alias; no audio modification is claimed here.
+
+## Cherniavsky archival addition
+
+CHR | Offenbach's Barcarolle comes from the Venice act of The Tales of Hoffmann | https://en.wikipedia.org/wiki/The_Tales_of_Hoffmann
+CHR | The Cherniavsky Trio consisted of brothers Leo on violin, Jan on piano and Mischel on cello | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc
+CHR | After the trio disbanded, Leo went to Australia, where he performed and broadcast | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc
+CHR | The trio recorded Offenbach's Barcarolle on violin, cello and piano for Edison in March 1918, matrix 6129, issued as Edison 80428; no arranger is identified on air; the matrix text was opened through a text mirror after the direct page returned a JavaScript challenge | https://adp.library.ucsb.edu/index.php/matrix/detail/2000153275/6129-Barcarolle ; https://r.jina.ai/https://adp.library.ucsb.edu/index.php/matrix/detail/2000153275/6129-Barcarolle

@@ -1152,5 +1152,49 @@
    "artist": "Theo Karle, tenor",
    "comment": "Victor, recorded 14 December 1916; Library of Congress National Jukebox via https://archive.org/details/loc-jukebox-16910-siciliana"
   }
+ },
+ "e2-cherniavsky-spring-song-1918.flac": {
+  "secs": 181.9,
+  "I": -20.0,
+  "LRA": 11.4,
+  "TP": -1.5,
+  "tags": {
+   "title": "Mendelssohn: Spring Song, Op. 62 No. 6 (arr. for piano trio)",
+   "artist": "The Cherniavsky Trio",
+   "comment": "Edison 80429, matrix 6130, 1918. https://archive.org/details/edison-80429_01_6130. Restored for broadcast: mono, clicks removed, band-limited to 70 Hz to 6.5 kHz, light hiss reduction, levelled."
+  }
+ },
+ "e3-cherniavsky-anitra-brook-1918.flac": {
+  "secs": 233.3,
+  "I": -20.1,
+  "LRA": 11.0,
+  "TP": -1.3,
+  "tags": {
+   "title": "Grieg: Anitra's Dance; Boisdeffre: At the Brook, Op. 52 (arr. for piano trio)",
+   "artist": "The Cherniavsky Trio",
+   "comment": "Edison 80429, matrix 6128, 1918. https://archive.org/details/edison-80429_01_6128. Restored for broadcast: mono, clicks removed, band-limited to 70 Hz to 6.5 kHz, light hiss reduction, levelled."
+  }
+ },
+ "e4-cherniavsky-barcarolle-1918.flac": {
+  "secs": 213.4,
+  "I": -20.0,
+  "LRA": 10.6,
+  "TP": -0.8,
+  "tags": {
+   "title": "Offenbach: Barcarolle, from The Tales of Hoffmann (arr. for piano trio)",
+   "artist": "The Cherniavsky Trio",
+   "comment": "Edison 80428, matrix 6129, 1918. https://archive.org/details/78_barcarolle-the-tales-of-hoffman_leo-jan-and-mischel-cherniavsky-offenbach_gbia0191882b. Restored for broadcast: mono, clicks removed, band-limited to 70 Hz to 6.5 kHz, light hiss reduction, levelled."
+  }
+ },
+ "e6-cherniavsky-thome-andante-1918.flac": {
+  "secs": 260.3,
+  "I": -20.5,
+  "LRA": 8.9,
+  "TP": -0.6,
+  "tags": {
+   "title": "Thome: Andante religioso, Op. 70 (arr. for piano trio)",
+   "artist": "The Cherniavsky Trio",
+   "comment": "Edison 80428, matrix 6127, 1918. https://archive.org/details/78_andante-religioso_leo-cherniavsky-jan-cherniavsky-mischel-cherniavsky-francis-thome_gbia0191882a. Restored for broadcast: mono, clicks removed, band-limited to 70 Hz to 6.5 kHz, light hiss reduction, levelled."
+  }
  }
 }

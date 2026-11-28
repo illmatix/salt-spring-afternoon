@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Publish the public edition to saltspring.chadpayne.ca.
 
-    python3 site/deploy.py [--r2] [--check-only]
+    python3 site/deploy.py [--r2] [--prune] [--check-only]
 
 1. site/generate.py: catalog.json, feed.xml, chapters/ (from program/public/catalog.json)
 2. Upload any afternoon not yet published (file names carry a content hash):
@@ -9,6 +9,7 @@
    with --r2, to the R2 bucket (needs R2 enabled, and the r2_buckets binding in wrangler.jsonc)
 3. wrangler deploy: the Worker, the static site and the custom domain (needs `npx wrangler login`)
 4. Check the live site: pages, feed, and audio (full and ranged requests)
+5. With --prune, and only if the checks pass: delete release audio the site no longer uses
 """
 from __future__ import annotations
 
@@ -54,6 +55,16 @@ def publish_to_github(uploads: dict[str, str]) -> None:
             links.append(str(Path(tmp) / key))
             print(f"uploading {key} ({Path(path).stat().st_size / 1e6:.0f} MB)…", flush=True)
         subprocess.run(["gh", "release", "upload", RELEASE, "--repo", REPO, *links], check=True)
+
+
+def prune_github(uploads: dict[str, str]) -> None:
+    """Delete release assets the live site no longer uses (superseded builds). Only after a successful check."""
+    view = subprocess.run(["gh", "release", "view", RELEASE, "--repo", REPO, "--json", "assets", "-q", ".assets[].name"],
+                          capture_output=True, text=True, check=True)
+    for name in view.stdout.split():
+        if name.endswith(".mp3") and name not in uploads:
+            subprocess.run(["gh", "release", "delete-asset", RELEASE, name, "--repo", REPO, "--yes"], check=True)
+            print(f"pruned superseded {name}")
 
 
 def publish_to_r2(uploads: dict[str, str]) -> None:
@@ -129,7 +140,10 @@ def main() -> None:
     out = wrangler("deploy")
     print("\n".join(line for line in out.stdout.splitlines() if line.strip())[-1500:])
     print("checking the live site:")
-    sys.exit(0 if check() else 1)
+    ok = check()
+    if ok and "--prune" in sys.argv and "--r2" not in sys.argv:
+        prune_github(uploads)  # listeners mid-stream on an old file lose it, so prune outside broadcast hours
+    sys.exit(0 if ok else 1)
 
 
 if __name__ == "__main__":

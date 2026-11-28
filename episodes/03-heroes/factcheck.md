@@ -100,3 +100,24 @@ Only two affected sentences in BW were changed. Segment structure, identifiers, 
    Reason: preserve the useful distinction between opus order and composition date without asserting a simple causal history of this number. The detailed catalogue records a more complicated publication and numbering history.
 
 The Leipzig anecdote remains explicitly qualified; no additional hedge is needed. No FALSE claim was found. The two newly identified UNCERTAIN statements were softened; the third was already softened on submission.
+
+## Cherniavsky Trio additions
+
+Checked 2026-11-27 against independent sources. Segments: CHR, BW and the final close (B6).
+
+| Segment | Claim | Verdict | Source |
+|---|---|---|---|
+| CHR | Anitra's Dance is from the Peer Gynt story: Peer, posing as a prophet, meets a chieftain's daughter who robs him | TRUE | https://en.wikipedia.org/wiki/Peer_Gynt |
+| CHR | Anitra "dances for Peer" (old wording) | UNCERTAIN: the sources I read confirm the prophet scene, the chieftain's daughter and the robbery, but not the stage dance | https://www.laphil.com/works/peer-gynt-suite-no-1 |
+| CHR | Brothers Leo, Jan and Mischel toured North America from 1915 to 1917 | TRUE | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc |
+| CHR | A version for piano trio | TRUE (disc label: violin, violoncello and piano) | https://archive.org/details/edison-80429_01_6128 |
+| CHR, BW | Edison record made in 1918; the side also has Boisdeffre's At the Brook | TRUE (label of Edison 80429 reads Anitra's Dance (Grieg) and At The Brook, Rene de Boisdeffre, Op. 52; matrix 6128, March 1918) | https://archive.org/details/edison-80429_01_6128 |
+| B6 | Thanks to the Cherniavsky Trio | Not a historical claim | https://adp.library.ucsb.edu/index.php/mastertalent/detail/100768/Cherniavsky_Trio |
+
+### Cherniavsky edits
+
+1. Old: "Grieg's Anitra's Dance follows a chieftain's daughter, who dances for Peer and then robs him."
+
+   New: "Grieg's Anitra's Dance belongs to the scene where Peer, posing as a prophet, meets a chieftain's daughter, who then robs him."
+
+   Reason: the dance on stage was not confirmed by my sources, so the sentence now says only what they support.

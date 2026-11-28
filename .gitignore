@@ -19,3 +19,4 @@ episodes/*/script.home-original.json
 auditions/
 episodes/*/script.v1.json
 sources/*.ogg
+sources/*.flac

@@ -107,3 +107,37 @@ Ran a narrow Python 3 check against this episode only:
 - All conversation speaker ids belong to A, B or this episode's three assigned guests.
 
 No build, audio-generation tool, audio playback, full-project suite or formatter was run.
+
+## Cherniavsky Trio additions
+
+Checked 2026-11-27 against independent sources, not the writer's sources.md. Segments: CHR, B2 and the final close (B5).
+
+| Segment | Claim | Verdict | Source |
+|---|---|---|---|
+| CHR | Three brothers from Ukraine | TRUE (city of birth disputed: Uman per Canadian Encyclopedia and DAHR, Odesa for Jan and Leo per Wikipedia; both in Ukraine; no city is spoken) | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc |
+| CHR | Child prodigies who toured the world for decades | TRUE (together from childhood in 1901 to 1934; Europe, South Africa, Egypt, Australia, New Zealand, North America) | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc |
+| CHR | Leo violin, Jan piano, Mischel cello | TRUE | https://adp.library.ucsb.edu/index.php/matrix/refer/2000153276 |
+| CHR | All became Canadian citizens in 1922 | UNCERTAIN as worded: the Canadian Citizenship Act began on 1 January 1947, so in 1922 they were naturalized as British subjects. The Canadian Encyclopedia itself says "naturalized Canadian 1922" | https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/immigration/citizenship-naturalization.html |
+| CHR | Jan made Vancouver his home (placed before the 1930 orchestra claim) | FALSE as sequenced: only Jan ever lived in Canada, and not permanently until 1934, though he lived there briefly before 1920 | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc |
+| CHR | Jan helped re-establish the Vancouver Symphony Orchestra in 1930 | TRUE (with Allard de Ridder) | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc |
+| CHR | Spring Song belongs to Songs Without Words, originally for piano | TRUE (Op. 62 No. 6, Fruhlingslied; first published 1844) | https://imslp.org/wiki/Lieder_ohne_Worte,_Op.62_(Mendelssohn,_Felix) |
+| CHR, B2 | Edison record made in 1918, in a version for piano trio | TRUE (Edison 80429, matrix 6130, March 1918, "arranged", violin, cello and piano; no arranger is named on air) | https://adp.library.ucsb.edu/index.php/matrix/refer/2000153276 |
+| B5 | Thanks to the Cherniavsky Trio | Not a historical claim; the trio is the recording's performer | https://adp.library.ucsb.edu/index.php/matrix/refer/2000153276 |
+
+### Cherniavsky edits
+
+Two sentences in CHR were replaced; the rest of the script, ids, plan and humour are unchanged.
+
+1. Old: "All became Canadian citizens in nineteen twenty-two."
+
+   New: "All three were naturalized in Canada in nineteen twenty-two."
+
+   Reason: precise wording for a pre-1947 event.
+
+2. Old: "Jan made Vancouver his home and helped re-establish its symphony orchestra in nineteen thirty."
+
+   New: "Jan helped re-establish Vancouver's symphony orchestra in nineteen thirty. He settled permanently in the city four years later."
+
+   Reason: he settled permanently in 1934, not by 1930.
+
+The matching line in `sources.md` was updated to the new wording.

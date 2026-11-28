@@ -1,126 +1,287 @@
 {
-  "number": 4,
-  "title": "Autumn Light",
-  "description": "Brahms, Bach and the changing colours of Autumn Light, with conversations about musical foundations, Seattle experiments and Chopin's storytelling. Our guests are organist Harit Bhalodiya, Seattle cellist Marion Qiao and Mallorcan pianist Marta Oliver Sastre, with a Seattle recording by the Soni Ventorum Wind Quintet.",
-  "segments": [
+ "number": 4,
+ "title": "Autumn Light",
+ "description": "Brahms, Bach and the changing colours of Autumn Light, with conversations about musical foundations, Seattle experiments and Chopin's storytelling. Our guests are organist Harit Bhalodiya, Seattle cellist Marion Qiao and Mallorcan pianist Marta Oliver Sastre, with a Seattle recording by the Soni Ventorum Wind Quintet. Plus a 1918 Edison record by the Cherniavsky Trio.",
+ "segments": [
+  {
+   "id": "A0",
+   "host": "A",
+   "text": "Good afternoon, friends. Welcome, wherever the day has put you. Our guests are characters written for the programme, voiced, like your hosts, by speech synthesis, and everything they tell you about the music has been checked. We're calling this afternoon Autumn Light. Not autumn gloom, please. There's quite enough of that available without a subscription. Think of the moment when a familiar room suddenly looks different because the sun has found another window. That's the sort of listening I have in mind. Brahms gives us a whole symphony to explore. Bach will ask us to lean closer. Later, a Seattle cellist brings a story about making an extraordinary sound with the instrument already in the room. There will also be wind players from Seattle, and a pianist with some practical advice about hearing Chopin. Good company, in other words. If you're busy, let us keep you company without demanding that you down tools. If you've managed to stop, even better. We begin with strings, and a slow movement whose tenderness I find impossible to hurry."
+  },
+  {
+   "id": "A1",
+   "host": "A",
+   "text": "Felix Mendelssohn's sister Fanny died in May of eighteen forty-seven. She was a composer herself, and her death devastated her brother. That summer he worked on a string quartet in F minor. The manuscript ends with a September date. Mendelssohn himself died in November. Those facts put a considerable weight on the music before we hear a note. Let's be careful with that weight. His friend, the pianist Moscheles, heard him play the quartet and associated its passionate character with his grief. That is a contemporary listener responding, not the composer giving us a set of instructions. We needn't assign a private sorrow to every phrase. We're hearing the Adagio, the slow third movement. Within this F minor quartet it offers the different light of A flat major. To my ears, the tenderness isn't an interruption of the serious business. It is the serious business. Listen for a phrase that seems to need another breath, and let it have one. No need to reach the end ahead of the players. Here is the Musopen String Quartet, with the Adagio from Mendelssohn's String Quartet Number Six, Opus eighty."
+  },
+  {
+   "id": "A2",
+   "turns": [
     {
-      "id": "A0",
-      "host": "A",
-      "text": "Good afternoon, friends. Welcome, wherever the day has put you. Our guests are characters written for the programme, voiced, like your hosts, by speech synthesis, and everything they tell you about the music has been checked. We're calling this afternoon Autumn Light. Not autumn gloom, please. There's quite enough of that available without a subscription. Think of the moment when a familiar room suddenly looks different because the sun has found another window. That's the sort of listening I have in mind. Brahms gives us a whole symphony to explore. Bach will ask us to lean closer. Later, a Seattle cellist brings a story about making an extraordinary sound with the instrument already in the room. There will also be wind players from Seattle, and a pianist with some practical advice about hearing Chopin. Good company, in other words. If you're busy, let us keep you company without demanding that you down tools. If you've managed to stop, even better. We begin with strings, and a slow movement whose tenderness I find impossible to hurry."
+     "who": "A",
+     "text": "The Musopen String Quartet, playing Mendelssohn. Now, a question for someone who likes to know what's happening underneath. Welcome to Harit Bhalodiya, a cathedral organist in England. Harit, we're approaching Brahms's Fourth Symphony by way of Bach. Is that taking the scenic route?"
     },
     {
-      "id": "A1",
-      "host": "A",
-      "text": "Felix Mendelssohn's sister Fanny died in May of eighteen forty-seven. She was a composer herself, and her death devastated her brother. That summer he worked on a string quartet in F minor. The manuscript ends with a September date. Mendelssohn himself died in November. Those facts put a considerable weight on the music before we hear a note. Let's be careful with that weight. His friend, the pianist Moscheles, heard him play the quartet and associated its passionate character with his grief. That is a contemporary listener responding, not the composer giving us a set of instructions. We needn't assign a private sorrow to every phrase. We're hearing the Adagio, the slow third movement. Within this F minor quartet it offers the different light of A flat major. To my ears, the tenderness isn't an interruption of the serious business. It is the serious business. Listen for a phrase that seems to need another breath, and let it have one. No need to reach the end ahead of the players. Here is the Musopen String Quartet, with the Adagio from Mendelssohn's String Quartet Number Six, Opus eighty."
+     "who": "harit-bhalodiya",
+     "text": "It's taking a very useful route! The finale adapts the bass from the closing movement of Bach's Cantata Number One Hundred Fifty. Brahms doesn't simply copy it, he adds a chromatic note. I like hearing an old foundation being asked to support something startlingly new."
     },
     {
-      "id": "A2",
-      "turns": [
-        {"who": "A", "text": "The Musopen String Quartet, playing Mendelssohn. Now, a question for someone who likes to know what's happening underneath. Welcome to Harit Bhalodiya, a cathedral organist in England. Harit, we're approaching Brahms's Fourth Symphony by way of Bach. Is that taking the scenic route?"},
-        {"who": "harit-bhalodiya", "text": "It's taking a very useful route! The finale adapts the bass from the closing movement of Bach's Cantata Number One Hundred Fifty. Brahms doesn't simply copy it, he adds a chromatic note. I like hearing an old foundation being asked to support something startlingly new."},
-        {"who": "A", "text": "So the historical connection is quite concrete. But what should we do with it when the orchestra starts? I'd rather not spend the finale counting on my fingers. It makes turning the page rather awkward."},
-        {"who": "harit-bhalodiya", "text": "Listen to the firm pattern at the opening of that last movement, then notice how differently it can feel as the variations unfold. You don't have to keep catching it like a dropped coin. The pattern can move through the texture rather than staying underneath everything. I hear the discipline most strongly when the emotional temperature changes."},
-        {"who": "A", "text": "That's reassuring. Later we're hearing Variation twenty-five from the Goldberg Variations. Does the same listening habit help there, or am I trying to make one key fit every cupboard?"},
-        {"who": "harit-bhalodiya", "text": "It helps, provided we don't pretend they're the same piece. The Goldbergs grow from the bass and harmonies of the opening Aria, rather than simply decorating its tune. In Variation twenty-five, listen to the winding upper line and its hesitant rhythms. Then let your attention drop towards the accompaniment, as though checking where your feet are."},
-        {"who": "A", "text": "I like that, especially after Brahms has carried us such a distance. One last thing, Harit. Is hearing Bach in Brahms a reason to call the symphony backward looking?"},
-        {"who": "harit-bhalodiya", "text": "Only if you think borrowing a foundation prevents you building your own house. I hear Brahms making the inherited form fiercely personal. My advice is to remember the connection, then forget the homework. Let the music surprise you."},
-        {"who": "A", "text": "Gladly! Thank you, Harit. Brahms conducted the first performance of his Fourth Symphony in October of eighteen eighty-five. His last symphony, yes, but not his last music. Listen to those falling thirds at the beginning, such small steps for such a long journey. The second movement feels like a measured procession to me. The third lets piccolo and triangle brighten the room. Then comes the finale Harit has helped us hear. We'll keep all four movements together. The Czech National Symphony Orchestra plays Brahms's Symphony Number Four, in E minor."}
-      ]
+     "who": "A",
+     "text": "So the historical connection is quite concrete. But what should we do with it when the orchestra starts? I'd rather not spend the finale counting on my fingers. It makes turning the page rather awkward."
     },
     {
-      "id": "A3",
-      "host": "A",
-      "text": "Brahms's Fourth Symphony, with the Czech National Symphony Orchestra. That final minor chord isn't going to tuck us in. Good. Sometimes plain speaking is exactly what one needs. Harit asked us to notice what could happen over a musical foundation. Now let's bring that thought into a smaller room. Bach's Goldberg Variations were published in seventeen forty-one. We're hearing Variation twenty-five, in the minor and marked Adagio. Those chromatic turns can feel like someone choosing a word, then discovering that the next word is harder. That's my image, not a translation of a hidden text. Try Harit's suggestion. Follow the upper voice for a while, then listen below it. You needn't keep both in sharp focus every second. Attention can move gently too. After the scale of the symphony, I find this invitation to listen closely wonderfully generous. Here is Shelley Katz at the piano, with Variation twenty-five from Bach's Goldberg Variations."
+     "who": "harit-bhalodiya",
+     "text": "Listen to the firm pattern at the opening of that last movement, then notice how differently it can feel as the variations unfold. You don't have to keep catching it like a dropped coin. The pattern can move through the texture rather than staying underneath everything. I hear the discipline most strongly when the emotional temperature changes."
     },
     {
-      "id": "A4",
-      "host": "A",
-      "text": "Shelley Katz, playing Bach. Thank you to Harit for helping us listen from the foundations upwards, and to you for sharing the first part of our Autumn Light. Another voice is waiting, with Schubert, Mozart, and some Seattle company. I hope you can stay. If you must go, take a little of that last phrase with you. No wrapping required. From this corner of the room, with every good wish, A fond good afternoon."
+     "who": "A",
+     "text": "That's reassuring. Later we're hearing Variation twenty-five from the Goldberg Variations. Does the same listening habit help there, or am I trying to make one key fit every cupboard?"
     },
     {
-      "id": "B0",
-      "host": "B",
-      "text": "And good afternoon from me. Welcome back, or welcome in. Our guests are characters written for the programme, voiced, like your hosts, by speech synthesis, and everything they tell you about the music has been checked. Our Autumn Light continues. I've put a lamp on, metaphorically, and the kettle is making threatening noises. Let's start with Schubert before the kitchen develops a manifesto. His Sonata in A major, catalogue number nine hundred fifty-nine, was completed in September of eighteen twenty-eight, the last autumn of his life. That doesn't mean every page was meant as a farewell. Knowing what happened next can make us terribly confident about what somebody meant beforehand. This is the Andantino, the second movement. There's a spare, rocking song at the beginning, then a turbulent middle, before the opening music returns. I hear that return rather like coming home after an extraordinary interruption. Same chair. Different person sitting in it. Listen for the change in your own response when familiar sounds return. Paul Pitman is our pianist, in the Andantino from Schubert's Sonata in A."
+     "who": "harit-bhalodiya",
+     "text": "It helps, provided we don't pretend they're the same piece. The Goldbergs grow from the bass and harmonies of the opening Aria, rather than simply decorating its tune. In Variation twenty-five, listen to the winding upper line and its hesitant rhythms. Then let your attention drop towards the accompaniment, as though checking where your feet are."
     },
     {
-      "id": "B1",
-      "turns": [
-        {"who": "B", "text": "Paul Pitman, with Schubert. I'm very glad of company after that. Welcome to Marion Qiao, a cellist who plays in a string quartet in Seattle. Marion, before Mozart, you have a Seattle story that involves a piano behaving rather differently."},
-        {"who": "marion-qiao", "text": "Yes, and a dancer whose part in the story matters. John Cage was working with the dance department at the Cornish School in Seattle. For Syvilla Fort he wrote Bacchanale, using what became known as a prepared piano. The performance space couldn't accommodate his percussion ensemble."},
-        {"who": "B", "text": "So this wasn't somebody waking up and deciding the piano was insufficiently inconvenient. There was a practical problem. What did he actually do?"},
-        {"who": "marion-qiao", "text": "He put objects between the strings, including screws and bolts, to change their sound. Fort danced and Cage played at Seattle's Repertory Playhouse in April of nineteen forty. I love the thought of hearing the possibilities in what is already there. But this isn't advice to start experimenting inside a borrowed piano!"},
-        {"who": "B", "text": "Particularly not mine. It already makes several sounds the maker didn't advertise. What connects that story with the Mozart quartet we're about to hear? Not a claim of direct influence, I take it."},
-        {"who": "marion-qiao", "text": "No, just a listening habit. Instead of asking only what the tune is, ask what gives it its particular sound. In Mozart's Andante, I like to shift my attention away from the top voice for a moment. Listen to the lower parts, then come back to the melody and notice whether you hear it differently."},
-        {"who": "B", "text": "Give the companions a hearing. That's a good rule at the dinner table, although it does sometimes expose a dreadful opinion about potatoes. This is the D minor Quartet, written in seventeen eighty-three. What else would you point us towards?"},
-        {"who": "marion-qiao", "text": "Its gentle opening, and the darker turn in the middle of the movement. Don't write off the opening as merely pretty because you know trouble is coming. For me, the gentleness has its own strength. I want to hear what changes when that darker colour arrives."},
-        {"who": "B", "text": "Marion, thank you. We'll keep our hands outside the piano and our ears open. Mozart published six quartets dedicated to Joseph Haydn in seventeen eighty-five. His dedication likens them to children entrusted to a friend's care. That is my paraphrase, but what an affectionate way to send careful work into the world. Let's give this one the company it deserves. The Musopen String Quartet plays the Andante from Mozart's String Quartet in D minor, catalogue number four hundred twenty-one."}
-      ]
+     "who": "A",
+     "text": "I like that, especially after Brahms has carried us such a distance. One last thing, Harit. Is hearing Bach in Brahms a reason to call the symphony backward looking?"
     },
     {
-      "id": "B2",
-      "host": "B",
-      "text": "Mozart's Andante, with the Musopen String Quartet. Since Haydn has received the dedication, it seems only hospitable to offer him the next chair. The same players now give us the slow movement from his Quartet in D, Opus sixty-four, Number Five, the Lark. The marking is Adagio cantabile. There's a violin melody here that I find quite irresistible. It suggests a singer who knows a line needn't be pushed to make its point. I'd like that principle applied at dinner, especially when somebody explains why the wine must breathe while everyone else's soup gets cold. Listen to the melody, certainly. But Marion's suggestion still appeals to me. Give the company it keeps a little attention too. Here is Haydn's Adagio cantabile."
+     "who": "harit-bhalodiya",
+     "text": "Only if you think borrowing a foundation prevents you building your own house. I hear Brahms making the inherited form fiercely personal. My advice is to remember the connection, then forget the homework. Let the music surprise you."
     },
     {
-      "id": "B2W",
-      "host": "B",
-      "text": "Haydn, with the Musopen String Quartet. Now our Seattle thread brings us five wind players. This is the Soni Ventorum Wind Quintet, from Seattle, for many years the resident wind quintet at the University of Washington. The group took its official form in Puerto Rico in the early nineteen sixties, and the university brought it to Seattle in nineteen sixty-eight. We're hearing the Andante from Paul Taffanel's Wind Quintet in G minor. Taffanel wrote the quintet in eighteen seventy-six, for flute, oboe, clarinet, horn and bassoon. Five rather different dinner guests, all able to get a word in. The horn states the principal melody, with chords from the other instruments. Then oboe, flute and clarinet take it up in turn. Listen for that change of speaker. You may find the same melodic thought acquires a different expression. There's a darker central passage too, so don't get quite so comfortable that you miss the conversation changing. No need to identify every instrument correctly to enjoy it. This isn't a customs declaration. The Andante from Taffanel's Wind Quintet, played by the Soni Ventorum Wind Quintet, from Seattle."
-    },
-    {
-      "id": "B3",
-      "host": "B",
-      "text": "The Soni Ventorum Wind Quintet, from Seattle, playing Taffanel. From those five individual colours to an orchestral string section now. Grieg wrote music for Henrik Ibsen's play Peer Gynt. Aase is Peer's mother, and Aase's Death belongs to her final scene. That's the dramatic setting. Away from the stage, I find the music needs very little scenery from me. The strings seem to speak with the restraint of people who know each other well. We're not always that restrained in my kitchen. Even the cupboard door has an opinion, and the cat considers silence a request for supper. But let's try leaving this music some space. If it brings someone to mind, you needn't explain that to anybody. The Czech National Symphony Orchestra plays Aase's Death, from Grieg's music for Peer Gynt."
-    },
-    {
-      "id": "B4",
-      "turns": [
-        {"who": "B", "text": "Aase's Death, by Grieg. We turn to the piano now, and welcome Marta Oliver Sastre, a pianist from Palma de Mallorca. Marta, we're hearing Chopin's Fourth Ballade. How do we follow it without treating the programme note like a map that must be obeyed?"},
-        {"who": "marta-oliver", "text": "Start by allowing yourself to recognise something. The principal theme returns in changing forms. I like to listen for what feels familiar, then notice how its surroundings have changed. You don't need the technical name for everything you hear."},
-        {"who": "B", "text": "Excellent. I've spent years recognising things without remembering their names. Usually at parties. Does the music ask us to imagine a story, with characters and an ending?"},
-        {"who": "marta-oliver", "text": "I don't attach a particular plot to this ballade. A storyteller is a useful image for me, but an image isn't a programme supplied by Chopin. Listen instead for the way the musical strands gather around one another. That changing texture is part of the interest, not something to clear away so you can find the tune."},
-        {"who": "B", "text": "That's a useful correction. I've been guilty of treating accompaniment as the furniture. And what about a listener who loses the thread? Should we go back to the beginning mentally and try to catch up?"},
-        {"who": "marta-oliver", "text": "I'd stay with the sound that's happening now. I sometimes follow one line for a few moments, then let the whole texture take over again. When a familiar idea returns, it's a welcome, not a test result. I love the feeling that recognition and surprise can happen together."},
-        {"who": "B", "text": "Marta, thank you. Recognition without an examination. We should put that on the invitations. Chopin worked on this F minor Ballade in the summer of eighteen forty-two. It was his last ballade, though there's nothing retiring about the energy I hear in it. We'll let Marta's advice do its work. Listen for the returning idea, then for what has gathered around it. From Musopen's Chopin collection, the Ballade Number Four, in F minor, Opus fifty-two."}
-      ]
-    },
-    {
-      "id": "B5",
-      "host": "B",
-      "text": "Chopin's Fourth Ballade, from Musopen's Chopin collection. Well! If that has brought you to the edge of your chair, there's time to move back. Our last piece is his Nocturne in E major, Opus sixty-two, Number Two, from eighteen forty-six. The opening melody moves over a measured accompaniment. A restless middle section interrupts its composure before that melody returns. So quiet music needn't mean nothing happens. Sometimes it means we have to come a little closer. I like this as a way of turning towards evening without insisting that the whole day be settled before supper. Leave something unfinished on the table. Not the fish. The letter, perhaps, or the book you've been meaning to open. Let there be somewhere to return to. For now, one final stretch of piano music. Chopin's Nocturne in E major, Opus sixty-two, Number Two."
-    },
-    {
-      "id": "B6",
-      "host": "B",
-      "text": "Chopin's Nocturne in E major. And that is our Autumn Light. Thank you to our guests, Harit, Marion and Marta, for good company and some very useful invitations to listen. Thanks also to the Musopen String Quartet, the Czech National Symphony Orchestra, Shelley Katz, Paul Pitman, and the Soni Ventorum Wind Quintet, from Seattle. Our Chopin came from Musopen's Chopin collection. Wherever you are, thank you for sharing the afternoon. May the road home be kind, or the chair at home comfortable. If the cat has taken it, I can offer sympathy but no effective advice. Keep a little of the light. Good afternoon."
+     "who": "A",
+     "text": "Gladly! Thank you, Harit. Brahms conducted the first performance of his Fourth Symphony in October of eighteen eighty-five. His last symphony, yes, but not his last music. Listen to those falling thirds at the beginning, such small steps for such a long journey. The second movement feels like a measured procession to me. The third lets piccolo and triangle brighten the room. Then comes the finale Harit has helped us hear. We'll keep all four movements together. The Czech National Symphony Orchestra plays Brahms's Symphony Number Four, in E minor."
     }
-  ],
-  "plan": [
-    {"open": "A0", "chapter": "Good afternoon, friends"},
-    {"say": "A1"},
-    {"play": "e4-mendelssohn-op80-adagio.mp3", "title": "Mendelssohn: String Quartet No. 6, Op. 80 · III. Adagio"},
-    {"say": "A2", "chapter": "Harit Bhalodiya on Bach and Brahms"},
+   ]
+  },
+  {
+   "id": "A3",
+   "host": "A",
+   "text": "Brahms's Fourth Symphony, with the Czech National Symphony Orchestra. That final minor chord isn't going to tuck us in. Good. Sometimes plain speaking is exactly what one needs. Harit asked us to notice what could happen over a musical foundation. Now let's bring that thought into a smaller room. Bach's Goldberg Variations were published in seventeen forty-one. We're hearing Variation twenty-five, in the minor and marked Adagio. Those chromatic turns can feel like someone choosing a word, then discovering that the next word is harder. That's my image, not a translation of a hidden text. Try Harit's suggestion. Follow the upper voice for a while, then listen below it. You needn't keep both in sharp focus every second. Attention can move gently too. After the scale of the symphony, I find this invitation to listen closely wonderfully generous. Here is Shelley Katz at the piano, with Variation twenty-five from Bach's Goldberg Variations."
+  },
+  {
+   "id": "A4",
+   "host": "A",
+   "text": "Shelley Katz, playing Bach. Thank you to Harit for helping us listen from the foundations upwards, and to you for sharing the first part of our Autumn Light. Another voice is waiting, with Schubert, Mozart, and some Seattle company. I hope you can stay. If you must go, take a little of that last phrase with you. No wrapping required. From this corner of the room, with every good wish, A fond good afternoon."
+  },
+  {
+   "id": "B0",
+   "host": "B",
+   "text": "And good afternoon from me. Welcome back, or welcome in. Our guests are characters written for the programme, voiced, like your hosts, by speech synthesis, and everything they tell you about the music has been checked. Our Autumn Light continues. I've put a lamp on, metaphorically, and the kettle is making threatening noises. Let's start with Schubert before the kitchen develops a manifesto. His Sonata in A major, catalogue number nine hundred fifty-nine, was completed in September of eighteen twenty-eight, the last autumn of his life. That doesn't mean every page was meant as a farewell. Knowing what happened next can make us terribly confident about what somebody meant beforehand. This is the Andantino, the second movement. There's a spare, rocking song at the beginning, then a turbulent middle, before the opening music returns. I hear that return rather like coming home after an extraordinary interruption. Same chair. Different person sitting in it. Listen for the change in your own response when familiar sounds return. Paul Pitman is our pianist, in the Andantino from Schubert's Sonata in A."
+  },
+  {
+   "id": "B1",
+   "turns": [
     {
-      "work": ["e4-brahms-4-1.mp3", "e4-brahms-4-2.mp3", "e4-brahms-4-3.mp3", "e4-brahms-4-4.mp3"],
-      "titles": ["Brahms: Symphony No. 4 · I. Allegro non troppo", "Brahms: Symphony No. 4 · II. Andante moderato", "Brahms: Symphony No. 4 · III. Allegro giocoso", "Brahms: Symphony No. 4 · IV. Allegro energico e passionato"]
+     "who": "B",
+     "text": "Paul Pitman, with Schubert. I'm very glad of company after that. Welcome to Marion Qiao, a cellist who plays in a string quartet in Seattle. Marion, before Mozart, you have a Seattle story that involves a piano behaving rather differently."
     },
-    {"say": "A3"},
-    {"play": "e4-bach-goldberg-var25.mp3", "title": "Bach: Goldberg Variations, Variation 25"},
-    {"say": "A4", "chapter": "A fond good afternoon"},
-    {"pause": 4},
-    {"say": "B0", "chapter": "Hour two · Good afternoon from me"},
-    {"play": "e4-schubert-d959-andantino.mp3", "title": "Schubert: Sonata in A, D. 959 · II. Andantino"},
-    {"say": "B1", "chapter": "Marion Qiao on Seattle, Cage and Mozart"},
-    {"play": "e4-mozart-k421-andante.mp3", "title": "Mozart: String Quartet in D minor, K. 421 · II. Andante"},
-    {"say": "B2"},
-    {"play": "e4-haydn-lark-adagio.mp3", "title": "Haydn: 'Lark' Quartet · II. Adagio cantabile"},
-    {"say": "B2W", "chapter": "Seattle winds: Taffanel's Andante"},
-    {"play": "e4-sv-taffanel-quintet-ii.ogg", "title": "Taffanel: Wind Quintet in G minor · II. Andante"},
-    {"say": "B3"},
-    {"play": "e4-grieg-aase.mp3", "title": "Grieg: Aase's Death, from Peer Gynt"},
-    {"say": "B4", "chapter": "Marta Oliver Sastre on Chopin's Fourth Ballade"},
-    {"play": "e4-chopin-ballade-4.mp3", "title": "Chopin: Ballade No. 4 in F minor, Op. 52"},
-    {"say": "B5"},
-    {"play": "e4-chopin-nocturne-op62-2.mp3", "title": "Chopin: Nocturne in E, Op. 62 No. 2"},
-    {"close": "B6", "chapter": "Farewell"}
-  ]
+    {
+     "who": "marion-qiao",
+     "text": "Yes, and a dancer whose part in the story matters. John Cage was working with the dance department at the Cornish School in Seattle. For Syvilla Fort he wrote Bacchanale, using what became known as a prepared piano. The performance space couldn't accommodate his percussion ensemble."
+    },
+    {
+     "who": "B",
+     "text": "So this wasn't somebody waking up and deciding the piano was insufficiently inconvenient. There was a practical problem. What did he actually do?"
+    },
+    {
+     "who": "marion-qiao",
+     "text": "He put objects between the strings, including screws and bolts, to change their sound. Fort danced and Cage played at Seattle's Repertory Playhouse in April of nineteen forty. I love the thought of hearing the possibilities in what is already there. But this isn't advice to start experimenting inside a borrowed piano!"
+    },
+    {
+     "who": "B",
+     "text": "Particularly not mine. It already makes several sounds the maker didn't advertise. What connects that story with the Mozart quartet we're about to hear? Not a claim of direct influence, I take it."
+    },
+    {
+     "who": "marion-qiao",
+     "text": "No, just a listening habit. Instead of asking only what the tune is, ask what gives it its particular sound. In Mozart's Andante, I like to shift my attention away from the top voice for a moment. Listen to the lower parts, then come back to the melody and notice whether you hear it differently."
+    },
+    {
+     "who": "B",
+     "text": "Give the companions a hearing. That's a good rule at the dinner table, although it does sometimes expose a dreadful opinion about potatoes. This is the D minor Quartet, written in seventeen eighty-three. What else would you point us towards?"
+    },
+    {
+     "who": "marion-qiao",
+     "text": "Its gentle opening, and the darker turn in the middle of the movement. Don't write off the opening as merely pretty because you know trouble is coming. For me, the gentleness has its own strength. I want to hear what changes when that darker colour arrives."
+    },
+    {
+     "who": "B",
+     "text": "Marion, thank you. We'll keep our hands outside the piano and our ears open. Mozart published six quartets dedicated to Joseph Haydn in seventeen eighty-five. His dedication likens them to children entrusted to a friend's care. That is my paraphrase, but what an affectionate way to send careful work into the world. Let's give this one the company it deserves. The Musopen String Quartet plays the Andante from Mozart's String Quartet in D minor, catalogue number four hundred twenty-one."
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "host": "B",
+   "text": "Mozart's Andante, with the Musopen String Quartet. Since Haydn has received the dedication, it seems only hospitable to offer him the next chair. The same players now give us the slow movement from his Quartet in D, Opus sixty-four, Number Five, the Lark. The marking is Adagio cantabile. There's a violin melody here that I find quite irresistible. It suggests a singer who knows a line needn't be pushed to make its point. I'd like that principle applied at dinner, especially when somebody explains why the wine must breathe while everyone else's soup gets cold. Listen to the melody, certainly. But Marion's suggestion still appeals to me. Give the company it keeps a little attention too. Here is Haydn's Adagio cantabile."
+  },
+  {
+   "id": "B2W",
+   "host": "B",
+   "text": "Haydn, with the Musopen String Quartet. Now our Seattle thread brings us five wind players. This is the Soni Ventorum Wind Quintet, from Seattle, for many years the resident wind quintet at the University of Washington. The group took its official form in Puerto Rico in the early nineteen sixties, and the university brought it to Seattle in nineteen sixty-eight. We're hearing the Andante from Paul Taffanel's Wind Quintet in G minor. Taffanel wrote the quintet in eighteen seventy-six, for flute, oboe, clarinet, horn and bassoon. Five rather different dinner guests, all able to get a word in. The horn states the principal melody, with chords from the other instruments. Then oboe, flute and clarinet take it up in turn. Listen for that change of speaker. You may find the same melodic thought acquires a different expression. There's a darker central passage too, so don't get quite so comfortable that you miss the conversation changing. No need to identify every instrument correctly to enjoy it. This isn't a customs declaration. The Andante from Taffanel's Wind Quintet, played by the Soni Ventorum Wind Quintet, from Seattle."
+  },
+  {
+   "id": "B3",
+   "host": "B",
+   "text": "The Soni Ventorum Wind Quintet, from Seattle, playing Taffanel. From those five individual colours to an orchestral string section now. Grieg wrote music for Henrik Ibsen's play Peer Gynt. Aase is Peer's mother, and Aase's Death belongs to her final scene. That's the dramatic setting. Away from the stage, I find the music needs very little scenery from me. The strings seem to speak with the restraint of people who know each other well. We're not always that restrained in my kitchen. Even the cupboard door has an opinion, and the cat considers silence a request for supper. But let's try leaving this music some space. If it brings someone to mind, you needn't explain that to anybody. The Czech National Symphony Orchestra plays Aase's Death, from Grieg's music for Peer Gynt."
+  },
+  {
+   "id": "B4",
+   "turns": [
+    {
+     "who": "B",
+     "text": "The Cherniavsky Trio, on a nineteen eighteen Edison record, with Offenbach's Barcarolle. We turn to the piano now, and welcome Marta Oliver Sastre, a pianist from Palma de Mallorca. Marta, we're hearing Chopin's Fourth Ballade. How do we follow it without treating the programme note like a map that must be obeyed?"
+    },
+    {
+     "who": "marta-oliver",
+     "text": "Start by allowing yourself to recognise something. The principal theme returns in changing forms. I like to listen for what feels familiar, then notice how its surroundings have changed. You don't need the technical name for everything you hear."
+    },
+    {
+     "who": "B",
+     "text": "Excellent. I've spent years recognising things without remembering their names. Usually at parties. Does the music ask us to imagine a story, with characters and an ending?"
+    },
+    {
+     "who": "marta-oliver",
+     "text": "I don't attach a particular plot to this ballade. A storyteller is a useful image for me, but an image isn't a programme supplied by Chopin. Listen instead for the way the musical strands gather around one another. That changing texture is part of the interest, not something to clear away so you can find the tune."
+    },
+    {
+     "who": "B",
+     "text": "That's a useful correction. I've been guilty of treating accompaniment as the furniture. And what about a listener who loses the thread? Should we go back to the beginning mentally and try to catch up?"
+    },
+    {
+     "who": "marta-oliver",
+     "text": "I'd stay with the sound that's happening now. I sometimes follow one line for a few moments, then let the whole texture take over again. When a familiar idea returns, it's a welcome, not a test result. I love the feeling that recognition and surprise can happen together."
+    },
+    {
+     "who": "B",
+     "text": "Marta, thank you. Recognition without an examination. We should put that on the invitations. Chopin worked on this F minor Ballade in the summer of eighteen forty-two. It was his last ballade, though there's nothing retiring about the energy I hear in it. We'll let Marta's advice do its work. Listen for the returning idea, then for what has gathered around it. From Musopen's Chopin collection, the Ballade Number Four, in F minor, Opus fifty-two."
+    }
+   ]
+  },
+  {
+   "id": "B5",
+   "host": "B",
+   "text": "Chopin's Fourth Ballade, from Musopen's Chopin collection. Well! If that has brought you to the edge of your chair, there's time to move back. Our last piece is his Nocturne in E major, Opus sixty-two, Number Two, from eighteen forty-six. The opening melody moves over a measured accompaniment. A restless middle section interrupts its composure before that melody returns. So quiet music needn't mean nothing happens. Sometimes it means we have to come a little closer. I like this as a way of turning towards evening without insisting that the whole day be settled before supper. Leave something unfinished on the table. Not the fish. The letter, perhaps, or the book you've been meaning to open. Let there be somewhere to return to. For now, one final stretch of piano music. Chopin's Nocturne in E major, Opus sixty-two, Number Two."
+  },
+  {
+   "id": "CHR",
+   "host": "B",
+   "text": "Aase's Death, by Grieg. Before Marta joins us, a little evening light on water. Offenbach's Barcarolle comes from the Venice act of The Tales of Hoffmann. No need to book a gondola. The Cherniavsky Trio will take us there, in a version for piano trio. These were brothers Leo on violin, Jan on piano and Mischel on cello. After the trio disbanded, Leo performed and broadcast in Australia. Music travelled with this family. This Edison record was made in nineteen eighteen. It sounds its age, and the hiss and old-record sound are part of the charm. Think of a well-loved postcard rather than a freshly polished window. Let's drift into Offenbach's evening."
+  },
+  {
+   "id": "B6",
+   "host": "B",
+   "text": "Chopin's Nocturne in E major. And that is our Autumn Light. Thank you to our guests, Harit, Marion and Marta, for good company and some very useful invitations to listen. Thanks also to the Musopen String Quartet, the Czech National Symphony Orchestra, Shelley Katz, Paul Pitman, the Cherniavsky Trio, and the Soni Ventorum Wind Quintet, from Seattle. Our Chopin came from Musopen's Chopin collection. Wherever you are, thank you for sharing the afternoon. May the road home be kind, or the chair at home comfortable. If the cat has taken it, I can offer sympathy but no effective advice. Keep a little of the light. Good afternoon."
+  }
+ ],
+ "plan": [
+  {
+   "open": "A0",
+   "chapter": "Good afternoon, friends"
+  },
+  {
+   "say": "A1"
+  },
+  {
+   "play": "e4-mendelssohn-op80-adagio.mp3",
+   "title": "Mendelssohn: String Quartet No. 6, Op. 80 · III. Adagio"
+  },
+  {
+   "say": "A2",
+   "chapter": "Harit Bhalodiya on Bach and Brahms"
+  },
+  {
+   "work": [
+    "e4-brahms-4-1.mp3",
+    "e4-brahms-4-2.mp3",
+    "e4-brahms-4-3.mp3",
+    "e4-brahms-4-4.mp3"
+   ],
+   "titles": [
+    "Brahms: Symphony No. 4 · I. Allegro non troppo",
+    "Brahms: Symphony No. 4 · II. Andante moderato",
+    "Brahms: Symphony No. 4 · III. Allegro giocoso",
+    "Brahms: Symphony No. 4 · IV. Allegro energico e passionato"
+   ]
+  },
+  {
+   "say": "A3"
+  },
+  {
+   "play": "e4-bach-goldberg-var25.mp3",
+   "title": "Bach: Goldberg Variations, Variation 25"
+  },
+  {
+   "say": "A4",
+   "chapter": "A fond good afternoon"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "say": "B0",
+   "chapter": "Hour two · Good afternoon from me"
+  },
+  {
+   "play": "e4-schubert-d959-andantino.mp3",
+   "title": "Schubert: Sonata in A, D. 959 · II. Andantino"
+  },
+  {
+   "say": "B1",
+   "chapter": "Marion Qiao on Seattle, Cage and Mozart"
+  },
+  {
+   "play": "e4-mozart-k421-andante.mp3",
+   "title": "Mozart: String Quartet in D minor, K. 421 · II. Andante"
+  },
+  {
+   "say": "B2"
+  },
+  {
+   "play": "e4-haydn-lark-adagio.mp3",
+   "title": "Haydn: 'Lark' Quartet · II. Adagio cantabile"
+  },
+  {
+   "say": "B2W",
+   "chapter": "Seattle winds: Taffanel's Andante"
+  },
+  {
+   "play": "e4-sv-taffanel-quintet-ii.ogg",
+   "title": "Taffanel: Wind Quintet in G minor · II. Andante"
+  },
+  {
+   "say": "B3"
+  },
+  {
+   "play": "e4-grieg-aase.mp3",
+   "title": "Grieg: Aase's Death, from Peer Gynt"
+  },
+  {
+   "say": "CHR",
+   "chapter": "The Cherniavsky Trio: evening on Venetian water"
+  },
+  {
+   "play": "e4-cherniavsky-barcarolle-1918.flac",
+   "title": "Offenbach: Barcarolle, from The Tales of Hoffmann · The Cherniavsky Trio (Edison, 1918)"
+  },
+  {
+   "say": "B4",
+   "chapter": "Marta Oliver Sastre on Chopin's Fourth Ballade"
+  },
+  {
+   "play": "e4-chopin-ballade-4.mp3",
+   "title": "Chopin: Ballade No. 4 in F minor, Op. 52"
+  },
+  {
+   "say": "B5"
+  },
+  {
+   "play": "e4-chopin-nocturne-op62-2.mp3",
+   "title": "Chopin: Nocturne in E, Op. 62 No. 2"
+  },
+  {
+   "close": "B6",
+   "chapter": "Farewell"
+  }
+ ]
 }

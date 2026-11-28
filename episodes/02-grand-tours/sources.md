@@ -52,3 +52,16 @@ A3 | Chopin came to Mallorca with George Sand in 1838 and left in 1839 | https:/
 A3 | They spent part of the winter at the former Carthusian monastery in Valldemossa | https://www.chopin.pl/majorca.en.html
 A3 | The Nocturne Op. 15 No. 1 was published in 1833, hence before the Mallorca stay; no claim that it was composed on the island | https://chopin.nifc.pl/en/chopin/kompozycja/172
 
+
+## Cherniavsky archival addition
+
+CHR | The Cherniavsky Trio consisted of brothers Leo, violinist, Jan, pianist, and Mischel, cellist | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc
+CHR | The brothers came from present-day Ukraine: Jan and Mischel were born in Uman; the family lived around Odessa and Kiev before leaving for western Europe | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc ; https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/cherniavsky-mischel ; https://kehilalinks.jewishgen.org/odessa/sto_cherniavsky_trio.asp
+CHR | The brothers began as child prodigies | https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cherniavsky
+CHR | They toured internationally for decades, from childhood in 1901 until disbanding in 1934 | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc
+CHR | All three brothers were naturalized in Canada in 1922 (spoken as "naturalized", not "became citizens", because the Canadian Citizenship Act only began in 1947) | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc ; https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/immigration/citizenship-naturalization.html
+CHR | Jan settled permanently in Vancouver in 1934, having also lived there earlier | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc
+CHR | Jan helped Allard de Ridder re-establish the Vancouver Symphony Orchestra in 1930; this is a revival, not a competing founding date | https://thecanadianencyclopedia.ca/en/article/jan-cherniavsky-emc
+CHR | Spring Song is Op. 62 No. 6 from Mendelssohn's Songs Without Words, a collection of piano pieces | https://en.wikipedia.org/wiki/Songs_Without_Words ; https://adp.library.ucsb.edu/index.php/matrix/detail/2000153276/6130-Spring_song
+CHR | The trio recorded Spring Song for Edison in March 1918, matrix 6130, issued as Edison 80429, with violin, cello and piano; no arranger is identified on air | https://adp.library.ucsb.edu/index.php/matrix/detail/2000153276/6130-Spring_song
+CHR | Farewell credit added: the Cherniavsky Trio (all four afternoons' farewell segments carry the same thanks) | Assignment brief, optional farewell tweak
