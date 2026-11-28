@@ -3,7 +3,7 @@
  "timezone": "America/Vancouver",
  "offsets": [
   {
-   "from": "2026-11-27T23:00:00Z",
+   "from": "2026-11-28T00:00:00Z",
    "minutes": -420
   }
  ],
@@ -111,10 +111,10 @@
   {
    "number": 2,
    "title": "Grand Tours",
-   "description": "Grand Tours with pianist Marta Oliver Sastre, Vancouver composer Tomas Berumen Ledesma and musicologist Ligia Caldeirinha Ravasco: real journeys, imagined landscapes and music finding a home on the Pacific coast. A Seattle performance by the Soni Ventorum Wind Quintet joins Borodin, Mendelssohn, Grieg, Dvorak and Chopin.",
-   "duration": 7598,
-   "bytes": 182352854,
-   "audio": "/audio/salt-spring-afternoon-02-8e7330ed.mp3",
+   "description": "Grand Tours with pianist Marta Oliver Sastre, Vancouver composer Tomas Berumen Ledesma and musicologist Ligia Caldeirinha Ravasco: real journeys, imagined landscapes and music finding a home on the Pacific coast. A Seattle performance by the Soni Ventorum Wind Quintet joins Borodin, Mendelssohn, Grieg, Dvorak and Chopin. Plus a 1918 Edison record by the Cherniavsky Trio, whose pianist made his home in Vancouver.",
+   "duration": 7838,
+   "bytes": 188126727,
+   "audio": "/audio/salt-spring-afternoon-02-f6f66a5e.mp3",
    "chapters": [
     {
      "start": 0.0,
@@ -194,18 +194,26 @@
     },
     {
      "start": 6046.9,
+     "title": "The Cherniavsky brothers: a travelling Spring Song"
+    },
+    {
+     "start": 6103.5,
+     "title": "Mendelssohn: Spring Song, Op. 62 No. 6 · The Cherniavsky Trio (Edison, 1918)"
+    },
+    {
+     "start": 6287.4,
      "title": "Dvořák: 'American' Quartet · IV. Finale"
     },
     {
-     "start": 6467.4,
+     "start": 6706.7,
      "title": "Chopin: Ballade No. 1 in G minor, Op. 23"
     },
     {
-     "start": 7149.6,
+     "start": 7388.9,
      "title": "Chopin: Waltz in A minor, Op. 34 No. 2"
     },
     {
-     "start": 7517.7,
+     "start": 7756.9,
      "title": "Farewell"
     }
    ]
@@ -213,10 +221,10 @@
   {
    "number": 3,
    "title": "Heroes",
-   "description": "Beethoven's heroes meet Portland's orchestral pioneers, Mozart's theatrical collaborators and a horn player's view of the Eroica. Three guest conversations and a Seattle wind recording bring a Pacific Northwest thread to an afternoon of courage, comedy and quieter reflection.",
-   "duration": 7783,
-   "bytes": 186795277,
-   "audio": "/audio/salt-spring-afternoon-03-db65cc6d.mp3",
+   "description": "Beethoven's heroes meet Portland's orchestral pioneers, Mozart's theatrical collaborators and a horn player's view of the Eroica. Three guest conversations and a Seattle wind recording bring a Pacific Northwest thread to an afternoon of courage, comedy and quieter reflection. Plus a 1918 Edison record by the Cherniavsky Trio.",
+   "duration": 8071,
+   "bytes": 193716414,
+   "audio": "/audio/salt-spring-afternoon-03-0ba20609.mp3",
    "chapters": [
     {
      "start": 0.0,
@@ -276,30 +284,38 @@
     },
     {
      "start": 5055.9,
+     "title": "The Cherniavsky Trio: Anitra and a brook"
+    },
+    {
+     "start": 5104.2,
+     "title": "Grieg: Anitra's Dance; Boisdeffre: At the Brook · The Cherniavsky Trio (Edison, 1918)"
+    },
+    {
+     "start": 5339.5,
      "title": "Young Beethoven, played in Seattle"
     },
     {
-     "start": 5116.7,
+     "start": 5403.4,
      "title": "Beethoven: Octet in E-flat, Op. 103 · IV. Presto"
     },
     {
-     "start": 5326.4,
+     "start": 5613.1,
      "title": "Beethoven: Coriolan Overture"
     },
     {
-     "start": 5884.9,
+     "start": 6171.5,
      "title": "Chopin: Polonaise in A-flat, Op. 53, 'Heroic'"
     },
     {
-     "start": 6383.2,
+     "start": 6669.9,
      "title": "Brahms: Tragic Overture"
     },
     {
-     "start": 7274.2,
+     "start": 7560.9,
      "title": "Chopin: Nocturne in D-flat, Op. 27 No. 2"
     },
     {
-     "start": 7707.9,
+     "start": 7994.6,
      "title": "Farewell"
     }
    ]
@@ -307,10 +323,10 @@
   {
    "number": 4,
    "title": "Autumn Light",
-   "description": "Brahms, Bach and the changing colours of Autumn Light, with conversations about musical foundations, Seattle experiments and Chopin's storytelling. Our guests are organist Harit Bhalodiya, Seattle cellist Marion Qiao and Mallorcan pianist Marta Oliver Sastre, with a Seattle recording by the Soni Ventorum Wind Quintet.",
-   "duration": 7357,
-   "bytes": 176578335,
-   "audio": "/audio/salt-spring-afternoon-04-ba91901e.mp3",
+   "description": "Brahms, Bach and the changing colours of Autumn Light, with conversations about musical foundations, Seattle experiments and Chopin's storytelling. Our guests are organist Harit Bhalodiya, Seattle cellist Marion Qiao and Mallorcan pianist Marta Oliver Sastre, with a Seattle recording by the Soni Ventorum Wind Quintet. Plus a 1918 Edison record by the Cherniavsky Trio.",
+   "duration": 7622,
+   "bytes": 182928969,
+   "audio": "/audio/salt-spring-afternoon-04-6a1ecd9e.mp3",
    "chapters": [
     {
      "start": 0.0,
@@ -382,18 +398,26 @@
     },
     {
      "start": 6012.8,
+     "title": "The Cherniavsky Trio: evening on Venetian water"
+    },
+    {
+     "start": 6056.1,
+     "title": "Offenbach: Barcarolle, from The Tales of Hoffmann · The Cherniavsky Trio (Edison, 1918)"
+    },
+    {
+     "start": 6271.5,
      "title": "Marta Oliver Sastre on Chopin's Fourth Ballade"
     },
     {
-     "start": 6130.8,
+     "start": 6394.2,
      "title": "Chopin: Ballade No. 4 in F minor, Op. 52"
     },
     {
-     "start": 6891.8,
+     "start": 7155.2,
      "title": "Chopin: Nocturne in E, Op. 62 No. 2"
     },
     {
-     "start": 7283.1,
+     "start": 7546.5,
      "title": "Farewell"
     }
    ]
@@ -495,10 +519,10 @@
   {
    "number": 6,
    "title": "Friends and Letters",
-   "description": "Musical friendship with violin maker Jakob Lindenhofer and musicologists Katrin Wellenhorst and Funmi Adesowokan-Ellwood: Mozart's letters, Clara Schumann's Brahms, and Chopin's dedications. A coastal detour visits Ernest Bloch's Agate Beach home, and Seattle's Soni Ventorum musicians bring Mozart's serenade.",
-   "duration": 7275,
-   "bytes": 174597702,
-   "audio": "/audio/salt-spring-afternoon-06-05b810dc.mp3",
+   "description": "Musical friendship with violin maker Jakob Lindenhofer and musicologists Katrin Wellenhorst and Funmi Adesowokan-Ellwood: Mozart's letters, Clara Schumann's Brahms, and Chopin's dedications. A coastal detour visits Ernest Bloch's Agate Beach home, and Seattle's Soni Ventorum musicians bring Mozart's serenade. Plus a 1918 Edison record by the Cherniavsky Trio, three brothers who played together for decades.",
+   "duration": 7592,
+   "bytes": 182217270,
+   "audio": "/audio/salt-spring-afternoon-06-35e29c42.mp3",
    "chapters": [
     {
      "start": 0.0,
@@ -562,38 +586,46 @@
     },
     {
      "start": 4650.0,
+     "title": "The Cherniavsky Trio: a family conversation"
+    },
+    {
+     "start": 4703.9,
+     "title": "Thome: Andante religioso, Op. 70 · The Cherniavsky Trio (Edison, 1918)"
+    },
+    {
+     "start": 4965.9,
      "title": "Mozart: Symphony No. 40 · I. Molto allegro"
     },
     {
-     "start": 5079.6,
+     "start": 5393.3,
      "title": "Mozart: Symphony No. 40 · II. Andante"
     },
     {
-     "start": 5538.6,
+     "start": 5852.3,
      "title": "Mozart: Symphony No. 40 · III. Menuetto: Allegretto"
     },
     {
-     "start": 5812.8,
+     "start": 6126.5,
      "title": "Mozart: Symphony No. 40 · IV. Allegro assai"
     },
     {
-     "start": 6099.3,
+     "start": 6413.0,
      "title": "Chopin: Nocturne in E-flat, Op. 9 No. 2"
     },
     {
-     "start": 6435.6,
+     "start": 6749.3,
      "title": "Chopin: Waltz in D-flat, Op. 64 No. 1, 'Minute'"
     },
     {
-     "start": 6609.8,
+     "start": 6923.5,
      "title": "Chopin: Waltz in C-sharp minor, Op. 64 No. 2"
     },
     {
-     "start": 6839.9,
+     "start": 7153.6,
      "title": "Chopin: Nocturne in B, Op. 32 No. 1"
     },
     {
-     "start": 7193.2,
+     "start": 7506.9,
      "title": "Farewell"
     }
    ]
